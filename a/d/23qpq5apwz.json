@@ -1,0 +1,22 @@
+{
+ "nome": "Praia Vermelha Chalés",
+ "regiao": "centro",
+ "near": [
+  "Tenório",
+  "Praia Grande",
+  "Itaguá"
+ ],
+ "cor": "#B5452F",
+ "acento": "#F4E3C1",
+ "logoUrl": "https://praiavermelhachales.com.br/wp-content/uploads/2025/04/logo-PNG-300x204.png",
+ "fotos": [
+  "https://praiavermelhachales.com.br/wp-content/uploads/2025/04/IMG_8384-1024x768.jpeg",
+  "https://praiavermelhachales.com.br/wp-content/uploads/2025/04/IMG_8735.jpeg",
+  "https://praiavermelhachales.com.br/wp-content/uploads/2025/04/IMG_4084-768x1024.jpeg"
+ ],
+ "endereco": "Rua da Caixa D'Água, 69, Praia Vermelha, Ubatuba",
+ "fonteFotos": "https://praiavermelhachales.com.br/",
+ "catFotos": {
+  "casa": "https://praiavermelhachales.com.br/wp-content/uploads/2025/04/IMG_8384-1024x768.jpeg"
+ }
+}

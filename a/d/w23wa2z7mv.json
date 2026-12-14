@@ -1,0 +1,25 @@
+{
+ "nome": "Recanto Leões de Ouro",
+ "regiao": "sul",
+ "near": [
+  "Sapê",
+  "Maranduba",
+  "Praia Dura"
+ ],
+ "cor": "#7a5a2b",
+ "acento": "#c9a24a",
+ "logoUrl": "https://www.recantoleoesdeouro.com.br/img/logo.png",
+ "fotos": [
+  "https://www.recantoleoesdeouro.com.br/img/hero-home.jpg",
+  "https://www.recantoleoesdeouro.com.br/img/gal-fachada.jpg",
+  "https://www.recantoleoesdeouro.com.br/img/gal-piscina.jpg",
+  "https://www.recantoleoesdeouro.com.br/img/gal-mezanino.jpg",
+  "https://www.recantoleoesdeouro.com.br/img/gal-churrasqueira.jpg"
+ ],
+ "endereco": "Rua das Margaridas, 501, Praia da Lagoinha, Ubatuba",
+ "whatsapp": "5512988971955",
+ "fonteFotos": "https://www.recantoleoesdeouro.com.br/index.html",
+ "catFotos": {
+  "casa": "https://www.recantoleoesdeouro.com.br/img/gal-fachada.jpg"
+ }
+}

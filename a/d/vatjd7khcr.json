@@ -1,0 +1,26 @@
+{
+ "nome": "Pousada do Marcão",
+ "regiao": "centro",
+ "near": [
+  "Centro",
+  "Itaguá",
+  "Praia Vermelha do Centro"
+ ],
+ "cor": "#0E4C73",
+ "acento": "#F2A33A",
+ "logoUrl": "https://pousadadomarcao.com.br/wp-content/uploads/elementor/thumbs/logo-0123-qgisondt13wyt5hzaljj17591xpzoow9pqk2may2qg.png",
+ "logoClaro": "https://pousadadomarcao.com.br/wp-content/uploads/elementor/thumbs/logo-01-qgispcrilcg2bp6q3rfkya6etk2dmqce8oeh1wzezo.png",
+ "fotos": [
+  "https://pousadadomarcao.com.br/wp-content/uploads/2023/12/019-scaled-1-1536x1152.jpg",
+  "https://pousadadomarcao.com.br/wp-content/uploads/2023/12/010.jpg",
+  "https://pousadadomarcao.com.br/wp-content/uploads/2023/12/022-scaled-1.jpg",
+  "https://pousadadomarcao.com.br/wp-content/uploads/2023/12/013.jpg",
+  "https://pousadadomarcao.com.br/wp-content/uploads/2023/12/018-scaled-1.jpg"
+ ],
+ "endereco": "Rua Engenheiro Francisco Fernandes Filho, 62, Perequê-Açu, Ubatuba",
+ "whatsapp": "5512982694849",
+ "fonteFotos": "https://pousadadomarcao.com.br/",
+ "catFotos": {
+  "casa": "https://pousadadomarcao.com.br/wp-content/uploads/2023/12/019-scaled-1-1536x1152.jpg"
+ }
+}

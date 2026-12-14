@@ -1,0 +1,27 @@
+{
+ "nome": "Suíte Lázaro",
+ "regiao": "centro",
+ "near": [
+  "Domingas Dias",
+  "Sununga",
+  "Saco da Ribeira"
+ ],
+ "cor": "#1C6E8C",
+ "acento": "#F2B45A",
+ "logoUrl": "https://suitelazaro.com.br/images/jkit/items/15.png",
+ "fotos": [
+  "https://suitelazaro.com.br/images/jkit/images/155-big.jpg",
+  "https://suitelazaro.com.br/images/jkit/images/163-big.jpg",
+  "https://suitelazaro.com.br/images/jkit/images/243-big.jpg",
+  "https://suitelazaro.com.br/images/jkit/images/144-big.jpg",
+  "https://suitelazaro.com.br/images/jkit/images/168-big.jpg"
+ ],
+ "lat": -23.500175,
+ "lng": -45.134872,
+ "endereco": "R. Euclides Prado, 335, Lázaro, Ubatuba",
+ "whatsapp": "5512982924466",
+ "fonteFotos": "https://suitelazaro.com.br/pt/gallery-3",
+ "catFotos": {
+  "casa": "https://suitelazaro.com.br/images/jkit/images/155-big.jpg"
+ }
+}

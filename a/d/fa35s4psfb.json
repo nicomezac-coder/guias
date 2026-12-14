@@ -1,0 +1,29 @@
+{
+ "nome": "Pousada Morada da Praia",
+ "regiao": "centro",
+ "near": [
+  "Tenório",
+  "Toninhas",
+  "Itaguá"
+ ],
+ "cor": "#1B5E8A",
+ "acento": "#F5C04A",
+ "logoUrl": "https://pousadamoradadapraia.com.br/wp-content/uploads/2021/07/logo-novo-favicon-300x300.png",
+ "logoBadge": false,
+ "logoH": 110,
+ "fotos": [
+  "https://pousadamoradadapraia.com.br/wp-content/uploads/2024/10/pousada_novo_13.jpg",
+  "https://pousadamoradadapraia.com.br/wp-content/uploads/2024/10/pousada_novo_7.jpg",
+  "https://pousadamoradadapraia.com.br/wp-content/uploads/2024/10/pousada_novo_9.jpg",
+  "https://pousadamoradadapraia.com.br/wp-content/uploads/2024/10/pousada_novo_16.jpg",
+  "https://pousadamoradadapraia.com.br/wp-content/uploads/2024/10/pousada_novo_15.jpg"
+ ],
+ "lat": -23.4703239,
+ "lng": -45.0685713,
+ "endereco": "Rua Engenheiro João Ortiz, 264, Praia Grande, Ubatuba",
+ "whatsapp": "5512996855955",
+ "fonteFotos": "https://pousadamoradadapraia.com.br/",
+ "catFotos": {
+  "casa": "https://pousadamoradadapraia.com.br/wp-content/uploads/2024/10/pousada_novo_13.jpg"
+ }
+}

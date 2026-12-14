@@ -1,0 +1,26 @@
+{
+ "nome": "Chalés Villa do Mar",
+ "regiao": "norte",
+ "near": [
+  "Ubatumirim",
+  "Picinguaba",
+  "Puruba"
+ ],
+ "cor": "#1E5A7E",
+ "acento": "#D9B26F",
+ "logoUrl": "https://www.chalesvilladomar.com.br/media/6897b48e55ec8b2d6bea9880/md",
+ "fotos": [
+  "https://www.chalesvilladomar.com.br/media/6872ed6585cce08d3f905b05",
+  "https://www.chalesvilladomar.com.br/media/6872ed644342de871872350e",
+  "https://www.chalesvilladomar.com.br/media/689fe7c033f57418ec88e516",
+  "https://www.chalesvilladomar.com.br/media/689fe7d8ddd88167ac163893",
+  "https://www.chalesvilladomar.com.br/media/6872ed6459b87c8b7da6d9b7"
+ ],
+ "lat": -23.34238,
+ "lng": -44.88424,
+ "whatsapp": "5511972226461",
+ "fonteFotos": "https://www.chalesvilladomar.com.br/pt/hotsite/6872ecda440cfdd7ea0c1bf7",
+ "catFotos": {
+  "casa": "https://www.chalesvilladomar.com.br/media/6872ed6585cce08d3f905b05"
+ }
+}

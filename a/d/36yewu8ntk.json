@@ -1,0 +1,25 @@
+{
+ "nome": "Pousada Luz da Lua",
+ "regiao": "sul",
+ "near": [
+  "Sapê",
+  "Maranduba",
+  "Praia Dura"
+ ],
+ "cor": "#1f3a5f",
+ "acento": "#e8c35a",
+ "logoUrl": "https://pousadaluzdalua.com.br/wp-content/uploads/2020/07/luz-da-lua-pousada-lagoinha-ubatuba-logo-2-1.png",
+ "fotos": [
+  "https://pousadaluzdalua.com.br/wp-content/uploads/2020/07/luz-da-lua-pousada-lagoinha-ubatuba-35.jpg",
+  "https://pousadaluzdalua.com.br/wp-content/uploads/2020/07/luz-da-lua-pousada-lagoinha-ubatuba-56.jpg",
+  "https://pousadaluzdalua.com.br/wp-content/uploads/2020/07/luz-da-lua-pousada-lagoinha-ubatuba-55.jpg",
+  "https://pousadaluzdalua.com.br/wp-content/uploads/2020/07/luz-da-lua-pousada-lagoinha-ubatuba-46.jpg",
+  "https://pousadaluzdalua.com.br/wp-content/uploads/2020/07/luz-da-lua-pousada-lagoinha-ubatuba-22.jpg"
+ ],
+ "endereco": "Rua dos Crisântemos, 214, Condomínio Samola, Lagoinha, Ubatuba",
+ "whatsapp": "5512997700650",
+ "fonteFotos": "https://pousadaluzdalua.com.br/",
+ "catFotos": {
+  "casa": "https://pousadaluzdalua.com.br/wp-content/uploads/2020/07/luz-da-lua-pousada-lagoinha-ubatuba-35.jpg"
+ }
+}

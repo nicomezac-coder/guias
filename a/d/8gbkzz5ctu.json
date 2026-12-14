@@ -1,0 +1,27 @@
+{
+ "nome": "Hotel Pousada Rio Mar",
+ "regiao": "centro",
+ "near": [
+  "Centro",
+  "Itaguá",
+  "Barra Seca"
+ ],
+ "cor": "#1F4E79",
+ "acento": "#F2A541",
+ "logoUrl": "https://www.hotelpousadariomar.com.br/template/images/logotipo-hotel-pousada-rio-mar.png",
+ "fotos": [
+  "https://www.hotelpousadariomar.com.br/template/images/galeria/fotos/grande/foto-hotel-pousada-rio-mar-em-ubatuba-sao-paulo-14.jpg",
+  "https://www.hotelpousadariomar.com.br/template/images/banners/hotel-pousada-rio-mar-ubatuba-sao-paulo.png",
+  "https://www.hotelpousadariomar.com.br/template/images/galeria/fotos/grande/foto-hotel-pousada-rio-mar-sala-de-estar-01.jpg",
+  "https://h-img1.cloudbeds.com/uploads/186811/suite_familia_19_5~~600b846114242.jpg",
+  "https://h-img3.cloudbeds.com/uploads/186811/quarto_duplo_novo_2020~~5f2d61570fe3f.jpg"
+ ],
+ "lat": -23.43300819,
+ "lng": -45.09098053,
+ "endereco": "Rua Frederico Chopim, 31, Perequê-Açu, Ubatuba",
+ "whatsapp": "5512997118353",
+ "fonteFotos": "https://www.hotelpousadariomar.com.br/hotel-pousada-ubatuba-sp-galeria-de-fotos-acomodacoes-area-de-lazer",
+ "catFotos": {
+  "casa": "https://www.hotelpousadariomar.com.br/template/images/galeria/fotos/grande/foto-hotel-pousada-rio-mar-sala-de-estar-01.jpg"
+ }
+}

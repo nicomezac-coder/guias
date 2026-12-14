@@ -1,0 +1,27 @@
+{
+ "nome": "Recanto Soga Chalés",
+ "regiao": "sul",
+ "near": [
+  "Sapê",
+  "Lagoinha",
+  "Praia Dura"
+ ],
+ "cor": "#2E6B4F",
+ "acento": "#E0A84A",
+ "logoUrl": "https://recantosoga.com.br/wp-content/uploads/2019/08/logo-soga.png",
+ "fotos": [
+  "https://recantosoga.com.br/wp-content/uploads/2019/08/dsc-8033-redimensionada-2.jpg",
+  "https://recantosoga.com.br/wp-content/uploads/2019/08/dsc-8035-redimensionada-2.jpg",
+  "https://recantosoga.com.br/wp-content/uploads/2019/08/dsc-8039-redimensionada-2.jpg",
+  "https://recantosoga.com.br/wp-content/uploads/2019/08/dsc-8048-redimensionada-2.jpg",
+  "https://recantosoga.com.br/wp-content/uploads/2019/08/dsc-8057-redimensionada-1.jpg"
+ ],
+ "lat": -23.5388077,
+ "lng": -45.2317482,
+ "endereco": "Av. Srg. Neraldino Rosa dos Santos, 611, Maranduba, Ubatuba",
+ "whatsapp": "5512996045261",
+ "fonteFotos": "https://recantosoga.com.br/galeria-de-fotos-pousada-ubatuba/",
+ "catFotos": {
+  "casa": "https://recantosoga.com.br/wp-content/uploads/2019/08/dsc-8033-redimensionada-2.jpg"
+ }
+}

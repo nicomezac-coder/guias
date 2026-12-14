@@ -1,0 +1,25 @@
+{
+ "nome": "Chalés e Pousada Manobra",
+ "regiao": "centro",
+ "near": [
+  "Itaguá",
+  "Perequê-Açu",
+  "Praia Vermelha do Centro"
+ ],
+ "cor": "#2E5E3A",
+ "acento": "#E07B2E",
+ "logoUrl": "https://manobra.com.br/wp-content/uploads/2017/12/logo_chales_pousada_manobra_250-min.png",
+ "fotos": [
+  "https://naturam.com.br/wp-content/uploads/2017/10/fachada-1-1.jpg",
+  "https://manobra.com.br/wp-content/uploads/2017/12/casinha1-4g.jpg",
+  "https://naturam.com.br/wp-content/uploads/2017/10/Pousada-Manobra-Ubatuba-Centro-1.jpg",
+  "https://naturam.com.br/wp-content/uploads/2017/10/apto-3.jpg",
+  "https://naturam.com.br/wp-content/uploads/2017/10/Pousada-Manobra-Ubatuba-Centro-5.jpg"
+ ],
+ "endereco": "Rua Dom João III, 482, Centro, Ubatuba",
+ "whatsapp": "5512991410056",
+ "fonteFotos": "https://naturam.com.br/pousada-manobra/",
+ "catFotos": {
+  "casa": "https://naturam.com.br/wp-content/uploads/2017/10/fachada-1-1.jpg"
+ }
+}

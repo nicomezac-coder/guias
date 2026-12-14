@@ -1,0 +1,28 @@
+{
+ "nome": "Casa Tribus Itamambuca",
+ "regiao": "norte",
+ "near": [
+  "Félix",
+  "Vermelha do Norte",
+  "Prumirim"
+ ],
+ "cor": "#3E5B3A",
+ "acento": "#C8834A",
+ "logoUrl": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/21/d8/a3/db/logo.jpg?w=500&h=300&s=1",
+ "logoFundo": "branco",
+ "fotos": [
+  "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/21/54/cf/d6/casa-tribus-itamambuca.jpg?w=700&h=400&s=1",
+  "https://images.trvl-media.com/lodging/79000000/78170000/78169200/78169150/f9210245.jpg?impolicy=fcrop&w=1200&h=800",
+  "https://images.trvl-media.com/lodging/79000000/78170000/78169200/78169150/88986f19.jpg?impolicy=fcrop&w=1200&h=800",
+  "https://images.trvl-media.com/lodging/79000000/78170000/78169200/78169150/41fb7dfa.jpg?impolicy=fcrop&w=1200&h=800",
+  "https://images.trvl-media.com/lodging/79000000/78170000/78169200/78169150/1e8738b2.jpg?impolicy=fcrop&w=1200&h=800"
+ ],
+ "lat": -23.4055,
+ "lng": -45.0147,
+ "endereco": "Rua dos Coqueiros, 90, Vila de Itamambuca, Ubatuba",
+ "whatsapp": "5511997850015",
+ "fonteFotos": "https://www.expedia.com/es/Ubatuba-Hoteles-Casa-Tribus-Itamambuca.h78169150.Informacion-Hotel",
+ "catFotos": {
+  "casa": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/21/54/cf/d6/casa-tribus-itamambuca.jpg?w=700&h=400&s=1"
+ }
+}

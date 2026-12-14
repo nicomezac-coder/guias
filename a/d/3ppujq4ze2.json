@@ -1,0 +1,24 @@
+{
+ "nome": "Chalés de Ubatuba",
+ "regiao": "sul",
+ "near": [
+  "Lagoinha",
+  "Sapê",
+  "Praia Dura"
+ ],
+ "cor": "#1b6f8a",
+ "acento": "#f4a52b",
+ "logoUrl": "https://static.wixstatic.com/media/72ab38_79165057a203470e9e149832ccdd4893~mv2.png",
+ "fotos": [
+  "https://static.wixstatic.com/media/72ab38_4d2767d7ec904e37bb258dcff259bd3b~mv2.jpg",
+  "https://static.wixstatic.com/media/72ab38_85eb1a19e5584d11bf2ca84614362e0f~mv2.jpg",
+  "https://static.wixstatic.com/media/72ab38_62ea9907231f41959b4984030ada4b3a~mv2.jpg",
+  "https://static.wixstatic.com/media/72ab38_e855aa8b0822435880a515eeb65ed2d6~mv2.jpg"
+ ],
+ "endereco": "Rua Sargento Luis Ribeiro Pires, 238 (Condomínio Aruba), Maranduba, Ubatuba",
+ "whatsapp": "5512997146109",
+ "fonteFotos": "https://www.chalesdeubatuba.com.br/",
+ "catFotos": {
+  "casa": "https://static.wixstatic.com/media/72ab38_4d2767d7ec904e37bb258dcff259bd3b~mv2.jpg"
+ }
+}

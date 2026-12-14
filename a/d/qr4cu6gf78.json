@@ -1,0 +1,27 @@
+{
+ "nome": "Pousada Gaivotas Maranduba",
+ "regiao": "sul",
+ "near": [
+  "Sapê",
+  "Lagoinha",
+  "Praia Dura"
+ ],
+ "cor": "#8A1F1D",
+ "acento": "#F2C14E",
+ "logoUrl": "https://hweb-images.br-se1.magaluobjects.com/5e41856aacb694ec54ff6fe3/40c3295f7d6145fd8149bf171e6e3f0b.png",
+ "fotos": [
+  "https://hweb-images.br-se1.magaluobjects.com/5e41856aacb694ec54ff6fe3/6dbe2d176c1047fe87a421ef2ae01429.jpg",
+  "https://hweb-images.br-se1.magaluobjects.com/5e41856aacb694ec54ff6fe3/ffdf337661f64c5aaaa497d5e1e3896d.jpg",
+  "https://hweb-images.br-se1.magaluobjects.com/5e41856aacb694ec54ff6fe3/5e38a32438ca42c9a3641787f5dd1a37.jpg",
+  "https://hweb-images.br-se1.magaluobjects.com/5e41856aacb694ec54ff6fe3/02136004ec1c48ceae80a077b7ec19d4.jpg",
+  "https://hweb-images.br-se1.magaluobjects.com/5e41856aacb694ec54ff6fe3/b1e49b0969e44108b2c2f1e90bf04853.jpg"
+ ],
+ "lat": -23.542801,
+ "lng": -45.2311237,
+ "endereco": "Rua Sargento Euber Queiroz Jr, 39, Maranduba, Ubatuba",
+ "whatsapp": "5512982662390",
+ "fonteFotos": "https://www.gaivotasdemaranduba.com.br/",
+ "catFotos": {
+  "casa": "https://hweb-images.br-se1.magaluobjects.com/5e41856aacb694ec54ff6fe3/1eb6cd39cdcd44c08e760430fc4e3a7f.png"
+ }
+}

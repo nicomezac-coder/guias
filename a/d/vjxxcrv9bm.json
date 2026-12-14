@@ -1,0 +1,27 @@
+{
+ "nome": "Pousada Picinguaba Sobre as Ondas",
+ "regiao": "norte",
+ "near": [
+  "Praia da Fazenda",
+  "Ubatumirim",
+  "Cambury"
+ ],
+ "cor": "#1F5F7A",
+ "acento": "#E8B04A",
+ "logoUrl": "https://picinguabasobreasondas.com.br/images/jkit/items/15.png",
+ "fotos": [
+  "https://picinguabasobreasondas.com.br/images/jkit/images/155-big.jpg",
+  "https://picinguabasobreasondas.com.br/images/jkit/images/207-big.jpg",
+  "https://picinguabasobreasondas.com.br/images/jkit/images/201-big.jpg",
+  "https://picinguabasobreasondas.com.br/images/jkit/images/210-big.jpg",
+  "https://picinguabasobreasondas.com.br/images/jkit/images/204-big.jpg"
+ ],
+ "lat": -23.378,
+ "lng": -44.838,
+ "endereco": "Avenida Beira Mar, 245, Picinguaba, Ubatuba",
+ "whatsapp": "5512997410932",
+ "fonteFotos": "https://picinguabasobreasondas.com.br/pt/galeria",
+ "catFotos": {
+  "casa": "https://picinguabasobreasondas.com.br/images/jkit/images/155-big.jpg"
+ }
+}

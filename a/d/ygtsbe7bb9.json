@@ -1,0 +1,27 @@
+{
+ "nome": "Recanto Maranduba",
+ "regiao": "sul",
+ "near": [
+  "Lagoinha",
+  "Sapê",
+  "Praia Dura"
+ ],
+ "cor": "#0e4d64",
+ "acento": "#f2b134",
+ "logoClaro": "https://recantomaranduba.com.br/images/logo-recanto-maranduba-letras-blancas_Pequeno.png",
+ "fotos": [
+  "https://recantomaranduba.com.br/images/jkit/images/126-big.jpg",
+  "https://recantomaranduba.com.br/images/jkit/images/54-big.jpg",
+  "https://recantomaranduba.com.br/images/jkit/images/127-big.jpg",
+  "https://recantomaranduba.com.br/images/jkit/images/55-big.jpg",
+  "https://recantomaranduba.com.br/images/jkit/images/47-big.jpg"
+ ],
+ "lat": -23.539513,
+ "lng": -45.231606,
+ "endereco": "Rua Sargento Luís Ribeiro Pires, 199, Maranduba, Ubatuba",
+ "whatsapp": "5512982894433",
+ "fonteFotos": "https://recantomaranduba.com.br/en/location",
+ "catFotos": {
+  "casa": "https://recantomaranduba.com.br/images/jkit/images/126-big.jpg"
+ }
+}

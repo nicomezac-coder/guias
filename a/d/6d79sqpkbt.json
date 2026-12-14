@@ -1,0 +1,23 @@
+{
+ "nome": "Casa Itamambuca 19",
+ "regiao": "norte",
+ "near": [
+  "Félix",
+  "Vermelha do Norte",
+  "Prumirim"
+ ],
+ "cor": "#2E6B5E",
+ "acento": "#E9C46A",
+ "fotos": [
+  "https://www.itamambuca.net/uploads/4/4/6/6/446657/20200602-111912_orig.jpg",
+  "https://www.itamambuca.net/uploads/4/4/6/6/446657/44b74fdb-af75-4157-b999-f04d3c8f7e82-2-c-pia_orig.jpg",
+  "https://www.itamambuca.net/uploads/4/4/6/6/446657/20200602-120255_orig.jpg",
+  "https://www.itamambuca.net/uploads/4/4/6/6/446657/img-0415_orig.jpg",
+  "https://www.itamambuca.net/uploads/4/4/6/6/446657/20200602-113000_orig.jpg"
+ ],
+ "whatsapp": "5512991847841",
+ "fonteFotos": "https://www.itamambuca.net/",
+ "catFotos": {
+  "casa": "https://www.itamambuca.net/uploads/4/4/6/6/446657/20200602-111912_orig.jpg"
+ }
+}

@@ -1,0 +1,25 @@
+{
+ "nome": "Pacífico Sul Suítes",
+ "regiao": "norte",
+ "near": [
+  "Praia da Justa",
+  "Prumirim",
+  "Puruba"
+ ],
+ "cor": "#1B4E6B",
+ "acento": "#F2A65A",
+ "logoUrl": "https://static.wixstatic.com/media/c8d194_9d007c30b2674b9391fb08acc32f6258~mv2.png",
+ "fotos": [
+  "https://static.wixstatic.com/media/c8d194_02d069cd315d47ea83554005e3da80b2~mv2.jpg",
+  "https://static.wixstatic.com/media/c8d194_4de1cabbae054addbedd8540bec8c0bf~mv2.png",
+  "https://static.wixstatic.com/media/6fa2ca_9c0029f8c9dd42b2b86bc2db19607c8d~mv2.jpeg",
+  "https://static.wixstatic.com/media/6fa2ca_9624364dd90942ed87cc95f79bf5e485~mv2.jpg",
+  "https://static.wixstatic.com/media/0fc59b_7053bb1a4aa447948574e063b3dd9263~mv2.jpg"
+ ],
+ "endereco": "BR-101 Km 19,5, Rua Canto do Mar, 120, Ubatumirim, Ubatuba",
+ "whatsapp": "5511997041313",
+ "fonteFotos": "https://www.pacificosulsuites.com.br/",
+ "catFotos": {
+  "casa": "https://static.wixstatic.com/media/c8d194_4de1cabbae054addbedd8540bec8c0bf~mv2.png"
+ }
+}

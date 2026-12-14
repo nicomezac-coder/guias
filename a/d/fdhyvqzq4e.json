@@ -1,0 +1,25 @@
+{
+ "nome": "Pousada Morada das Toninhas",
+ "regiao": "centro",
+ "near": [
+  "Enseada",
+  "Praia Grande",
+  "Saco da Ribeira"
+ ],
+ "cor": "#1B5E7A",
+ "acento": "#E8B04B",
+ "logoUrl": "https://praiadastoninhas.com.br/wp-content/uploads/2025/12/logo-Morada-transparente.png",
+ "fotos": [
+  "https://praiadastoninhas.com.br/wp-content/uploads/2025/12/698398595.jpg",
+  "https://praiadastoninhas.com.br/wp-content/uploads/2026/12/Banner-Morada-2-otimizado.webp",
+  "https://praiadastoninhas.com.br/wp-content/uploads/2025/12/165738471-edited.jpg",
+  "https://praiadastoninhas.com.br/wp-content/uploads/2025/12/698391000-edited.jpg",
+  "https://praiadastoninhas.com.br/wp-content/uploads/2025/12/165456331.jpg"
+ ],
+ "endereco": "Rua Vereador Ari de Carvalho, 121, Praia das Toninhas, Ubatuba",
+ "whatsapp": "5512997299649",
+ "fonteFotos": "https://praiadastoninhas.com.br/",
+ "catFotos": {
+  "casa": "https://praiadastoninhas.com.br/wp-content/uploads/2025/12/698398595.jpg"
+ }
+}

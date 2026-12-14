@@ -1,0 +1,25 @@
+{
+ "nome": "Pousada Recanto dos Amigos",
+ "regiao": "centro",
+ "near": [
+  "Centro",
+  "Itaguá",
+  "Praia Vermelha do Centro"
+ ],
+ "cor": "#1F6F8B",
+ "acento": "#F4C95D",
+ "fotos": [
+  "https://www.pousadarecantodosamigos.com.br/assets/destaque-1.jpeg",
+  "https://www.pousadarecantodosamigos.com.br/assets/destaque-2.jpeg",
+  "https://www.pousadarecantodosamigos.com.br/assets/destaque-3.jpeg",
+  "https://www.pousadarecantodosamigos.com.br/assets/destaque-4.jpeg",
+  "https://www.pousadarecantodosamigos.com.br/assets/destaque-5.jpeg"
+ ],
+ "googleNota": "4,3 com 320 avaliações",
+ "endereco": "Av. Gov. Abreu Sodré, 1529, Perequê-Açu, Ubatuba",
+ "whatsapp": "5512991182778",
+ "fonteFotos": "https://www.pousadarecantodosamigos.com.br/",
+ "catFotos": {
+  "casa": "https://www.pousadarecantodosamigos.com.br/assets/destaque-1.jpeg"
+ }
+}

@@ -1,0 +1,22 @@
+{
+ "nome": "Suítes Puruba",
+ "regiao": "norte",
+ "near": [
+  "Ubatumirim",
+  "Itamambuca",
+  "Prumirim"
+ ],
+ "cor": "#3E6B3A",
+ "acento": "#D98E3F",
+ "fotos": [
+  "https://static.wixstatic.com/media/646369_bf9272e0d58948bd8912f81e51b47fda~mv2.jpg",
+  "https://static.wixstatic.com/media/646369_238d796d775c4bdcacb3a02bd09d6231~mv2_d_4128_2322_s_2.jpg",
+  "https://static.wixstatic.com/media/646369_68cb5a97f33a4019a4a7caf84b849aef~mv2.jpg",
+  "https://static.wixstatic.com/media/646369_1244c4e5c9c7447f975b1cf7708bb554~mv2.jpg"
+ ],
+ "whatsapp": "5511996987159",
+ "fonteFotos": "https://www.suitespuruba.com/a-casa",
+ "catFotos": {
+  "casa": "https://static.wixstatic.com/media/646369_bf9272e0d58948bd8912f81e51b47fda~mv2.jpg"
+ }
+}

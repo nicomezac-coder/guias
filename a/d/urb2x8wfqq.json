@@ -1,0 +1,25 @@
+{
+ "nome": "Pousada Canto de Itamambuca",
+ "regiao": "norte",
+ "near": [
+  "Félix",
+  "Vermelha do Norte",
+  "Prumirim"
+ ],
+ "cor": "#2F5D50",
+ "acento": "#D9A35B",
+ "logoUrl": "https://cantoitamambuca.com.br/wp-content/uploads/2023/09/logo-2.png",
+ "fotos": [
+  "https://cantoitamambuca.com.br/wp-content/uploads/2023/09/piscina02-1024x768.jpg",
+  "https://cantoitamambuca.com.br/wp-content/uploads/2023/09/canto-de-itamambuca-6-e1693938635790.jpg",
+  "https://cantoitamambuca.com.br/wp-content/uploads/2023/09/canto-de-itamambuca-12-e1693938619274.jpg",
+  "https://cantoitamambuca.com.br/wp-content/uploads/2025/07/IMG_8767.jpg",
+  "https://cantoitamambuca.com.br/wp-content/uploads/2025/07/IMG_8695.jpg"
+ ],
+ "endereco": "Rua Manoel Soares da Silva, 1060, Itamambuca, Ubatuba",
+ "whatsapp": "5521968275734",
+ "fonteFotos": "https://cantoitamambuca.com.br/",
+ "catFotos": {
+  "casa": "https://cantoitamambuca.com.br/wp-content/uploads/2023/09/piscina02-1024x768.jpg"
+ }
+}
