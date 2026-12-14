@@ -1,5 +1,5 @@
 {
- "updated": "14/12/2026 05:52",
+ "updated": "14/12/2026 17:16",
  "items": [
   {
    "data": "2026-12-14",
@@ -79,17 +79,6 @@
    "status": "confirmado"
   },
   {
-   "data": "2026-12-20",
-   "hora": "0h (virada de sáb para dom)",
-   "titulo": "Flash Noel: festa flashback com banda 1406 e DJs Guará e Regis",
-   "local": "Varanda Espetinhos (Av. Armando Barros Pereira, 349)",
-   "bairro": "Praia Grande",
-   "tipo": "dj",
-   "preco": "ingresso no Sympla",
-   "fonte": "https://www.vibeindex.com.br/event/ubatuba-sp-flash-noel-a-maior-festa-flashback-do-litoral-norte-sp-dec-20-2026",
-   "status": "confirmado"
-  },
-  {
    "data": "2026-12-19",
    "hora": "19h",
    "titulo": "Ubafest: Samba do Banana",
@@ -109,6 +98,17 @@
    "tipo": "forro",
    "preco": "R$ 20 (1º lote)",
    "fonte": "https://tocaonde.com.br/events/370619-trio-juazeiro-mucuna-ubatuba",
+   "status": "confirmado"
+  },
+  {
+   "data": "2026-12-20",
+   "hora": "0h (virada de sáb para dom)",
+   "titulo": "Flash Noel: festa flashback com banda 1406 e DJs Guará e Regis",
+   "local": "Varanda Espetinhos (Av. Armando Barros Pereira, 349)",
+   "bairro": "Praia Grande",
+   "tipo": "dj",
+   "preco": "ingresso no Sympla",
+   "fonte": "https://www.vibeindex.com.br/event/ubatuba-sp-flash-noel-a-maior-festa-flashback-do-litoral-norte-sp-dec-20-2026",
    "status": "confirmado"
   },
   {
