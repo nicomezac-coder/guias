@@ -20,6 +20,7 @@ svg.i{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2;stroke
 .glass{background:var(--glass);-webkit-backdrop-filter:blur(18px) saturate(1.4);backdrop-filter:blur(18px) saturate(1.4);border:1px solid rgba(255,255,255,.55);box-shadow:0 18px 40px -18px rgba(30,15,5,.35),inset 0 1px 0 rgba(255,255,255,.7)}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
+<style>.cat>video{position:absolute!important;inset:0;width:100%;height:100%;object-fit:cover;z-index:0}</style>
 </head>
 <body class="sample">
 
@@ -409,7 +410,7 @@ const V={
   return `<div class="chips" style="--d:${di++}" role="group" aria-label="Perfil">${PROFILES.map(x=>`<button data-prof="${x.k}" aria-pressed="${x.k===p.k}">${esc(L(x.t))}</button>`).join("")}</div>
   <a class="alert rain" style="--d:${di++}" href="https://www.climatempo.com.br/previsao-do-tempo/15-dias/cidade/570/ubatuba-sp" target="_blank" rel="noopener">${I("ext")}<span><b>${L(["Vai chover?","¿Va a llover?","Will it rain?"])}</b> ${L(["Previsão de 15 dias para Ubatuba, com chance de chuva","Pronóstico de 15 días con probabilidad de lluvia","15-day forecast with rain chance"])}</span></a>
   <a class="alert" style="--d:${di++}" href="https://cetesb.sp.gov.br/praias/boletim-semanal/" target="_blank" rel="noopener">${I("ext")}<span>${L(["Antes do banho: balneabilidade da semana (CETESB)","Antes de bañarte: calidad del agua","Before swimming: water quality"])}</span></a>
-  ${surf}<div class="bl">${list.map(beachRow).join("")}</div>${(C.falls&&C.falls.length)?fallsBlock():""}
+  ${p.k==="surf"?surf:""}<div class="bl">${list.map(beachRow).join("")}</div>${p.all?surf:""}${(C.falls&&C.falls.length)?fallsBlock():""}
   ${g(`<h3>${L(["Câmeras das praias ao vivo","Cámaras en vivo","Live beach cams"])}</h3><div class="links">${link("https://www.cxtv.com.br/camera-ao-vivo/ubatuba","CXTV",["Enseada, Toninhas, Praia Grande, Tenório","Varias playas","Several beaches"],"cam")}${link("https://ubacam.com.br/praias/","Ubacam",["Itamambuca, Perequê-Açu e mais","Varias playas","Several beaches"],"cam")}</div>`)}
   <p class="note" style="--d:${di++}"><span style="color:#2ea06e">●</span> ${L(["crianças","niños","kids"])} &nbsp;<span style="color:#f2a541">●</span> ${L(["protegida do vento sul","protegida del viento sur","sheltered from south wind"])} &nbsp;<span style="color:#2868c8">●</span> surf</p>`},
 
@@ -533,7 +534,7 @@ $("#mkPng").onclick=()=>{const W=1748,H=2480,cv=document.createElement("canvas")
 if(MODE!=="demo"){const sg=$('.seg[aria-label="Modo"]');if(sg)sg.style.display="none"}
 if(!HOST){const ob=$("#openPlate");if(ob)ob.style.display="none"}
 renderHome();
-if(TOUR){prof=prof||"all";const c=k=>document.querySelector(`.cat[data-v="${k}"]`);const st=[[900,()=>scrollTo({top:430,behavior:"smooth"})],[2500,()=>openView("praias",c("praias"))],[3600,()=>$("#view").scrollTo({top:300,behavior:"smooth"})],[4600,()=>{const b=document.querySelector("#vBody [data-b]");b&&b.click()}],[6400,()=>closeView()],[7300,()=>openView("agenda",c("agenda"))],[8400,()=>$("#view").scrollTo({top:260,behavior:"smooth"})],[9900,()=>closeView()],[10800,()=>{const k=c("bemestar")?"bemestar":"transito";openView(k,c(k))}],[12000,()=>$("#view").scrollTo({top:240,behavior:"smooth"})],[13600,()=>closeView()],[14300,()=>scrollTo({top:0,behavior:"smooth"})]];st.forEach(([t,f])=>setTimeout(f,t))}
+/*v9*/if(TOUR){prof=null;try{localStorage.removeItem("gProf")}catch(e){}const c=k=>document.querySelector(`.cat[data-v="${k}"]`);const st=[[900,()=>scrollTo({top:430,behavior:"smooth"})],[2300,()=>openView("praias",c("praias"))],[3900,()=>{const b=document.querySelector('#profs [data-p="familia"]');b&&b.click()}],[5600,()=>$("#view").scrollTo({top:330,behavior:"smooth"})],[6600,()=>{const b=document.querySelector("#vBody [data-b]");b&&b.click()}],[8200,()=>closeView()],[9000,()=>openView("agenda",c("agenda"))],[10100,()=>$("#view").scrollTo({top:260,behavior:"smooth"})],[11600,()=>closeView()],[12400,()=>{const k=c("bemestar")?"bemestar":"transito";openView(k,c(k))}],[13600,()=>$("#view").scrollTo({top:240,behavior:"smooth"})],[15000,()=>closeView()],[15700,()=>scrollTo({top:0,behavior:"smooth"})]];st.forEach(([t,f])=>setTimeout(f,t))}
 /* Agenda Viva central: todas as guias leem a mesma fonte, atualizada pela IA. Sem rede, usa o arquivo embutido. */
 if(C.agendaUrl){try{const ac=new AbortController();setTimeout(()=>ac.abort(),5000);fetch(C.agendaUrl+(C.agendaUrl.includes("?")?"&":"?")+"t="+Date.now(),{cache:"no-store",signal:ac.signal}).then(r=>r.ok?r.json():null).then(j=>{if(j&&Array.isArray(j.items)){AG=j;if(cur==="agenda")fillView("agenda")}}).catch(()=>{})}catch(e){}}
 }

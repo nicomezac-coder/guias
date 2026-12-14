@@ -1,0 +1,26 @@
+{
+ "nome": "Pousada Praia Grande",
+ "regiao": "centro",
+ "cor": "#232323",
+ "acento": "#ffb300",
+ "logoUrl": "d/ffkjezpq-logo.png",
+ "logoClaro": "d/ffkjezpq-logo.png",
+ "logoBadge": false,
+ "fotos": [
+  "https://www.kayak.com/rimg/himg/e3/83/a0/expedia_group-3724630-101322842-502353.jpg",
+  "https://www.kayak.com/rimg/himg/3b/bf/07/expedia_group-3724630-154922901-613290.jpg",
+  "https://www.kayak.com/rimg/himg/ca/ce/88/expedia_group-3724630-143504522-507860.jpg",
+  "https://www.kayak.com/rimg/himg/c5/5a/3c/expedia_group-3724630-162931718-618735.jpg"
+ ],
+ "catFotos": {
+  "casa": "https://www.kayak.com/rimg/himg/3b/bf/07/expedia_group-3724630-154922901-613290.jpg"
+ },
+ "endereco": "Rua José Vieira Mendes, 68, Praia Grande, Ubatuba",
+ "whatsapp": "5512996691963",
+ "near": [
+  "Praia Grande",
+  "Itaguá",
+  "Tenório"
+ ],
+ "fonteFotos": "https://www.kayak.com/Ubatuba-Hotels-Praia-Grande-Hostel.3724630.ksp"
+}
