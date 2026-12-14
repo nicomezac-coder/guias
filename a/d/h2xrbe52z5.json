@@ -1,6 +1,22 @@
 {
  "nome": "Pousada Ubatuba Itaguá",
  "regiao": "centro",
+ "near": [
+  "Itaguá",
+  "Centro",
+  "Praia Grande"
+ ],
+ "fotos": [
+  "https://www.kayak.com/rimg/himg/d8/20/b3/expedia_group-2783381-31541333-239188.jpg",
+  "https://www.kayak.com/rimg/himg/be/61/bb/expedia_group-2783381-131991132-226822.jpg",
+  "https://www.kayak.com/rimg/himg/62/b3/5c/expedia_group-2783381-240448634-320545.jpg",
+  "https://www.kayak.com/rimg/himg/ca/f7/4a/expedia_group-2783381-117097580-245651.jpg",
+  "https://www.kayak.com/rimg/himg/96/24/99/expedia_group-2783381-86124652-291856.jpg"
+ ],
+ "catFotos": {
+  "casa": "https://www.kayak.com/rimg/himg/d8/20/b3/expedia_group-2783381-31541333-239188.jpg"
+ },
  "endereco": "Rua Tapajós, 171, Itaguá, Ubatuba",
- "whatsapp": "5512992477869"
+ "whatsapp": "5512992477869",
+ "fonteFotos": "https://www.kayak.com/Ubatuba-Hotels-Pousada-Ubatuba-Itagua.2783381.ksp"
 }

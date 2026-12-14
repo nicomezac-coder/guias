@@ -1,6 +1,25 @@
 {
  "nome": "Pousada da Rose",
  "regiao": "norte",
+ "near": [
+  "Félix",
+  "Itamambuca",
+  "Prumirim"
+ ],
+ "logoUrl": "https://pousadadarose.com.br/wp-content/uploads/2026/11/pousada-rose-felix-favicon-1-300x300.png",
+ "logoBadge": false,
+ "logoH": 100,
+ "fotos": [
+  "https://pousadadarose.com.br/wp-content/themes/pousada-da-rose/assets/fotos/vista-aerea-pousada-da-rose-e-mar-praia-do-felix-01.webp",
+  "https://pousadadarose.com.br/wp-content/themes/pousada-da-rose/assets/fotos/rose-galeria/rose-fachada-suites-entre-arvores-1200.webp",
+  "https://pousadadarose.com.br/wp-content/themes/pousada-da-rose/assets/fotos/piscina-pousada-da-rose-02.webp",
+  "https://pousadadarose.com.br/wp-content/themes/pousada-da-rose/assets/fotos/area-social-pousada-da-rose-04.webp",
+  "https://pousadadarose.com.br/wp-content/themes/pousada-da-rose/assets/fotos/salao-do-cafe-da-manha-pousada-da-rose-01.webp"
+ ],
+ "catFotos": {
+  "casa": "https://pousadadarose.com.br/wp-content/themes/pousada-da-rose/assets/fotos/rose-galeria/rose-fachada-suites-entre-arvores-1200.webp"
+ },
  "endereco": "Rua A, 20, Praia do Félix, Ubatuba",
- "whatsapp": "5512996753551"
+ "whatsapp": "5512996753551",
+ "fonteFotos": "https://pousadadarose.com.br/"
 }

@@ -1,7 +1,23 @@
 {
  "nome": "Flats do Félix",
  "regiao": "norte",
- "logoUrl": "http://flatsdofelix.com.br/wp-content/uploads/2020/08/Logo-01-web.png",
+ "near": [
+  "Félix",
+  "Itamambuca",
+  "Prumirim"
+ ],
+ "logoUrl": "https://flatsdofelix.com.br/wp-content/uploads/2020/08/Logo-01-web.png",
+ "fotos": [
+  "https://flatsdofelix.com.br/wp-content/uploads/2021/07/Flats-1.jpg",
+  "https://flatsdofelix.com.br/wp-content/uploads/2021/07/Flats-2.jpg",
+  "https://flatsdofelix.com.br/wp-content/uploads/2020/08/Apartamentos-01-web.jpg",
+  "https://flatsdofelix.com.br/wp-content/uploads/2021/03/Instalacoes-03.jpg",
+  "https://flatsdofelix.com.br/wp-content/uploads/2021/07/Flats-3.jpg"
+ ],
+ "catFotos": {
+  "casa": "https://flatsdofelix.com.br/wp-content/uploads/2021/07/Flats-1.jpg"
+ },
  "endereco": "Praia do Félix, km 32,5 da Rio-Santos, Ubatuba",
- "whatsapp": "5512997183900"
+ "whatsapp": "5512997183900",
+ "fonteFotos": "https://flatsdofelix.com.br/as-instalacoes/"
 }

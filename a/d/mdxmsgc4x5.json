@@ -1,7 +1,24 @@
 {
  "nome": "Villa Sapê",
  "regiao": "sul",
+ "near": [
+  "Sapê",
+  "Maranduba",
+  "Lagoinha"
+ ],
  "logoUrl": "https://new.villasape.com.br/wp/wp-content/uploads/2026/12/logo-villa-sape.svg",
+ "logoClaro": "https://new.villasape.com.br/wp/wp-content/uploads/2026/12/logo-villa-sape-white.svg",
+ "fotos": [
+  "https://new.villasape.com.br/wp/wp-content/uploads/2026/11/villa-sape-010.jpg",
+  "https://new.villasape.com.br/wp/wp-content/uploads/2026/11/4-duplex-mar-1-1024x684.jpg",
+  "https://new.villasape.com.br/wp/wp-content/uploads/2026/11/1.master-selva-1024x684.jpg",
+  "https://new.villasape.com.br/wp/wp-content/uploads/2026/11/bar-1024x538.jpg",
+  "https://new.villasape.com.br/wp/wp-content/uploads/2026/11/2.master-tribo-1024x684.jpg"
+ ],
+ "catFotos": {
+  "casa": "https://new.villasape.com.br/wp/wp-content/uploads/2026/11/villa-sape-010.jpg"
+ },
  "endereco": "Rua Marginal A, 341, Praia do Sapê, Ubatuba",
- "whatsapp": "5511999527500"
+ "whatsapp": "5511999527500",
+ "fonteFotos": "https://new.villasape.com.br/"
 }

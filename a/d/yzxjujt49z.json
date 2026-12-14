@@ -1,8 +1,25 @@
 {
  "nome": "Chalés do Sapê",
  "regiao": "sul",
+ "near": [
+  "Sapê",
+  "Maranduba",
+  "Lagoinha"
+ ],
  "cor": "#0e1f2e",
  "logoUrl": "https://www.chalesdosape.com.br/images/logo.png",
+ "fotos": [
+  "https://www.chalesdosape.com.br/images/chale03-02.jpeg",
+  "https://www.chalesdosape.com.br/images/localizacao.jpeg",
+  "https://www.chalesdosape.com.br/images/chale02-2.png",
+  "https://www.chalesdosape.com.br/images/chale05_01de06.png"
+ ],
+ "catFotos": {
+  "casa": "https://www.chalesdosape.com.br/images/chale03-02.jpeg"
+ },
+ "heroVideo": "https://www.chalesdosape.com.br/media/videochale.mp4",
+ "heroPoster": "https://www.chalesdosape.com.br/images/chale03-02.jpeg",
  "endereco": "Av. Marginal, 1098, Praia do Sapê, Ubatuba",
- "whatsapp": "5512992111313"
+ "whatsapp": "5512992111313",
+ "fonteFotos": "https://www.chalesdosape.com.br/"
 }

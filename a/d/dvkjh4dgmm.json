@@ -1,6 +1,24 @@
 {
  "nome": "Casa Melville",
  "regiao": "centro",
+ "near": [
+  "Itaguá",
+  "Centro",
+  "Praia Grande"
+ ],
+ "fotos": [
+  "https://h-img2.cloudbeds.com/uploads/176512/casa_melville_39~~689f86bc1394a.jpg",
+  "https://h-img2.cloudbeds.com/uploads/176512/deck_da_piscina_gallery~~689f86c874ffc.jpeg",
+  "https://h-img1.cloudbeds.com/uploads/176512/vista_da_sute~~689f86c4609d8.jpeg",
+  "https://h-img2.cloudbeds.com/uploads/176512/foto_do_caf_da_manha~~68bc9e2c9a0a2.jpeg",
+  "https://h-img2.cloudbeds.com/uploads/176512/recepo~~689f86cdb6544.jpeg"
+ ],
+ "catFotos": {
+  "casa": "https://h-img2.cloudbeds.com/uploads/176512/deck_da_piscina_gallery~~689f86c874ffc.jpeg"
+ },
+ "lat": -23.44472313,
+ "lng": -45.06837082,
  "endereco": "Av. Escultor e Pintor da Motta, 510, Itaguá, Ubatuba",
- "whatsapp": "5512992200510"
+ "whatsapp": "5512992200510",
+ "fonteFotos": "https://hotels.cloudbeds.com/reservas/RCDhTP"
 }

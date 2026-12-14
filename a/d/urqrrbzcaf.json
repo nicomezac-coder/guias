@@ -1,7 +1,20 @@
 {
  "nome": "Thai Pousada",
  "regiao": "norte",
- "logoUrl": "https://www.thaipousada.com.br/_next/image?url=%2Flogo%2Flogo-white2.png&w=256&q=75",
+ "near": [
+  "Itamambuca",
+  "Félix",
+  "Vermelha do Norte"
+ ],
+ "logoUrl": "https://www.thaipousada.com.br/logo/logo-red.png",
+ "logoClaro": "https://www.thaipousada.com.br/logo/logo-white2.png",
+ "fotos": [
+  "https://www.thaipousada.com.br/images/pousada/fachada.png"
+ ],
+ "catFotos": {
+  "casa": "https://www.thaipousada.com.br/images/pousada/fachada.png"
+ },
  "endereco": "Rua das Amendoeiras, 55, Itamambuca, Ubatuba",
- "whatsapp": "5512991430148"
+ "whatsapp": "5512991430148",
+ "fonteFotos": "https://www.thaipousada.com.br/"
 }

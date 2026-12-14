@@ -1,7 +1,24 @@
 {
  "nome": "Pousada Don Diego",
  "regiao": "centro",
- "logoUrl": "https://static.wixstatic.com/media/2c4b76_4174b86ff9df4e21850160c4d4c85c8e~mv2.png/v1/fill/w_146,h_83,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Logo-Don-Diego.png",
+ "near": [
+  "Itaguá",
+  "Centro",
+  "Praia Grande"
+ ],
+ "logoUrl": "https://static.wixstatic.com/media/2c4b76_4174b86ff9df4e21850160c4d4c85c8e~mv2.png",
+ "fotos": [
+  "https://static.wixstatic.com/media/2c4b76_4b621144bb63467c9c008c1902817241~mv2.jpg/v1/fill/w_722,h_407,fp_0.52_0.51,q_90,enc_avif,quality_auto/2c4b76_4b621144bb63467c9c008c1902817241~mv2.jpg",
+  "https://static.wixstatic.com/media/2c4b76_539bff90dbc34400a98ed5ea31853cfe~mv2.jpg/v1/fill/w_960,h_640,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/2c4b76_539bff90dbc34400a98ed5ea31853cfe~mv2.jpg",
+  "https://static.wixstatic.com/media/2c4b76_c4937e2f15dd493daa9640b18f3a24a2~mv2_d_2121_1414_s_2.jpg/v1/fill/w_960,h_640,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/2c4b76_c4937e2f15dd493daa9640b18f3a24a2~mv2_d_2121_1414_s_2.jpg",
+  "https://static.wixstatic.com/media/2c4b76_5a6e72b92b7e4e58b0377862028c9149~mv2_d_2000_1333_s_2.jpg/v1/fill/w_959,h_639,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/2c4b76_5a6e72b92b7e4e58b0377862028c9149~mv2_d_2000_1333_s_2.jpg"
+ ],
+ "catFotos": {
+  "casa": "https://static.wixstatic.com/media/2c4b76_4b621144bb63467c9c008c1902817241~mv2.jpg/v1/fill/w_722,h_407,fp_0.52_0.51,q_90,enc_avif,quality_auto/2c4b76_4b621144bb63467c9c008c1902817241~mv2.jpg"
+ },
+ "lat": -23.44586945,
+ "lng": -45.06849289,
  "endereco": "Rua Guarani, 782, Itaguá, Ubatuba",
- "whatsapp": "5512996436660"
+ "whatsapp": "5512996436660",
+ "fonteFotos": "https://www.pousadadondiego.com.br"
 }
