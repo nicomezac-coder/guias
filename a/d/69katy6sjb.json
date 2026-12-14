@@ -1,0 +1,26 @@
+{
+ "nome": "Residencial Chalés Âncora",
+ "regiao": "sul",
+ "near": [
+  "Lagoinha",
+  "Sapê",
+  "Praia Dura"
+ ],
+ "cor": "#0F3D5E",
+ "acento": "#E0A33A",
+ "fotos": [
+  "https://naturam.com.br/wp-content/uploads/2025/09/fachada.jpg",
+  "https://naturam.com.br/wp-content/uploads/2025/09/piscina-4.jpg",
+  "https://naturam.com.br/wp-content/uploads/2025/09/piscina-3.jpg",
+  "https://naturam.com.br/wp-content/uploads/2025/09/lazer-1.jpg",
+  "https://naturam.com.br/wp-content/uploads/2025/09/ap-1.jpg"
+ ],
+ "catFotos": {
+  "casa": "https://naturam.com.br/wp-content/uploads/2025/09/fachada.jpg"
+ },
+ "lat": -23.5371,
+ "lng": -45.2314,
+ "endereco": "Rua Sargento Assad Perez, 837, Maranduba, Ubatuba/SP, 11680-000",
+ "whatsapp": "5512988649999",
+ "fonteFotos": "https://naturam.com.br/chales-ancora/"
+}

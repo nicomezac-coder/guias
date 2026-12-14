@@ -1,6 +1,25 @@
 {
  "nome": "Pousada do Tenório",
  "regiao": "centro",
- "endereco": "Praia do Tenório, Ubatuba",
- "whatsapp": "5512996351813"
+ "endereco": "Rua Santo Antônio, 81, Tenório, Ubatuba/SP, 11688-028",
+ "whatsapp": "5512996351813",
+ "near": [
+  "Praia Grande",
+  "Praia Vermelha",
+  "Itaguá"
+ ],
+ "fotos": [
+  "https://www.kayak.com/rimg/himg/c6/56/3e/expediav2-715413-accc5c-773343.jpg",
+  "https://www.kayak.com/rimg/himg/46/03/89/expedia_group-715413-138520910-104736.jpg",
+  "https://www.kayak.com/rimg/himg/96/dd/18/expedia_group-715413-181178258-232018.jpg",
+  "https://www.kayak.com/rimg/himg/a8/2b/51/expediav2-715413-298a21-368731.jpg",
+  "https://www.kayak.com/rimg/himg/e5/53/e6/expediav2-715413-11907d-159838.jpg"
+ ],
+ "catFotos": {
+  "casa": "https://www.kayak.com/rimg/himg/c6/56/3e/expediav2-715413-accc5c-773343.jpg"
+ },
+ "lat": -23.462805,
+ "lng": -45.055499,
+ "googleNota": "4,8 (494 avaliações)",
+ "fonteFotos": "https://www.kayak.com/Ubatuba-Hotels-Pousada-do-Tenorio.715413.ksp"
 }

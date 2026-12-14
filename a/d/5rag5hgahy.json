@@ -1,0 +1,27 @@
+{
+ "nome": "Pousada Paramar",
+ "regiao": "centro",
+ "near": [
+  "Toninhas",
+  "Tenório",
+  "Itaguá"
+ ],
+ "cor": "#0E4C6E",
+ "acento": "#F2B544",
+ "logoUrl": "https://www.paramarubatuba.com.br/imagenes/logo-paramar.png",
+ "fotos": [
+  "https://www.paramarubatuba.com.br/imagenes/hero-c1.webp",
+  "https://www.paramarubatuba.com.br/imagenes/hero-c2.webp",
+  "https://www.paramarubatuba.com.br/imagenes/hero-c3.webp",
+  "https://www.paramarubatuba.com.br/imagenes/gal-1.webp",
+  "https://www.paramarubatuba.com.br/imagenes/ap10-1.webp"
+ ],
+ "catFotos": {
+  "casa": "https://www.paramarubatuba.com.br/imagenes/hero-c1.webp"
+ },
+ "lat": -23.4688889,
+ "lng": -45.0661111,
+ "endereco": "R. Dep. Antônio Silvio Cunha Bueno, 77, Praia Grande, Ubatuba/SP",
+ "whatsapp": "5519982480145",
+ "fonteFotos": "https://www.paramarubatuba.com.br/"
+}

@@ -1,0 +1,27 @@
+{
+ "nome": "Pousada TeMoana",
+ "regiao": "sul",
+ "near": [
+  "Lagoinha",
+  "Maranduba",
+  "Praia Dura"
+ ],
+ "cor": "#1E5C66",
+ "acento": "#E8C9A0",
+ "fotos": [
+  "https://naturam.com.br/wp-content/uploads/2026/04/temoana-imagem-1.jpg",
+  "https://naturam.com.br/wp-content/uploads/2026/04/temoana-cafe-1.jpg",
+  "https://naturam.com.br/wp-content/uploads/2026/04/temoana-quarto-1.jpg",
+  "https://naturam.com.br/wp-content/uploads/2026/04/temoana-quarto-2.jpg",
+  "https://imgservice.smartours.com/500x325/pousada-temoana-br-ubatuba-bc-7356714-1.jpg"
+ ],
+ "catFotos": {
+  "casa": "https://naturam.com.br/wp-content/uploads/2026/04/temoana-imagem-1.jpg"
+ },
+ "lat": -23.529773,
+ "lng": -45.222632,
+ "googleNota": "4,9 (216 avaliações)",
+ "endereco": "Rua Marginal A, 375, Praia do Sapê, Ubatuba/SP, 11682-180",
+ "whatsapp": "551230422001",
+ "fonteFotos": "https://naturam.com.br/pousada-temoana-ubatuba/"
+}

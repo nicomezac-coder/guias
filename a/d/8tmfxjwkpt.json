@@ -1,0 +1,28 @@
+{
+ "nome": "Pousada Villa Piemonte",
+ "regiao": "centro",
+ "near": [
+  "Praia Grande",
+  "Enseada",
+  "Tenório"
+ ],
+ "cor": "#7A2E2A",
+ "acento": "#C9A24B",
+ "logoUrl": "https://www.villapiemonte.com.br/wp-content/uploads/2023/10/Logo-Piemonte-94x140-1-2.png",
+ "fotos": [
+  "https://www.kayak.com.br/rimg/himg/f0/7e/d0/expediav2-515556-017c37-764101.jpg",
+  "https://h-img3.cloudbeds.com/uploads/7928/d_piemonte-05~~5b30e6f1529f2.jpg",
+  "https://h-img1.cloudbeds.com/uploads/7928/d_piemonte-47~~5b30df9989b59.jpg",
+  "https://h-img2.cloudbeds.com/uploads/7928/d_piemonte-39~~5b30e5ee047ed.jpg",
+  "https://h-img3.cloudbeds.com/uploads/7928/d_piemonte-16~~5b30df756558c.jpg"
+ ],
+ "catFotos": {
+  "casa": "https://www.kayak.com.br/rimg/himg/f0/7e/d0/expediav2-515556-017c37-764101.jpg"
+ },
+ "lat": -23.49178505,
+ "lng": -45.07799149,
+ "googleNota": "4,4 (Google, citado no site; nº de avaliações não informado)",
+ "endereco": "Rua Naor Bueno Veloso, 51, Praia das Toninhas, Ubatuba/SP, CEP 11687-134",
+ "whatsapp": "5512997331480",
+ "fonteFotos": "https://hotels.cloudbeds.com/reservas/pylP1r | https://www.kayak.com.br/Hoteis-Pousada-Villa-Piemonte-Ubatuba.515556.ksp"
+}

@@ -1,0 +1,21 @@
+{
+ "nome": "Pousada do Itaguá",
+ "regiao": "centro",
+ "near": [
+  "Centro",
+  "Praia Grande",
+  "Toninhas"
+ ],
+ "fotos": [
+  "https://img.cnt.traveloka.com/tvlk/apr-asset/TzEv3ZUmG4-4Dz22hvmO9NUDzw1DGCIdWl4oPtKumOg=/lodging/122000000/121940000/121939100/121939025/a1944066_z.jpg?tr=q-80,c-at_max,w-1280,h-720&_src=imagekit",
+  "https://img.cnt.traveloka.com/tvlk/apr-asset/TzEv3ZUmG4-4Dz22hvmO9NUDzw1DGCIdWl4oPtKumOg=/lodging/122000000/121940000/121939100/121939025/c6dac7fb_z.jpg",
+  "https://img.cnt.traveloka.com/tvlk/apr-asset/TzEv3ZUmG4-4Dz22hvmO9NUDzw1DGCIdWl4oPtKumOg=/lodging/122000000/121940000/121939100/121939025/7be01f81_z.jpg",
+  "https://img.cnt.traveloka.com/tvlk/apr-asset/TzEv3ZUmG4-4Dz22hvmO9NUDzw1DGCIdWl4oPtKumOg=/lodging/122000000/121940000/121939100/121939025/468094b3_z.jpg"
+ ],
+ "catFotos": {
+  "casa": "https://i.travelapi.com/lodging/122000000/121940000/121939100/121939025/a1944066_b.jpg"
+ },
+ "endereco": "Av. Leovigildo Dias Vieira, 760, Ubatuba/SP, 11688-600",
+ "whatsapp": "5512988831001",
+ "fonteFotos": "https://www.traveloka.com/en-ph/hotel/brazil/pousada-do-itagu-9000008070498"
+}

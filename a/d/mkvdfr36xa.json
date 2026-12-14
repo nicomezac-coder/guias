@@ -1,0 +1,26 @@
+{
+ "nome": "Aldeia Itamambuca Chalé Camping",
+ "regiao": "norte",
+ "near": [
+  "Félix",
+  "Rio Escuro",
+  "Prumirim"
+ ],
+ "cor": "#3B5B3A",
+ "acento": "#D98E3F",
+ "fotos": [
+  "https://images.elasticrates.com/22/4c/72/ff/224c72ff-187e-4968-a0e4-82c0d877d421/897142759.jpg?aspect_ratio=623:354&width=1246",
+  "https://images.elasticrates.com/9c/73/ba/bf/9c73babf-b627-4bf4-8614-d7f59fd1054b/897142657.jpg?aspect_ratio=311:177&width=622",
+  "https://images.elasticrates.com/fa/e9/6c/8b/fae96c8b-b3d1-4e90-a0e9-a79c64d3dc00/325323430.jpg?aspect_ratio=311:177&width=622",
+  "https://images.elasticrates.com/ee/01/3c/ed/ee013ced-e900-461e-809f-ee742b61462b/188433504.jpg?aspect_ratio=311:177&width=622",
+  "https://images.elasticrates.com/1e/5d/57/67/1e5d5767-baf0-417d-ab3c-113c30e7cfd0/453870210.jpg?aspect_ratio=311:177&width=622"
+ ],
+ "catFotos": {
+  "casa": "https://images.elasticrates.com/22/4c/72/ff/224c72ff-187e-4968-a0e4-82c0d877d421/897142759.jpg?aspect_ratio=623:354&width=1246"
+ },
+ "lat": -23.406288,
+ "lng": -45.015162,
+ "endereco": "Rua Manoel Lúcio de Abreu, 56, Recanto Itamambuca, Ubatuba/SP, CEP 11680-000",
+ "whatsapp": "5512992033438",
+ "fonteFotos": "https://only-apartments.com/d/ubatuba/aldeia-itamambuca-chale-camping-ubatuba-lstDY5QQK"
+}

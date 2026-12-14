@@ -1,0 +1,28 @@
+{
+ "nome": "Haleiwa Chalés e Suítes",
+ "regiao": "norte",
+ "near": [
+  "Félix",
+  "Itamambuca",
+  "Puruba"
+ ],
+ "cor": "#0F3B4C",
+ "acento": "#47DCF0",
+ "logoUrl": "https://haleiwaprumirim.eco.br/wp-content/uploads/2019/12/logo-fundo-alfa.png",
+ "logoClaro": "https://haleiwaprumirim.eco.br/wp-content/uploads/2020/06/logo-fundo-alfa-branca.png",
+ "fotos": [
+  "https://haleiwaprumirim.eco.br/wp-content/uploads/2026/04/WhatsApp-Image-2026-04-03-at-16.38.45-e1775251627971-809x500.jpeg",
+  "https://haleiwaprumirim.eco.br/wp-content/uploads/2026/11/honolulu-15-809x500.jpeg",
+  "https://haleiwaprumirim.eco.br/wp-content/uploads/2019/12/lanikai-thunbnail-nova-809x500.jpg",
+  "https://haleiwaprumirim.eco.br/wp-content/uploads/2021/05/sunset-thunbnail-nova-809x500.jpg",
+  "https://haleiwaprumirim.eco.br/wp-content/uploads/2026/11/honolulu-3-809x500.jpeg"
+ ],
+ "catFotos": {
+  "casa": "https://haleiwaprumirim.eco.br/wp-content/uploads/2026/04/WhatsApp-Image-2026-04-03-at-16.38.45-e1775251627971-809x500.jpeg"
+ },
+ "lat": -23.377580725366496,
+ "lng": -44.970396283293795,
+ "endereco": "BR-101 km 30, Rodovia Rio-Santos, Prumirim, Ubatuba/SP, CEP 11680-000",
+ "whatsapp": "5512996270380",
+ "fonteFotos": "https://haleiwaprumirim.eco.br/"
+}

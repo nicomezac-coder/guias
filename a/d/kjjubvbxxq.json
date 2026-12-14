@@ -2,6 +2,25 @@
  "nome": "Pousada Kaliman Ubatuba",
  "regiao": "sul",
  "logoUrl": "https://static.wixstatic.com/media/0f2d1c_7cbf72ba810b4095b2c700fec39c2c35~mv2.png",
- "endereco": "Rua 7, 46, Cond. Sapê, Praia do Sapê, Ubatuba",
- "whatsapp": "5512997606557"
+ "endereco": "Condomínio Sapê, Rua Sete, 46, Praia do Sapê, Ubatuba/SP, 11682-166",
+ "whatsapp": "5512997606557",
+ "near": [
+  "Maranduba",
+  "Lagoinha",
+  "Praia Dura"
+ ],
+ "fotos": [
+  "https://www.kayak.com/rimg/himg/53/82/47/expedia_group-480384-267035253-467191.jpg",
+  "https://www.kayak.com/rimg/himg/08/82/83/expedia_group-480384-104978034-218661.jpg",
+  "https://www.kayak.com/rimg/himg/a3/be/51/expedia_group-480384-229028715-205296.jpg",
+  "https://www.kayak.com/rimg/himg/0e/64/54/expedia_group-480384-144463717-677261.jpg",
+  "https://www.kayak.com/rimg/himg/de/90/6b/expedia_group-480384-240357102-668308.jpg"
+ ],
+ "catFotos": {
+  "casa": "https://www.kayak.com/rimg/himg/53/82/47/expedia_group-480384-267035253-467191.jpg"
+ },
+ "lat": -23.528297,
+ "lng": -45.219228,
+ "googleNota": "4,4 (3.753 avaliações)",
+ "fonteFotos": "https://www.kayak.com/Ubatuba-Hotels-Pousada-Kaliman-Ubatuba.480384.ksp"
 }

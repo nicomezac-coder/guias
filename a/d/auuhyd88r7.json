@@ -1,0 +1,28 @@
+{
+ "nome": "Pousada Aldeia da Lagoinha",
+ "regiao": "sul",
+ "near": [
+  "Sapê",
+  "Maranduba",
+  "Praia Dura"
+ ],
+ "cor": "#2F5D3A",
+ "acento": "#D9A441",
+ "logoUrl": "https://www.aldeiadalagoinha.com.br/wp-content/uploads/2022/07/logo-aldeia-da-lagoinha-ubatuba-300.png",
+ "fotos": [
+  "https://www.aldeiadalagoinha.com.br/wp-content/uploads/2022/09/pousada-lagoinha-ubatuba-aldeia-da-lagoinha-16.jpg",
+  "https://www.aldeiadalagoinha.com.br/wp-content/uploads/2022/09/pousada-aldeia-da-lagoinha-servicos.jpg",
+  "https://aldeiadalagoinha.com.br/wp-content/uploads/2023/01/pousada-ubatuba-aldeia-da-lagoinha-2.jpg",
+  "https://h-img2.cloudbeds.com/uploads/5224/chal_master_16_varanda_01~~69ebc4510763e.jpg",
+  "https://www.aldeiadalagoinha.com.br/wp-content/uploads/2022/09/pousada-aldeia-da-lagoinha-acomodacao-2.jpg"
+ ],
+ "catFotos": {
+  "casa": "https://www.aldeiadalagoinha.com.br/wp-content/uploads/2022/09/pousada-lagoinha-ubatuba-aldeia-da-lagoinha-16.jpg"
+ },
+ "lat": -23.51653481,
+ "lng": -45.19881821,
+ "googleNota": "4,7 (749 avaliações)",
+ "endereco": "Rua São Paulo, 607, Praia da Lagoinha, Ubatuba/SP, 11682-480",
+ "whatsapp": "551238433038",
+ "fonteFotos": "https://aldeiadalagoinha.com.br/ (galeria) e https://hotels.cloudbeds.com/pt-br/reservas/M71dEp"
+}

@@ -1,6 +1,23 @@
 {
- "nome": "Pousada Solar Grego",
+ "nome": "VELINN Pousada Solar Grego",
  "regiao": "sul",
- "endereco": "Rua 6, 381, Praia do Sapê, Ubatuba",
- "whatsapp": "5512996459583"
+ "endereco": "R. Seis, 381, Praia do Sapê, Ubatuba/SP, 11682-162",
+ "whatsapp": "5512996459583",
+ "near": [
+  "Maranduba",
+  "Lagoinha",
+  "Praia Dura"
+ ],
+ "fotos": [
+  "https://itin-dev.wanderlogstatic.com/freeImage/6QrdyOY1WGhpF1nkTNdeXLaN3vduW5pQ",
+  "https://itin-dev.wanderlogstatic.com/freeImage/KfbOIiEZT5njPgw0V0j96t705rTKxjN4",
+  "https://itin-dev.wanderlogstatic.com/freeImage/Oj5Hx677sQT3e8toJDyJW38uzzFRcQvC"
+ ],
+ "lat": -23.532623,
+ "lng": -45.224907,
+ "googleNota": "3,9 (521 avaliações)",
+ "fonteFotos": "https://wanderlog.com/place/details/1783815/velinn-pousada-solar-grego",
+ "catFotos": {
+  "casa": "https://itin-dev.wanderlogstatic.com/freeImage/6QrdyOY1WGhpF1nkTNdeXLaN3vduW5pQ"
+ }
 }

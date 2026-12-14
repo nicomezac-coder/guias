@@ -1,0 +1,27 @@
+{
+ "nome": "Chalés da Zita",
+ "regiao": "norte",
+ "near": [
+  "Almada",
+  "Estaleiro do Padre",
+  "Praia da Fazenda"
+ ],
+ "cor": "#1E5A6B",
+ "acento": "#E8B04B",
+ "logoUrl": "https://static.wixstatic.com/media/6d4b7a_6171f5f370a245e7816a6ab1edef197c~mv2.png",
+ "fotos": [
+  "https://static.wixstatic.com/media/6d4b7a_dac18c405757498f8573ada0a5e40368~mv2.jpg",
+  "https://static.wixstatic.com/media/297693_879793e8d72d4debad3371c48526c71b~mv2.jpg",
+  "https://static.wixstatic.com/media/71e579_8c52a137b11d4db7bc930b08666222d0~mv2.jpg",
+  "https://static.wixstatic.com/media/71e579_eed4dbe12f234259a7aa4979f72494ed~mv2.jpg",
+  "https://static.wixstatic.com/media/71e579_cc0a6c08768449b6a5eafe8a292abc37~mv2.jpg"
+ ],
+ "catFotos": {
+  "casa": "https://static.wixstatic.com/media/297693_879793e8d72d4debad3371c48526c71b~mv2.jpg"
+ },
+ "lat": -23.3345942,
+ "lng": -44.8972788,
+ "endereco": "Rua Maria José de Jesus, 3005, Praia do Ubatumirim, Ubatuba/SP",
+ "whatsapp": "5512997710274",
+ "fonteFotos": "https://www.chalesdazita.com/"
+}

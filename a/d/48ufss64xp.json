@@ -1,0 +1,28 @@
+{
+ "nome": "Pousada Castello Montemare",
+ "regiao": "sul",
+ "near": [
+  "Sapê",
+  "Maranduba",
+  "Praia Dura"
+ ],
+ "cor": "#5A3E2B",
+ "acento": "#C9A45C",
+ "logoUrl": "https://cdn0.casamentos.com.br/vendor/7840/3_2/960/jpg/castello-logo_13_227840.jpeg",
+ "logoFundo": "branco",
+ "fotos": [
+  "https://cdn0.casamentos.com.br/vendor/7840/3_2/960/jpg/externa46_13_227840.jpeg",
+  "https://cdn0.casamentos.com.br/vendor/7840/3_2/960/jpg/externa02_13_227840.jpeg",
+  "https://cdn0.casamentos.com.br/vendor/7840/3_2/960/jpg/externa09_13_227840.jpeg",
+  "https://cdn0.casamentos.com.br/vendor/7840/3_2/960/jpg/cafe10_13_227840.jpeg",
+  "https://cdn0.casamentos.com.br/vendor/7840/3_2/960/jpg/quato1-03_13_227840.jpeg"
+ ],
+ "catFotos": {
+  "casa": "https://cdn0.casamentos.com.br/vendor/7840/3_2/960/jpg/externa46_13_227840.jpeg"
+ },
+ "lat": -23.51546,
+ "lng": -45.20036,
+ "endereco": "Av. das Palmeiras, 799, Praia da Lagoinha, Ubatuba/SP, 11680-000",
+ "whatsapp": "5512996806211",
+ "fonteFotos": "https://www.casamentos.com.br/hotel-casamento/pousada-castello-montemare--e227840"
+}

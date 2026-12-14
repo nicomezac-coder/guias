@@ -1,0 +1,25 @@
+{
+ "nome": "Chalés Pajuçara",
+ "regiao": "sul",
+ "near": [
+  "Lagoinha",
+  "Sapê",
+  "Praia Dura"
+ ],
+ "cor": "#1F6F8B",
+ "acento": "#F2B33D",
+ "logoUrl": "https://chalespajucara.com.br/wp-content/uploads/2017/09/logo-chalespajucara-site-1.png",
+ "fotos": [
+  "https://chalespajucara.com.br/wp-content/uploads/2021/11/chale-6-scaled.jpg",
+  "https://chalespajucara.com.br/wp-content/uploads/2021/11/chale-4-scaled.jpg",
+  "https://chalespajucara.com.br/wp-content/uploads/2021/11/chale-2-scaled.jpg",
+  "https://chalespajucara.com.br/wp-content/uploads/2021/11/chale-11-scaled.jpg",
+  "https://chalespajucara.com.br/wp-content/uploads/2017/09/CHALE_F-11.jpg"
+ ],
+ "catFotos": {
+  "casa": "https://chalespajucara.com.br/wp-content/uploads/2021/11/chale-6-scaled.jpg"
+ },
+ "endereco": "Rua Cabo Norberto Henrique Weber, 58 (ref. Av. Maranduba, 512, perto do km 77 e da ponte do rio Maranduba), Ubatuba/SP",
+ "whatsapp": "551155235845",
+ "fonteFotos": "https://chalespajucara.com.br/"
+}

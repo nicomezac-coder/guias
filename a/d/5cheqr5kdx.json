@@ -2,6 +2,19 @@
  "nome": "Pousada Beira Mar",
  "regiao": "centro",
  "logoUrl": "https://beiramarubatuba.com.br/wp-content/uploads/2025/05/logo.webp",
- "endereco": "Av. Leovigildo Dias Vieira, 1570, Itaguá, Ubatuba",
- "whatsapp": "5512996567639"
+ "endereco": "Av. Leovigildo Dias Vieira, 1570, Itaguá, Ubatuba/SP, 11680-000",
+ "whatsapp": "5512996567639",
+ "near": [
+  "Centro",
+  "Praia Grande",
+  "Toninhas"
+ ],
+ "fotos": [
+  "https://www.dicasdeviagem.com/wp-content/uploads/2020/12/beira-mar-itagua-1024x682.jpg",
+  "https://www.dicasdeviagem.com/wp-content/uploads/2022/07/quarto-beira-mar.jpg"
+ ],
+ "catFotos": {
+  "casa": "https://www.dicasdeviagem.com/wp-content/uploads/2020/12/beira-mar-itagua-1024x682.jpg"
+ },
+ "fonteFotos": "https://www.dicasdeviagem.com/pousadas-em-itagua/"
 }

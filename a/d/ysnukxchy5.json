@@ -1,0 +1,24 @@
+{
+ "nome": "Pousada Maui",
+ "regiao": "centro",
+ "near": [
+  "Praia Grande",
+  "Enseada",
+  "Tenório"
+ ],
+ "cor": "#0B6E79",
+ "acento": "#F28C38",
+ "fotos": [
+  "https://naturam.com.br/wp-content/uploads/2025/09/fachada-maui-ubatuba3.jpg",
+  "https://naturam.com.br/wp-content/uploads/2025/09/1ccPISCINA-2b_1280-1-1024x768.jpg",
+  "https://naturam.com.br/wp-content/uploads/2025/09/1aaaPRINCIPAL-1-1-1024x683.jpg",
+  "https://naturam.com.br/wp-content/uploads/2025/09/image-ubatuba-pousada-maui-10-1024x682.jpg",
+  "https://naturam.com.br/wp-content/uploads/2025/09/image-ubatuba-pousada-maui-7-1024x768.jpg"
+ ],
+ "catFotos": {
+  "casa": "https://naturam.com.br/wp-content/uploads/2025/09/fachada-maui-ubatuba3.jpg"
+ },
+ "endereco": "Rua Trajano Bueno Veloso, 187 (km 57 da Rio-Santos), Praia das Toninhas, Ubatuba/SP",
+ "whatsapp": "5512996596056",
+ "fonteFotos": "https://naturam.com.br/pousada-maui-ubatuba/"
+}

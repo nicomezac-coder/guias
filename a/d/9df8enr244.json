@@ -1,0 +1,29 @@
+{
+ "nome": "Casa Domingas Dias",
+ "regiao": "centro",
+ "near": [
+  "Lázaro",
+  "Sununga",
+  "Saco da Ribeira"
+ ],
+ "cor": "#1F4E5F",
+ "acento": "#E0B36A",
+ "logoClaro": "https://casadomingasdias.com.br/wp-content/uploads/2021/12/logo-domingas_BRANCO.png",
+ "fotos": [
+  "https://casadomingasdias.com.br/wp-content/uploads/2023/10/Fachada3-scaled.jpg",
+  "https://casadomingasdias.com.br/wp-content/uploads/2023/10/Vista-drone1.jpg",
+  "https://casadomingasdias.com.br/wp-content/uploads/2023/10/Sala1-scaled.jpg",
+  "https://casadomingasdias.com.br/wp-content/uploads/2023/10/Vista-varanda-suite2-scaled.jpg",
+  "https://casadomingasdias.com.br/wp-content/uploads/2023/10/Acesso-a-praia1.jpg"
+ ],
+ "catFotos": {
+  "casa": "https://casadomingasdias.com.br/wp-content/uploads/2023/10/Fachada3-scaled.jpg"
+ },
+ "heroVideo": "https://casadomingasdias.com.br/wp-content/uploads/2024/03/Video-do-WhatsApp-de-2024-03-14-as-10.09.11_bdb2aa81.mp4",
+ "lat": -23.4951416,
+ "lng": -45.1450135,
+ "googleNota": "11 avaliações no Google (média não exibida)",
+ "endereco": "Av. Paineiras, 665, Condomínio Domingas Dias, Ubatuba/SP, CEP 11685-400",
+ "whatsapp": "5511933282400",
+ "fonteFotos": "https://casadomingasdias.com.br/"
+}

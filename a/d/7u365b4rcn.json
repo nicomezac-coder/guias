@@ -1,0 +1,26 @@
+{
+ "nome": "Camping Caracol",
+ "regiao": "norte",
+ "near": [
+  "Picinguaba",
+  "Almada",
+  "Ubatumirim"
+ ],
+ "cor": "#2F5D3A",
+ "acento": "#F2C14E",
+ "fotos": [
+  "https://www.curiosidadesdeubatuba.com.br/ubatuba/wp-content/uploads/2024/02/Camping-Caracol-Canto-direito-da-Praia-da-Fazenda-1.jpg",
+  "https://ubatubaon.com.br/sites/default/files/styles/capa_tamanho/public/hospedagem/capa_0.jpg?itok=r9-YBS5u",
+  "https://ubatubaon.com.br/sites/default/files/styles/imagem_galeria_de_fotos/public/hospedagem/camping1.jpg?itok=yojqz-DO",
+  "https://ubatubaon.com.br/sites/default/files/styles/imagem_galeria_de_fotos/public/hospedagem/capa_2.jpg?itok=qHk5azvW",
+  "https://ubatubaon.com.br/sites/default/files/styles/imagem_galeria_de_fotos/public/hospedagem/curtir.jpg?itok=L7q3SnOj"
+ ],
+ "catFotos": {
+  "casa": "https://ubatubaon.com.br/sites/default/files/styles/imagem_galeria_de_fotos/public/hospedagem/camping1.jpg?itok=yojqz-DO"
+ },
+ "lat": -23.356747020495657,
+ "lng": -44.86300813106834,
+ "endereco": "BR-101, Praia da Fazenda (canto direito, 'Cantinho da Paciência'), Núcleo Picinguaba do PESM, Ubatuba/SP",
+ "whatsapp": "5512997399790",
+ "fonteFotos": "https://ubatubaon.com.br/hospedagem/camping-caracol"
+}
