@@ -20,6 +20,7 @@ svg.i{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2;stroke
 .glass{background:var(--glass);-webkit-backdrop-filter:blur(18px) saturate(1.4);backdrop-filter:blur(18px) saturate(1.4);border:1px solid rgba(255,255,255,.55);box-shadow:0 18px 40px -18px rgba(30,15,5,.35),inset 0 1px 0 rgba(255,255,255,.7)}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
+<style>.logobadge .hlogo{background:rgba(255,255,255,.94);padding:10px 14px;border-radius:18px;height:auto!important;max-height:84px;max-width:210px;object-fit:contain;box-shadow:0 10px 30px -10px rgba(0,0,0,.5)}</style>
 </head>
 <body class="sample">
 
@@ -282,12 +283,15 @@ svg.i{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2;stroke
  let d={};
  if(c){try{const r=await fetch("d/"+c+".json",{cache:"no-store"});if(r.ok)d=await r.json()}catch(e){}}
  const name=d.nome||q.get("n")||"Sua hospedagem";
+ let lg=d.logoClaro||d.logoUrl||"";
+ if(lg){lg=await new Promise(ok=>{const im=new Image();const t=setTimeout(()=>ok(""),3500);im.onload=()=>{clearTimeout(t);ok(lg)};im.onerror=()=>{clearTimeout(t);ok("")};im.src=lg})}
+ if(lg&&!d.logoClaro&&!/white|branc/i.test(lg))document.body.classList.add("logobadge");
  const reg=d.regiao||q.get("r")||"centro";
  const T=JSON.parse(JSON.stringify(reg==="norte"?window.TPL_NORTE:window.TPL_CENTRO,(k,v)=>v));
  const C=Object.assign(T,{
   name,mono:(d.mono||name.replace(/^(pousada|hotel|casa|su[ií]tes?|flats?|chal[eé]s?|recanto)\s+(d[aeo]s?\s+)?/i,"").trim()[0]||"G").toUpperCase(),
   brand:d.cor||"#1f3b36",accent:d.acento||"#d9a441",
-  logo:d.logoUrl||"",logoLight:d.logoClaro||"",
+  logo:d.logoUrl||"",logoLight:lg,
   photos:(d.fotos&&d.fotos.length)?d.fotos:["img/aerea.jpg"],
   heroVideo:(d.fotos&&d.fotos.length)?"":"img/aerea.mp4",heroPoster:"img/aerea.jpg",
   catVideos:{praias:"img/aerea.mp4"},
