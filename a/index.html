@@ -302,7 +302,7 @@ svg.i{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2;stroke
   whatsapp:d.whatsapp||"5512988311161",
   falls:reg==="norte"?window.FALLS_NORTE:reg==="sul"?window.FALLS_SUL:window.FALLS_CENTRO,
   near:d.near||(reg==="norte"?["Norte de Ubatuba"]:reg==="sul"?["Sul de Ubatuba"]:["Itaguá","Centro"]),
-  beaches:(reg==="norte"?window.BEACHES_NORTE:window.BEACHES_ITAGUA).map(x=>({...x,d:(x.d||[]).map(t=>{const p=t.split(" · ");return p.length>1&&/\d|trilha|sendero|trail|a pé|a pie|on foot|carro|auto|drive/i.test(p[0])?p.slice(1).join(" · "):t})})),
+  beaches:(reg==="norte"?window.BEACHES_NORTE:window.BEACHES_ITAGUA).map(x=>({...x,d:(x.d||[]).map(t=>t.split(" · ").filter(q=>!/\d|trilha|sendero|trail|a pé|a pie|on foot|carro|auto|drive|vizinh|vecin|next door|ao norte|ao sul|al norte|al sur|north|south|caminho|camino|way to/i.test(q)).join(" · "))})),
   mode:"amostra",
   agendaUrl:"/agenda/ubatuba.json",
   note:["Amostra preparada pela Almas Peregrinas para "+name+". Informações de Ubatuba verificadas em dezembro de 2026.","Muestra preparada por Almas Peregrinas para "+name+".","Sample prepared by Almas Peregrinas for "+name+"."]
