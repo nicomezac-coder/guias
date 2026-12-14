@@ -294,7 +294,7 @@ svg.i{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2;stroke
  const C=Object.assign(T,{
   name,mono:(d.mono||name.replace(/^(pousada|hotel|casa|su[ií]tes?|flats?|chal[eé]s?|recanto)\s+(d[aeo]s?\s+)?/i,"").trim()[0]||"G").toUpperCase(),
   brand:d.cor||"#1f3b36",accent:d.acento||"#d9a441",
-  logo:d.logoUrl||"",logoLight:lg,
+  logo:d.logoUrl||"",logoLight:lg,logoH:d.logoH||0,
   photos:(d.fotos&&d.fotos.length)?d.fotos:["img/aerea.jpg"],
   heroVideo:(d.fotos&&d.fotos.length)?"":"img/aerea.mp4",heroPoster:"img/aerea.jpg",
   catVideos:{praias:"img/aerea.mp4"},
