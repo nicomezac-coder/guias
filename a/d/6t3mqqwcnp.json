@@ -17,12 +17,14 @@
   "https://images.trvl-media.com/lodging/79000000/78170000/78169200/78169150/41fb7dfa.jpg?impolicy=fcrop&w=1200&h=800",
   "https://images.trvl-media.com/lodging/79000000/78170000/78169200/78169150/1e8738b2.jpg?impolicy=fcrop&w=1200&h=800"
  ],
- "lat": -23.4055,
- "lng": -45.0147,
+ "lat": -23.4053772,
+ "lng": -45.014705,
  "endereco": "Rua dos Coqueiros, 90, Vila de Itamambuca, Ubatuba",
  "whatsapp": "5511997850015",
  "fonteFotos": "https://www.expedia.com/es/Ubatuba-Hoteles-Casa-Tribus-Itamambuca.h78169150.Informacion-Hotel",
  "catFotos": {
   "casa": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/21/54/cf/d6/casa-tribus-itamambuca.jpg?w=700&h=400&s=1"
- }
+ },
+ "review": "https://search.google.com/local/writereview?placeid=ChIJ4fBXZ79SzZQRUnIpmWRjXzE",
+ "googleNota": "4,8 (36 avaliações)"
 }
