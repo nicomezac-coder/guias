@@ -1,0 +1,22 @@
+{
+ "nome": "Chalés Virena",
+ "regiao": "centro",
+ "near": [
+  "Toninhas",
+  "Perequê-Mirim",
+  "Santa Rita"
+ ],
+ "logoUrl": "https://www.chalesvirena.com.br/files/configuracoes/logo/1/1bb87d41d15fe27b500a4bfcde01bb0e.png",
+ "fotos": [
+  "https://www.chalesvirena.com.br/files/foto/foto/156/b54a84603179505ebaf7beb56e2146dd.jpg",
+  "https://www.chalesvirena.com.br/files/foto/foto/152/d18c471617716610001d57201cff78d8.jpg",
+  "https://www.chalesvirena.com.br/files/foto/foto/115/13a70c7f34cecc18687c0f4cce16d815.jpg",
+  "https://www.chalesvirena.com.br/files/foto/foto/99/214f1c865338c26b360b611e9fa6887c.jpg"
+ ],
+ "catFotos": {
+  "casa": "https://www.chalesvirena.com.br/files/foto/foto/156/b54a84603179505ebaf7beb56e2146dd.jpg"
+ },
+ "endereco": "Rua Eduardo Graça, 162, Praia da Enseada, Ubatuba/SP",
+ "whatsapp": "5512997637700",
+ "fonteFotos": "https://www.chalesvirena.com.br/"
+}

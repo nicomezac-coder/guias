@@ -1,0 +1,24 @@
+{
+ "nome": "Pousada Papaya Container",
+ "regiao": "centro",
+ "near": [
+  "Itaguá",
+  "Centro",
+  "Perequê-Açu"
+ ],
+ "fotos": [
+  "https://h-img1.cloudbeds.com/281387/papaya_horizontal-_0047~~6424996fc24ff.jpg",
+  "https://h-img3.cloudbeds.com/281387/papaya_horizontal-_002~~64248edebd031.jpg",
+  "https://h-img2.cloudbeds.com/281387/papaya_horizontal-_0011~~6424996d8c6e0.jpg",
+  "https://h-img1.cloudbeds.com/281387/papaya_horizontal-_0063~~64248aa03ee14.jpg",
+  "https://h-img2.cloudbeds.com/281387/papaya_horizontal-_0025~~64248f0655a06.jpg"
+ ],
+ "catFotos": {
+  "casa": "https://h-img1.cloudbeds.com/281387/papaya_horizontal-_0047~~6424996fc24ff.jpg"
+ },
+ "lat": -23.44771194,
+ "lng": -45.06895828,
+ "endereco": "Av. Prof. Chico Santos, 101, Barra da Lagoa, Itaguá, Ubatuba/SP, 11689-010",
+ "whatsapp": "5512996470124",
+ "fonteFotos": "https://hotels.cloudbeds.com/en/reservation/KrUiew"
+}

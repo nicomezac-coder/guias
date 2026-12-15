@@ -1,0 +1,25 @@
+{
+ "nome": "UPG Hotel (Ubatuba Praia Grande Hotel)",
+ "regiao": "centro",
+ "near": [
+  "Praia Grande",
+  "Toninhas",
+  "Tenório"
+ ],
+ "fotos": [
+  "https://h-img1.cloudbeds.com/uploads/313964/dsc08934~~6605fa46c6f00.jpg",
+  "https://h-img1.cloudbeds.com/uploads/313964/f_6psuchhnxyyan0d3htbc1arwp8y0sd07~~66207d3a42045.jpg",
+  "https://h-img2.cloudbeds.com/uploads/313964/dsc08958_gallery6605ff90a0476~~66207e659280f.jpg",
+  "https://h-img1.cloudbeds.com/uploads/313964/dsc08983~~6605fabd749e1.jpg",
+  "https://h-img3.cloudbeds.com/uploads/313964/dsc08965~~6605fdfa026f9.jpg"
+ ],
+ "catFotos": {
+  "casa": "https://h-img1.cloudbeds.com/uploads/313964/dsc08934~~6605fa46c6f00.jpg"
+ },
+ "lat": -23.47018,
+ "lng": -45.06636,
+ "googleNota": "4,6 (9390)",
+ "endereco": "R. Paul Harris, 40, Praia Grande, Ubatuba/SP",
+ "whatsapp": "5512996372349",
+ "fonteFotos": "https://hotels.cloudbeds.com/reservas/hqGnlN"
+}

@@ -1,0 +1,26 @@
+{
+ "nome": "Jardim do Mar Chalés",
+ "regiao": "sul",
+ "near": [
+  "Lagoinha",
+  "Sapê",
+  "Praia do Pulso"
+ ],
+ "logoUrl": "https://jardimdomarchales.com.br/images/jardim.png",
+ "logoBadge": true,
+ "fotos": [
+  "https://www.jardimdomarchales.com.br/images/jkit/images/3-big.jpg",
+  "https://www.jardimdomarchales.com.br/images/jkit/images/87-big.jpg",
+  "https://www.jardimdomarchales.com.br/images/jkit/images/88-big.jpg",
+  "https://www.jardimdomarchales.com.br/images/jkit/images/98-big.jpg",
+  "https://images.trvl-media.com/lodging/11000000/10490000/10483300/10483285/f16c79b2.jpg"
+ ],
+ "catFotos": {
+  "casa": "https://www.jardimdomarchales.com.br/images/jkit/images/3-big.jpg"
+ },
+ "lat": -23.53514,
+ "lng": -45.23106,
+ "endereco": "Rua Sargento Rubens Leite, 290, Maranduba, Ubatuba/SP, 11681-324",
+ "whatsapp": "5512997197892",
+ "fonteFotos": "https://jardimdomarchales.com.br/pt-br/galeria (1-4), https://sg.hotels.com/ho509204/jardim-do-mar-chales-ubatuba-brazil (5, fachada)"
+}

@@ -1,0 +1,23 @@
+{
+ "nome": "Casa Camping Tio Gato Itamambuca",
+ "regiao": "norte",
+ "near": [
+  "Vermelha do Norte",
+  "Félix",
+  "Prumirim"
+ ],
+ "logoUrl": "https://static.wixstatic.com/media/6041de_08f403893dde48b4b2476709d19ee41c.png",
+ "logoBadge": true,
+ "fotos": [
+  "https://static.wixstatic.com/media/6041de_6a355b414f104de69e5ffd06f1bb1754.jpg",
+  "https://static.wixstatic.com/media/6041de_9f709906238b435abddafa7a91e94c3c.jpg",
+  "https://static.wixstatic.com/media/6041de_cd3ccc68a90c49d28651a10eacd0834e.jpg",
+  "https://static.wixstatic.com/media/6041de_e57d7142e6a5496c892e7c48a748e936.jpg"
+ ],
+ "catFotos": {
+  "casa": "https://static.wixstatic.com/media/6041de_6a355b414f104de69e5ffd06f1bb1754.jpg"
+ },
+ "endereco": "Camping Tio Gato, Praia de Itamambuca, Ubatuba/SP (12 km do centro)",
+ "whatsapp": "5512996602080",
+ "fonteFotos": "https://www.campingtiogato.com.br/casa-para-alugar-ubatuba-sp"
+}

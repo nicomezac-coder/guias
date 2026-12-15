@@ -7,12 +7,17 @@
   "Tenório"
  ],
  "fotos": [
+  "https://www.dicasdeviagem.com/wp-content/uploads/2020/11/pousada-viva-ubatuba-1024x576.jpg",
+  "https://www.dicasdeviagem.com/wp-content/uploads/2022/07/quarto-pousada-viva-ubatuba-praia-toninhas.jpg",
   "https://imgservice.thebeachestates.com/500x326/pousada-viva-ubatuba-casas-br-ubatuba-bc-5287714-4.jpg"
  ],
  "endereco": "R. Prof. Luiz Mariano Bueno, 120, Toninhas, Ubatuba/SP, 11680-000",
  "whatsapp": "5512991993432",
- "fonteFotos": "https://thebeachestates.com/property/pousada-viva-ubatuba-grupo-viva-ubatuba/BC-5287714",
+ "fonteFotos": "https://www.dicasdeviagem.com/pousadas-praia-das-toninhas/ ; https://thebeachestates.com/property/pousada-viva-ubatuba-grupo-viva-ubatuba/BC-5287714",
  "review": "https://search.google.com/local/writereview?placeid=ChIJm381Y6lWzZQRqRFyDVJ4tu0",
  "lat": -23.4909917,
- "lng": -45.0785011
+ "lng": -45.0785011,
+ "catFotos": {
+  "casa": "https://www.dicasdeviagem.com/wp-content/uploads/2020/11/pousada-viva-ubatuba-1024x576.jpg"
+ }
 }

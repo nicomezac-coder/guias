@@ -1,0 +1,23 @@
+{
+ "nome": "Suítes Ubatuba Praia da Lagoinha",
+ "regiao": "sul",
+ "near": [
+  "Lagoinha",
+  "Sapê",
+  "Maranduba"
+ ],
+ "fotos": [
+  "https://images.trvl-media.com/lodging/107000000/106120000/106119500/106119402/ff16e480.jpg",
+  "https://images.trvl-media.com/lodging/107000000/106120000/106119500/106119402/d5ee2d44.jpg",
+  "https://images.trvl-media.com/lodging/107000000/106120000/106119500/106119402/a5bad1da.jpg",
+  "https://images.trvl-media.com/lodging/107000000/106120000/106119500/106119402/w1080h725x0y0-9cce02b4.jpg"
+ ],
+ "lat": -23.51774,
+ "lng": -45.20613,
+ "endereco": "Cond. Samola, Rua das Camélias, 226, Lagoinha, Ubatuba/SP",
+ "whatsapp": "5511993736675",
+ "fonteFotos": "https://sg.hotels.com/ho3396820864/suites-ubatuba-praia-da-lagoinha",
+ "catFotos": {
+  "casa": "https://images.trvl-media.com/lodging/107000000/106120000/106119500/106119402/ff16e480.jpg"
+ }
+}

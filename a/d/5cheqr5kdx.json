@@ -11,12 +11,13 @@
  ],
  "fotos": [
   "https://www.dicasdeviagem.com/wp-content/uploads/2020/12/beira-mar-itagua-1024x682.jpg",
-  "https://www.dicasdeviagem.com/wp-content/uploads/2022/07/quarto-beira-mar.jpg"
+  "https://www.dicasdeviagem.com/wp-content/uploads/2022/07/quarto-beira-mar.jpg",
+  "https://assets.turismocity.com/cdn-cgi/image/format=auto,height=410/hotelImages/1704827274337_182318198.jpg"
  ],
  "catFotos": {
   "casa": "https://www.dicasdeviagem.com/wp-content/uploads/2020/12/beira-mar-itagua-1024x682.jpg"
  },
- "fonteFotos": "https://www.dicasdeviagem.com/pousadas-em-itagua/",
+ "fonteFotos": "https://www.dicasdeviagem.com/pousadas-em-itagua/ ; https://www.turismocity.com.ar/hotel/1666433-Beira_Mar.html",
  "review": "https://search.google.com/local/writereview?placeid=ChIJJTlHGsFTzZQRH9DQptVBGAs",
  "lat": -23.457986,
  "lng": -45.0583868

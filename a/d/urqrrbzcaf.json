@@ -9,14 +9,18 @@
  "logoUrl": "https://www.thaipousada.com.br/logo/logo-red.png",
  "logoClaro": "https://www.thaipousada.com.br/logo/logo-white2.png",
  "fotos": [
-  "https://www.thaipousada.com.br/images/pousada/fachada.png"
+  "https://images.trvl-media.com/lodging/103000000/102740000/102733900/102733817/081bb38f.jpg",
+  "https://www.thaipousada.com.br/images/pousada/fachada.png",
+  "https://images.trvl-media.com/lodging/103000000/102740000/102733900/102733817/f6e59fb2.jpg",
+  "https://images.trvl-media.com/lodging/103000000/102740000/102733900/102733817/3a291927.jpg",
+  "https://images.trvl-media.com/lodging/103000000/102740000/102733900/102733817/fc9f35ce.jpg"
  ],
  "catFotos": {
   "casa": "https://www.thaipousada.com.br/images/pousada/fachada.png"
  },
  "endereco": "Rua das Amendoeiras, 55, Itamambuca, Ubatuba",
  "whatsapp": "5512991430148",
- "fonteFotos": "https://www.thaipousada.com.br/",
+ "fonteFotos": "https://jp.hotels.com/ho3288482144/tai-po-usada ; https://www.thaipousada.com.br/",
  "review": "https://search.google.com/local/writereview?placeid=ChIJE4hs2utTzZQRdHhEMM3HAsQ",
  "lat": -23.4020735,
  "lng": -45.0146687
