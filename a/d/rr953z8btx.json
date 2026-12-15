@@ -21,5 +21,8 @@
  "fonteFotos": "https://www.pacificosulsuites.com.br/",
  "catFotos": {
   "casa": "https://static.wixstatic.com/media/c8d194_4de1cabbae054addbedd8540bec8c0bf~mv2.png"
- }
+ },
+ "review": "https://search.google.com/local/writereview?placeid=ChIJtRv6CV5dnQAR8ToB2-YzRkg",
+ "lat": -23.3286653,
+ "lng": -44.9134204
 }

@@ -21,5 +21,8 @@
  "fonteFotos": "https://cantoitamambuca.com.br/",
  "catFotos": {
   "casa": "https://cantoitamambuca.com.br/wp-content/uploads/2023/09/piscina02-1024x768.jpg"
- }
+ },
+ "review": "https://search.google.com/local/writereview?placeid=ChIJgZrUYh1TzZQRagWqlWSXtbo",
+ "lat": -23.4060173,
+ "lng": -45.01562
 }

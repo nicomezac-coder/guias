@@ -20,5 +20,8 @@
  },
  "endereco": "Rua Marginal A, 341, Praia do Sapê, Ubatuba",
  "whatsapp": "5511999527500",
- "fonteFotos": "https://new.villasape.com.br/"
+ "fonteFotos": "https://new.villasape.com.br/",
+ "review": "https://search.google.com/local/writereview?placeid=ChIJJUoV8AZbzZQRoNi7MsFEQBs",
+ "lat": -23.5296078,
+ "lng": -45.2223975
 }

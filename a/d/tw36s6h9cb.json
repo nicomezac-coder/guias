@@ -21,5 +21,8 @@
  "fonteFotos": "https://www.pousadarecantodosamigos.com.br/",
  "catFotos": {
   "casa": "https://www.pousadarecantodosamigos.com.br/assets/destaque-1.jpeg"
- }
+ },
+ "review": "https://search.google.com/local/writereview?placeid=ChIJOSQ-QBNSzZQRSpJrb3cLqvY",
+ "lat": -23.4169006,
+ "lng": -45.0573463
 }

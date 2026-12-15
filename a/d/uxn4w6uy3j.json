@@ -21,5 +21,8 @@
  },
  "endereco": "Rua A, 20, Praia do Félix, Ubatuba",
  "whatsapp": "5512996753551",
- "fonteFotos": "https://pousadadarose.com.br/"
+ "fonteFotos": "https://pousadadarose.com.br/",
+ "review": "https://search.google.com/local/writereview?placeid=ChIJb9l8UiZYnQAR-ZLLcTFMOFw",
+ "lat": -23.3903211,
+ "lng": -44.9738752
 }

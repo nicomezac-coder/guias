@@ -6,10 +6,9 @@
   "Vermelha do Norte",
   "Prumirim"
  ],
- "cor": "#3E5B3A",
+ "cor": "#4F1A22",
  "acento": "#C8834A",
- "logoUrl": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/21/d8/a3/db/logo.jpg?w=500&h=300&s=1",
- "logoFundo": "branco",
+ "logoUrl": "d/6t3mqqwcnp-logo.png",
  "fotos": [
   "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/21/54/cf/d6/casa-tribus-itamambuca.jpg?w=700&h=400&s=1",
   "https://images.trvl-media.com/lodging/79000000/78170000/78169200/78169150/f9210245.jpg?impolicy=fcrop&w=1200&h=800",
@@ -23,8 +22,44 @@
  "whatsapp": "5511997850015",
  "fonteFotos": "https://www.expedia.com/es/Ubatuba-Hoteles-Casa-Tribus-Itamambuca.h78169150.Informacion-Hotel",
  "catFotos": {
-  "casa": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/21/54/cf/d6/casa-tribus-itamambuca.jpg?w=700&h=400&s=1"
+  "casa": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/21/54/cf/d6/casa-tribus-itamambuca.jpg?w=700&h=400&s=1",
+  "bemestar": "d/6t3mqqwcnp-bem1.jpg"
  },
  "review": "https://search.google.com/local/writereview?placeid=ChIJ4fBXZ79SzZQRUnIpmWRjXzE",
- "googleNota": "4,8 (36 avaliações)"
+ "googleNota": "4,8 (36 avaliações)",
+ "logoBadge": false,
+ "logoH": 104,
+ "profFirst": "surf",
+ "tourProf": "surf",
+ "wellnessIntro": [
+  "Cuidado de verdade, aqui do lado: a naturóloga Naiara Contardi atende os hóspedes da Tribus em Itamambuca.",
+  "Cuidado de verdad, aquí al lado: la naturóloga Naiara Contardi atiende a los huéspedes de Tribus en Itamambuca.",
+  "Real care next door: naturologist Naiara Contardi sees Tribus guests in Itamambuca."
+ ],
+ "wellness": [
+  {
+   "n": "Massagem terapêutica",
+   "by": "almas",
+   "img": "d/6t3mqqwcnp-bem1.jpg",
+   "d": [
+    "Depois do surf ou da trilha, uma massagem para soltar o corpo, com a Naiara (NATÜ Saúde).",
+    "Después del surf o del sendero, un masaje para soltar el cuerpo, con Naiara (NATÜ Saúde).",
+    "After surfing or hiking, a massage to release the body, with Naiara (NATÜ Saúde)."
+   ],
+   "dur": "60 min"
+  },
+  {
+   "n": "Naturologia com Naiara Contardi",
+   "by": "almas",
+   "img": "d/6t3mqqwcnp-naiara.jpg",
+   "ar": "4/5",
+   "pos": "center 30%",
+   "d": [
+    "Acupuntura, auriculoterapia, aromaterapia e florais de Bach. Naturóloga pós-graduada pelo Hospital Albert Einstein.",
+    "Acupuntura, auriculoterapia, aromaterapia y flores de Bach. Naturóloga con posgrado en el Hospital Albert Einstein.",
+    "Acupuncture, auriculotherapy, aromatherapy and Bach flowers. Naturologist, postgraduate at Hospital Albert Einstein."
+   ],
+   "u": "https://www.instagram.com/natusaudepics/"
+  }
+ ]
 }

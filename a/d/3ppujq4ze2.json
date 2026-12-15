@@ -20,5 +20,8 @@
  "fonteFotos": "https://www.chalesdeubatuba.com.br/",
  "catFotos": {
   "casa": "https://static.wixstatic.com/media/72ab38_4d2767d7ec904e37bb258dcff259bd3b~mv2.jpg"
- }
+ },
+ "review": "https://search.google.com/local/writereview?placeid=ChIJNf1UDQNczZQRH5zUBiaZUtA",
+ "lat": -23.5391273,
+ "lng": -45.2319133
 }

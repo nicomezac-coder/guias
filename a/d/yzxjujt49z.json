@@ -21,5 +21,8 @@
  "heroPoster": "https://www.chalesdosape.com.br/images/chale03-02.jpeg",
  "endereco": "Av. Marginal, 1098, Praia do Sapê, Ubatuba",
  "whatsapp": "5512992111313",
- "fonteFotos": "https://www.chalesdosape.com.br/"
+ "fonteFotos": "https://www.chalesdosape.com.br/",
+ "review": "https://search.google.com/local/writereview?placeid=ChIJtQN4kwZczZQRqPTU9U7ppR0",
+ "lat": -23.5348465,
+ "lng": -45.2280126
 }

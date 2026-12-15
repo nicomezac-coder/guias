@@ -306,12 +306,14 @@ svg.i{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2;stroke
   falls:reg==="norte"?window.FALLS_NORTE:reg==="sul"?window.FALLS_SUL:window.FALLS_CENTRO,
   near:d.near||(reg==="norte"?["Norte de Ubatuba"]:reg==="sul"?["Sul de Ubatuba"]:["Itaguá","Centro"]),
   beaches:(reg==="norte"?window.BEACHES_NORTE:window.BEACHES_ITAGUA).map(x=>({...x,d:(x.d||[]).map(t=>t.split(" · ").filter(q=>!/\d|trilha|sendero|trail|a pé|a pie|on foot|carro|auto|drive|vizinh|vecin|next door|ao norte|ao sul|al norte|al sur|north|south|caminho|camino|way to/i.test(q)).join(" · "))})),
+  profFirst:d.profFirst||"",tourProf:d.tourProf||"",
   mode:"amostra",
   agendaUrl:"/agenda/ubatuba.json",
   note:["Amostra preparada pela Almas Peregrinas para "+name+". Informações de Ubatuba verificadas em dezembro de 2026.","Muestra preparada por Almas Peregrinas para "+name+".","Sample prepared by Almas Peregrinas for "+name+"."]
  });
+ if(d.wellness)C.wellness=d.wellness;if(d.wellnessIntro)C.wellnessIntro=d.wellnessIntro;
  window.GUIDE_CONFIG=C;document.title=name+" · Guia do hóspede";
- const s=document.createElement("script");s.src="engine.js?v=10";document.body.appendChild(s);
+ const s=document.createElement("script");s.src="engine.js?v=12";document.body.appendChild(s);
 })();
 </script>
 </body>

@@ -16,5 +16,8 @@
  "catFotos": {
   "casa": "https://www.dicasdeviagem.com/wp-content/uploads/2020/12/beira-mar-itagua-1024x682.jpg"
  },
- "fonteFotos": "https://www.dicasdeviagem.com/pousadas-em-itagua/"
+ "fonteFotos": "https://www.dicasdeviagem.com/pousadas-em-itagua/",
+ "review": "https://search.google.com/local/writereview?placeid=ChIJJTlHGsFTzZQRH9DQptVBGAs",
+ "lat": -23.457986,
+ "lng": -45.0583868
 }

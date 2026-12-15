@@ -18,5 +18,8 @@
  "fonteFotos": "https://www.suitespuruba.com/a-casa",
  "catFotos": {
   "casa": "https://static.wixstatic.com/media/646369_bf9272e0d58948bd8912f81e51b47fda~mv2.jpg"
- }
+ },
+ "review": "https://search.google.com/local/writereview?placeid=ChIJ6YoJmV1ZnQARQiGlu-YzAmQ",
+ "lat": -23.3509667,
+ "lng": -44.9318581
 }
