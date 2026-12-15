@@ -9,16 +9,19 @@
   "Praia Dura"
  ],
  "fotos": [
-  "https://itin-dev.wanderlogstatic.com/freeImage/6QrdyOY1WGhpF1nkTNdeXLaN3vduW5pQ",
-  "https://itin-dev.wanderlogstatic.com/freeImage/KfbOIiEZT5njPgw0V0j96t705rTKxjN4",
-  "https://itin-dev.wanderlogstatic.com/freeImage/Oj5Hx677sQT3e8toJDyJW38uzzFRcQvC"
+  "https://velinn.com/wp-content/uploads/2025/06/Velinn_Pousada_Solar_Grego_Ubatuba_Propriedade_Vista_Aerea_Drone-7.jpg",
+  "https://velinn.com/wp-content/uploads/2025/06/Velinn_Pousada_Solar_Grego_Ubatuba_Propriedade_Vista_Aerea_Drone-28.jpg",
+  "https://velinn.com/wp-content/uploads/2025/06/Velinn_Pousada_Solar_Grego_Ubatuba_Propriedade_Vista_Aerea_Drone-29.jpg",
+  "https://velinn.com/wp-content/uploads/2025/06/Velinn_Pousada_Solar_Grego_Ubatuba_Cafe_da_Manha-29.jpg",
+  "https://itin-dev.wanderlogstatic.com/freeImage/6QrdyOY1WGhpF1nkTNdeXLaN3vduW5pQ"
  ],
  "lat": -23.532623,
  "lng": -45.224907,
  "googleNota": "3,9 (521 avaliações)",
- "fonteFotos": "https://wanderlog.com/place/details/1783815/velinn-pousada-solar-grego",
+ "fonteFotos": "https://velinn.com/velinn-pousada-solar-grego/",
  "catFotos": {
-  "casa": "https://itin-dev.wanderlogstatic.com/freeImage/6QrdyOY1WGhpF1nkTNdeXLaN3vduW5pQ"
+  "casa": "https://velinn.com/wp-content/uploads/2025/06/Velinn_Pousada_Solar_Grego_Ubatuba_Propriedade_Vista_Aerea_Drone-7.jpg"
  },
- "review": "https://search.google.com/local/writereview?placeid=ChIJB1pIpwdczZQRU4TySvQzeHg"
+ "review": "https://search.google.com/local/writereview?placeid=ChIJB1pIpwdczZQRU4TySvQzeHg",
+ "logoUrl": "https://velinn.com/wp-content/uploads/2025/02/Logo-velinn-transparente.png"
 }

@@ -1,0 +1,25 @@
+{
+ "nome": "Pousada Canto do Félix",
+ "regiao": "norte",
+ "near": [
+  "Prumirim",
+  "Itamambuca",
+  "Vermelha do Norte"
+ ],
+ "cor": "#1F5F8B",
+ "acento": "#E0B872",
+ "logoUrl": "https://www.pousadacantodofelix.com.br/_cached_files/w300px/layout-logo-normal-pousada-canto-felix-pe-areia-ubatuba.png?20200429221500",
+ "fotos": [
+  "https://www.pousadacantodofelix.com.br/_cached_files/w1024px/ombrelones-pousada-canto-felix-pe-areia-ubatuba.jpg?20210912164037",
+  "https://www.pousadacantodofelix.com.br/_cached_files/w1024px/home-fotos-img-20180911-061833-461-pousada-canto-felix-pe-areia-ubatuba.jpg?20210912164352",
+  "https://www.pousadacantodofelix.com.br/_cached_files/w1024px/home-fotos-20200128-191934-pousada-canto-felix-pe-areia-ubatuba.jpg?20210912165418",
+  "https://www.pousadacantodofelix.com.br/_cached_files/w1024px/portao-mar-pousada-canto-felix-pe-areia-ubatuba.jpg?20210912163046",
+  "https://www.pousadacantodofelix.com.br/_cached_files/w1024px/quarto-com-varanda-com-vista-pro-mar-pousada-canto-felix-pe-areia-ubatuba.jpg?20210912162216"
+ ],
+ "catFotos": {
+  "casa": "https://www.pousadacantodofelix.com.br/_cached_files/w1024px/quarto-com-varanda-com-vista-pro-mar-pousada-canto-felix-pe-areia-ubatuba.jpg?20210912162216"
+ },
+ "endereco": "Rua A, 101 - Praia do Félix, Ubatuba/SP, CEP 11697-056",
+ "whatsapp": "5512996096771",
+ "fonteFotos": "https://www.pousadacantodofelix.com.br/pousada"
+}

@@ -1,0 +1,25 @@
+{
+ "nome": "Casa Alma Zen - Hostel Boutique & Bistrô",
+ "regiao": "centro",
+ "near": [
+  "Itaguá",
+  "Perequê-Açu",
+  "Iperoig"
+ ],
+ "fotos": [
+  "https://a.hwstatic.com/image/upload/f_auto,q_auto,t_30/propertyimages/3/304654/nj2bjjj20dpwqicyczpr.jpg",
+  "https://images.trvl-media.com/lodging/34000000/33250000/33250000/33249969/f9dac1c7.jpg",
+  "https://images.trvl-media.com/lodging/34000000/33250000/33250000/33249969/579319a2.jpg",
+  "https://a.hwstatic.com/image/upload/f_auto,q_auto,t_30/propertyimages/3/304654/kcs2zfomfjj6ljqassx8.jpg",
+  "https://a.hwstatic.com/image/upload/f_auto,q_auto,t_30/propertyimages/3/304654/el0qwz4ploxrbmmu696o.jpg"
+ ],
+ "lat": -23.43598175,
+ "lng": -45.0737915,
+ "googleNota": "4,8",
+ "endereco": "Rua Prof. Thomaz Galhardo, 382 - Centro, Ubatuba - SP, 11680-000",
+ "whatsapp": "5511999302331",
+ "fonteFotos": "hostelworld.com/hostels/p/304654 + au.hotels.com/ho1064999008",
+ "catFotos": {
+  "casa": "https://a.hwstatic.com/image/upload/f_auto,q_auto,t_30/propertyimages/3/304654/nj2bjjj20dpwqicyczpr.jpg"
+ }
+}

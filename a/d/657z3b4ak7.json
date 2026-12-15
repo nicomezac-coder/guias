@@ -1,0 +1,27 @@
+{
+ "nome": "Chalés Ohana Praia da Fortaleza",
+ "regiao": "sul",
+ "near": [
+  "Praia Dura",
+  "Vermelha do Sul",
+  "Lázaro"
+ ],
+ "cor": "#1f6f78",
+ "acento": "#e9a23b",
+ "logoUrl": "https://static.wixstatic.com/media/14b8cb_4894437216cd43b7bb5ae49ea8fc6d54~mv2.png",
+ "logoBadge": false,
+ "logoH": 90,
+ "fotos": [
+  "https://static.wixstatic.com/media/14b8cb_de665600a8444377b9045aeaf3de720d~mv2.png/v1/fill/w_980,h_653,al_c,q_90,usm_0.66_1.00_0.01,enc_avif,quality_auto/pousada_upscayl_2x_upscayl-standard-4x.png",
+  "https://static.wixstatic.com/media/14b8cb_3b2e0daa19844df7b4714bf4f9423719~mv2.jpg/v1/fill/w_980,h_735,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/9c710f33-0378-4551-96aa-374e613019b8.jpg",
+  "https://static.wixstatic.com/media/14b8cb_1f6dd249c0ed445288a3a1074817df6b~mv2.jpg/v1/fill/w_451,h_338,q_90,enc_avif,quality_auto/14b8cb_1f6dd249c0ed445288a3a1074817df6b~mv2.jpg",
+  "https://static.wixstatic.com/media/14b8cb_c16318b763584a29b0f8314db49ab18a~mv2.jpg/v1/fill/w_451,h_338,q_90,enc_avif,quality_auto/14b8cb_c16318b763584a29b0f8314db49ab18a~mv2.jpg",
+  "https://static.wixstatic.com/media/14b8cb_2127ad34543441efb0de3b08fdf4c38b~mv2.jpg/v1/fill/w_271,h_203,q_90,enc_avif,quality_auto/14b8cb_2127ad34543441efb0de3b08fdf4c38b~mv2.jpg"
+ ],
+ "endereco": "R. das Ilhas, 114, Praia da Fortaleza, Ubatuba/SP, 11683-010",
+ "whatsapp": "5512988036528",
+ "fonteFotos": "https://www.pousadaohana.com/ e https://www.pousadaohana.com/about-1-1",
+ "catFotos": {
+  "casa": "https://static.wixstatic.com/media/14b8cb_de665600a8444377b9045aeaf3de720d~mv2.png/v1/fill/w_980,h_653,al_c,q_90,usm_0.66_1.00_0.01,enc_avif,quality_auto/pousada_upscayl_2x_upscayl-standard-4x.png"
+ }
+}

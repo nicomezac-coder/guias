@@ -1,0 +1,21 @@
+{
+ "nome": "Uba Locações Oficial",
+ "regiao": "centro",
+ "near": [
+  "Itaguá",
+  "Centro",
+  "Praia Grande"
+ ],
+ "fotos": [
+  "https://a0.muscache.com/im/pictures/hosting/Hosting-1071031396083310870/original/e83a9f67-3f1c-4eaf-9c0b-74ac9fe57b15.jpeg",
+  "https://a0.muscache.com/im/pictures/hosting/Hosting-1071031396083310870/original/d5e93c66-4668-44b2-ae25-88ab7a747b74.jpeg",
+  "https://a0.muscache.com/im/pictures/hosting/Hosting-1071031396083310870/original/59176398-eb05-4b6c-ac97-12e44ebef392.jpeg",
+  "https://a0.muscache.com/im/pictures/hosting/Hosting-1071031396083310870/original/dc8de042-30e1-4692-89ca-be335683c716.jpeg",
+  "https://a0.muscache.com/im/pictures/hosting/Hosting-1071031396083310870/original/0268de52-7844-42f9-8a9b-329a0b0514fe.jpeg"
+ ],
+ "catFotos": {
+  "casa": "https://a0.muscache.com/im/pictures/hosting/Hosting-1071031396083310870/original/e83a9f67-3f1c-4eaf-9c0b-74ac9fe57b15.jpeg"
+ },
+ "whatsapp": "5514997140107",
+ "fonteFotos": "https://es-l.airbnb.com/rooms/1071031396083310870"
+}

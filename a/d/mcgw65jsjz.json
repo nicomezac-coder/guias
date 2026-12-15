@@ -1,0 +1,27 @@
+{
+ "nome": "Villa Félix Suítes e Chalés",
+ "regiao": "norte",
+ "near": [
+  "Prumirim",
+  "Itamambuca",
+  "Vermelha do Norte"
+ ],
+ "cor": "#2E6B4F",
+ "acento": "#E8B04B",
+ "fotos": [
+  "https://naturam.com.br/wp-content/uploads/2025/09/felix-1.jpg",
+  "https://naturam.com.br/wp-content/uploads/2025/09/felix-2.jpg",
+  "https://naturam.com.br/wp-content/uploads/2025/09/felix-3.jpg",
+  "https://naturam.com.br/wp-content/uploads/2025/09/felix-4.jpg",
+  "https://naturam.com.br/wp-content/uploads/2025/09/felix-5.jpg"
+ ],
+ "lat": -23.389938,
+ "lng": -44.974678,
+ "googleNota": "4.7 (100)",
+ "endereco": "Rua A, 51 - Praia do Félix, Ubatuba/SP",
+ "whatsapp": "5511959225678",
+ "fonteFotos": "https://naturam.com.br/villa-felix/",
+ "catFotos": {
+  "casa": "https://naturam.com.br/wp-content/uploads/2025/09/felix-1.jpg"
+ }
+}

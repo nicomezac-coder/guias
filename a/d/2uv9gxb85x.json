@@ -1,0 +1,28 @@
+{
+ "nome": "Pousada Todas as Luas",
+ "regiao": "norte",
+ "near": [
+  "Vermelha do Norte",
+  "Félix",
+  "Puruba"
+ ],
+ "cor": "#24344D",
+ "acento": "#D9B36A",
+ "logoUrl": "https://irp.cdn-website.com/60c66377/dms3rep/multi/opt/logo-1920w.png",
+ "fotos": [
+  "https://irp.cdn-website.com/60c66377/dms3rep/multi/opt/1foto+aerea+piscina-1920w.JPG",
+  "https://irp.cdn-website.com/60c66377/dms3rep/multi/opt/DJI_0197-1920w.jpg",
+  "https://irp.cdn-website.com/60c66377/dms3rep/multi/opt/DJI_0087-1920w.jpg",
+  "https://irp.cdn-website.com/60c66377/dms3rep/multi/opt/A7_09910-Enhanced-NR-1920w.jpg",
+  "https://irp.cdn-website.com/60c66377/dms3rep/multi/opt/A7_00010-1920w.jpg"
+ ],
+ "lat": -23.396918,
+ "lng": -45.007902,
+ "googleNota": "4.7 (547)",
+ "endereco": "Rua C, 115 - Itamambuca, Ubatuba/SP, CEP 11696-452",
+ "whatsapp": "5512981034466",
+ "fonteFotos": "https://todasasluas.com.br/",
+ "catFotos": {
+  "casa": "https://irp.cdn-website.com/60c66377/dms3rep/multi/opt/1foto+aerea+piscina-1920w.JPG"
+ }
+}

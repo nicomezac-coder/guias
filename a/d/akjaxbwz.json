@@ -1,0 +1,23 @@
+{
+ "nome": "Hotel Villa Di Rimini",
+ "regiao": "centro",
+ "near": [
+  "Centro",
+  "Praia Grande",
+  "Praia Vermelha"
+ ],
+ "logoUrl": "https://pub-951526e155d242cf8a97cfd8ff558b96.r2.dev/villadirimini/configuracoes/logomarca-hotel-villa-di-rimini.png",
+ "fotos": [
+  "https://www.kayak.com/rimg/himg/2d/a5/07/expediav2-633155-16f9bf-786710.jpg",
+  "https://www.kayak.com/rimg/himg/e7/fa/ba/expediav2-633155-89b77f-887235.jpg",
+  "https://www.kayak.com/rimg/himg/a2/ae/f3/expediav2-633155-bc4fb4-861817.jpg",
+  "https://www.kayak.com/rimg/himg/64/50/11/expediav2-633155-0d7cdb-811412.jpg",
+  "https://www.kayak.com/rimg/himg/bf/5f/f5/expedia_group-633155-1ca774-206421.jpg"
+ ],
+ "catFotos": {
+  "casa": "https://www.kayak.com/rimg/himg/2d/a5/07/expediav2-633155-16f9bf-786710.jpg"
+ },
+ "endereco": "Av. Leovigildo Dias Vieira, 1140, Itaguá, Ubatuba/SP, 11688-600",
+ "whatsapp": "551238325785",
+ "fonteFotos": "https://www.kayak.com/Ubatuba-Hotels-Hotel-Villa-Di-Rimini.633155.ksp"
+}

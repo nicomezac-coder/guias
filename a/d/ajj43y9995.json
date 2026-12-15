@@ -1,0 +1,23 @@
+{
+ "nome": "Casa Viva Itamambuca",
+ "regiao": "norte",
+ "near": [
+  "Itamambuca",
+  "Félix",
+  "Vermelha do Norte"
+ ],
+ "fotos": [
+  "https://static.wixstatic.com/media/25901b_624815bc094e4db0b5fd3f09e0bf56e1~mv2.jpg",
+  "https://static.wixstatic.com/media/25901b_e41e85e140904409a4a26fe8f36d6d0e~mv2.jpg",
+  "https://static.wixstatic.com/media/25901b_037033f6d72b4ee28162522ef619bfb4~mv2.jpg",
+  "https://static.wixstatic.com/media/25901b_4ef9b13ec3e341aaa2b121fc05ac25b5~mv2.jpg"
+ ],
+ "catFotos": {
+  "casa": "https://static.wixstatic.com/media/25901b_624815bc094e4db0b5fd3f09e0bf56e1~mv2.jpg"
+ },
+ "lat": -23.4017526,
+ "lng": -45.0060292,
+ "endereco": "R. Nove, 120, Itamambuca, Ubatuba/SP, 11696-482",
+ "whatsapp": "5512991823042",
+ "fonteFotos": "https://www.casavivaitamambuca.com/about"
+}

@@ -1,0 +1,25 @@
+{
+ "nome": "Pousada Areia e Mar",
+ "regiao": "centro",
+ "near": [
+  "Toninhas",
+  "Praia Grande",
+  "Saco da Ribeira"
+ ],
+ "fotos": [
+  "https://h-img1.cloudbeds.com/uploads/218430/20230726_151214~~64e7b80867955.jpg",
+  "https://h-img1.cloudbeds.com/uploads/218430/20230726_160725~~64ee03ede338d.jpg",
+  "https://h-img1.cloudbeds.com/uploads/218430/20230726_151046~~64e7b7c90db04.jpg",
+  "https://h-img2.cloudbeds.com/uploads/218430/20230726_152158~~64ee039aec4c3.jpg",
+  "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/3454/pousada-areia-do-mar-23.jpg"
+ ],
+ "lat": -23.49316216,
+ "lng": -45.08696747,
+ "googleNota": "4,6",
+ "endereco": "Av. Praia Enseada, 158 - Enseada, Ubatuba - SP, 11686-791",
+ "whatsapp": "5512997900060",
+ "fonteFotos": "hotels.cloudbeds.com/reservation/C9agxl (Suíte Casal Frente Mar e Suíte Família Frente Mar) + maispousadas.com.br",
+ "catFotos": {
+  "casa": "https://h-img1.cloudbeds.com/uploads/218430/20230726_151214~~64e7b80867955.jpg"
+ }
+}

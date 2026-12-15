@@ -11,5 +11,16 @@
  ],
  "review": "https://search.google.com/local/writereview?placeid=ChIJdZUdn-lTzZQRxNvJ7PVnzhU",
  "lat": -23.4644603,
- "lng": -45.0619125
+ "lng": -45.0619125,
+ "fotos": [
+  "https://static.wixstatic.com/media/58aeb4_0dcfc3ebdd7f4aad8408e49b42d24f21~mv2_d_2816_1864_s_2.jpeg",
+  "https://static.wixstatic.com/media/58aeb4_6995ac3afbb0492698db638e09499e70~mv2_d_3024_4032_s_4_2.jpeg",
+  "https://static.wixstatic.com/media/58aeb4_532bdfc584224a80bac81621c289ab81~mv2_d_3024_4032_s_4_2.jpeg",
+  "https://static.wixstatic.com/media/58aeb4_610e3b2285864cfab28e55c7ae0c2702~mv2_d_3024_4032_s_4_2.jpeg",
+  "https://static.wixstatic.com/media/58aeb4_801a7497a69e44f2bb7d340427f5f88a~mv2_d_2816_1864_s_2.jpeg"
+ ],
+ "catFotos": {
+  "casa": "https://static.wixstatic.com/media/58aeb4_0dcfc3ebdd7f4aad8408e49b42d24f21~mv2_d_2816_1864_s_2.jpeg"
+ },
+ "fonteFotos": "https://www.suitesgrandetenorio.com.br/acomodacoes"
 }
