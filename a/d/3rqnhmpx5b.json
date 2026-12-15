@@ -1,0 +1,25 @@
+{
+ "nome": "Chalés em Ubatuba (Refúgio Lagoinha)",
+ "regiao": "sul",
+ "near": [
+  "Sapê",
+  "Maranduba",
+  "Praia Grande do Bonete"
+ ],
+ "cor": "#1F5F7A",
+ "acento": "#E8A33D",
+ "logoUrl": "https://static.wixstatic.com/media/72ab38_2653d59ccedc40db877d1f853fb22d1e~mv2.png",
+ "fotos": [
+  "https://static.wixstatic.com/media/72ab38_086a55b47d164a9ebcef4e93fab73d3d~mv2.jpeg",
+  "https://static.wixstatic.com/media/72ab38_9b2c822c2aa240c09c5d565a9fbc15da~mv2.jpeg",
+  "https://static.wixstatic.com/media/72ab38_57274cce74334d159c389d2d42e9ff8f~mv2.jpg",
+  "https://static.wixstatic.com/media/72ab38_5e2df2434422498bac013e7662c01c0a~mv2.jpg",
+  "https://static.wixstatic.com/media/72ab38_222f2a8436f2424488410b0aba032da4~mv2.jpg"
+ ],
+ "catFotos": {
+  "casa": "https://static.wixstatic.com/media/72ab38_086a55b47d164a9ebcef4e93fab73d3d~mv2.jpeg"
+ },
+ "endereco": "Avenida Engenho Velho, 147, Lagoinha, Ubatuba/SP, CEP 11682-494",
+ "whatsapp": "5512997102329",
+ "fonteFotos": "https://www.chalesemubatuba.com.br/"
+}

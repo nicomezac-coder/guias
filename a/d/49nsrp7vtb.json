@@ -1,0 +1,25 @@
+{
+ "nome": "Pousada Enseada dos Búzios",
+ "regiao": "centro",
+ "near": [
+  "Toninhas",
+  "Perequê-Mirim",
+  "Santa Rita"
+ ],
+ "cor": "#1F5E6E",
+ "acento": "#E0A84F",
+ "fotos": [
+  "https://naturam.com.br/wp-content/uploads/2017/10/pousada-enseada-dos-buzios-praia-da-enseada-ubatuba-destacada.jpg",
+  "https://naturam.com.br/wp-content/uploads/2017/10/pousada-enseada-dos-buzios-praia-da-enseada-ubatuba-1.jpg",
+  "https://naturam.com.br/wp-content/uploads/2017/10/pousada-enseada-dos-buzios-praia-da-enseada-ubatuba-2.jpg",
+  "https://naturam.com.br/wp-content/uploads/2017/10/pousada-enseada-dos-buzios-praia-da-enseada-ubatuba-3.jpg",
+  "https://naturam.com.br/wp-content/uploads/2017/10/pousada-enseada-dos-buzios-praia-da-enseada-ubatuba-4.jpg"
+ ],
+ "catFotos": {
+  "casa": "https://naturam.com.br/wp-content/uploads/2017/10/pousada-enseada-dos-buzios-praia-da-enseada-ubatuba-destacada.jpg"
+ },
+ "googleNota": "9,7 com 130 avaliações (Kayak, não Google)",
+ "endereco": "Rua Manoel Elias, 159, Praia da Enseada, Ubatuba/SP, 11680-000",
+ "whatsapp": "5512996121089",
+ "fonteFotos": "https://naturam.com.br/pousada-enseada-dos-buzios/"
+}

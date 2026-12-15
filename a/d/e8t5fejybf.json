@@ -1,0 +1,26 @@
+{
+ "nome": "Chalés Crismar",
+ "regiao": "sul",
+ "near": [
+  "Lagoinha",
+  "Sapê",
+  "Praia do Pulso"
+ ],
+ "cor": "#0E6E8C",
+ "acento": "#F2B134",
+ "fotos": [
+  "https://naturam.com.br/wp-content/uploads/2017/04/chales-crismar-ubatuba-maranduba-1.jpg",
+  "https://naturam.com.br/wp-content/uploads/2017/04/chales-crismar-ubatuba-maranduba-2.jpg",
+  "https://naturam.com.br/wp-content/uploads/2017/04/chales-crismar-ubatuba-maranduba-3.jpg",
+  "https://naturam.com.br/wp-content/uploads/2017/04/chales-crismar-ubatuba-maranduba-4.jpg",
+  "https://naturam.com.br/wp-content/uploads/2017/04/chales-crismar-ubatuba-maranduba-5.jpg"
+ ],
+ "catFotos": {
+  "casa": "https://naturam.com.br/wp-content/uploads/2017/04/chales-crismar-ubatuba-maranduba-1.jpg"
+ },
+ "lat": -23.544005,
+ "lng": -45.234326,
+ "endereco": "R. Cabo João Monteiro da Rocha, 90, Maranduba, Ubatuba/SP",
+ "whatsapp": "5511984856342",
+ "fonteFotos": "https://naturam.com.br/chales-crismar/"
+}

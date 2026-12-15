@@ -1,0 +1,25 @@
+{
+ "nome": "Pousada Picinguaba",
+ "regiao": "norte",
+ "near": [
+  "Cambury",
+  "Praia da Fazenda",
+  "Ubatumirim"
+ ],
+ "cor": "#1F3B4D",
+ "acento": "#C8A97E",
+ "fotos": [
+  "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1244146.jpg",
+  "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1244147.jpg",
+  "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1244148.jpg",
+  "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1244149.jpg",
+  "https://ak-d.tripcdn.com/images/0586f12000tjb68p162EB_R_960_660_R5_D.jpg"
+ ],
+ "catFotos": {
+  "casa": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1244146.jpg"
+ },
+ "googleNota": "8,8 (Google, segundo pousadastop.com.br); trip.com 9,2 com 31 avaliações",
+ "endereco": "Rua G, 130 - Vila Picinguaba, Ubatuba - SP",
+ "whatsapp": "5512991042493",
+ "fonteFotos": "https://guide.michelin.com/ar/es/hotels-stays/paraty/pousada-picinguaba-78"
+}

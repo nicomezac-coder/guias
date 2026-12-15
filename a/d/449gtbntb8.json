@@ -1,0 +1,28 @@
+{
+ "nome": "Casa Varandas",
+ "regiao": "norte",
+ "near": [
+  "Praia do Félix",
+  "Prumirim",
+  "Lúcio / Conchas"
+ ],
+ "cor": "#2E5E6E",
+ "acento": "#E2B46B",
+ "logoUrl": "https://h-img2.cloudbeds.com/uploads/315680/logo_casa_varandas_gallery~~66a980df622b5.jpg",
+ "logoFundo": "branco",
+ "fotos": [
+  "https://h-img1.cloudbeds.com/uploads/315680/cauy0359~~66abc1059f19a.jpeg",
+  "https://h-img2.cloudbeds.com/uploads/315680/27fb7c0f-3da2-478f-8ab4-1a6d03d76522_1~~66a8ed063c375.jpeg",
+  "https://h-img1.cloudbeds.com/uploads/315680/brks8628~~66abc1015a062.jpeg",
+  "https://h-img1.cloudbeds.com/uploads/315680/fbbh1241~~66abc10ae7ef6.jpeg",
+  "https://h-img3.cloudbeds.com/uploads/315680/drwa8583~~66abc108901ac.jpeg"
+ ],
+ "catFotos": {
+  "casa": "https://h-img1.cloudbeds.com/uploads/315680/cauy0359~~66abc1059f19a.jpeg"
+ },
+ "lat": -23.39399147,
+ "lng": -44.97513962,
+ "endereco": "Vereda 19, 231 - Praia do Félix, Ubatuba - SP, 11697-034",
+ "whatsapp": "5512997839918",
+ "fonteFotos": "https://hotels.cloudbeds.com/reservas/ZxcS70"
+}

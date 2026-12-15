@@ -1,0 +1,25 @@
+{
+ "nome": "Chalés Mallumar",
+ "regiao": "sul",
+ "near": [
+  "Lagoinha",
+  "Sapê",
+  "Praia do Pulso"
+ ],
+ "cor": "#1B7A8C",
+ "acento": "#F4A259",
+ "fotos": [
+  "https://itin-dev.wanderlogstatic.com/freeImage/KYso3olACFud90GJjLDkm0PgVsBuAK4p",
+  "https://itin-dev.wanderlogstatic.com/freeImage/zMe61OGHLFiTcuxJ0sxeS553VURmWo4T",
+  "https://itin-dev.wanderlogstatic.com/freeImage/oNanWDzCc9oBQOp6Q8LmxCgfPRWejJ31"
+ ],
+ "catFotos": {
+  "casa": "https://itin-dev.wanderlogstatic.com/freeImage/KYso3olACFud90GJjLDkm0PgVsBuAK4p"
+ },
+ "lat": -23.543147,
+ "lng": -45.236453,
+ "googleNota": "4,8 com 149 avaliações (Google)",
+ "endereco": "Av. Jequitibá, 717, Maranduba, Ubatuba/SP, CEP 11681-246",
+ "whatsapp": "5511983156242",
+ "fonteFotos": "https://wanderlog.com/place/details/4019360/chalés-mallumar"
+}

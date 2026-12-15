@@ -1,0 +1,25 @@
+{
+ "nome": "Pousada Farol do Itaguá",
+ "regiao": "centro",
+ "near": [
+  "Centro",
+  "Praia Grande",
+  "Perequê-Açu"
+ ],
+ "fotos": [
+  "https://images.trvl-media.com/lodging/6000000/5990000/5984400/5984311/2d739c6c.jpg?impolicy=resizecrop&rw=1200&ra=fit",
+  "https://images.trvl-media.com/lodging/6000000/5990000/5984400/5984311/48db2c01.jpg?impolicy=resizecrop&rw=1200&ra=fit",
+  "https://images.trvl-media.com/lodging/6000000/5990000/5984400/5984311/1f6879dd.jpg?impolicy=resizecrop&rw=1200&ra=fit",
+  "https://images.trvl-media.com/lodging/6000000/5990000/5984400/5984311/1dd97adb.jpg?impolicy=resizecrop&rw=1200&ra=fit",
+  "https://images.trvl-media.com/lodging/6000000/5990000/5984400/5984311/bacce227.jpg?impolicy=resizecrop&rw=1200&ra=fit"
+ ],
+ "catFotos": {
+  "casa": "https://images.trvl-media.com/lodging/6000000/5990000/5984400/5984311/48db2c01.jpg?impolicy=resizecrop&rw=1200&ra=fit"
+ },
+ "lat": -23.45562,
+ "lng": -45.07128,
+ "googleNota": "4,3 com 613 avaliações (Google, via Wanderlog)",
+ "endereco": "Av. Castro Alves, 1141, Itaguá, Ubatuba/SP, 11680-000",
+ "whatsapp": "551238322111",
+ "fonteFotos": "https://uk.hotels.com/ho430056/pousada-farol-do-itagua"
+}

@@ -1,0 +1,24 @@
+{
+ "nome": "Pousada Chalés do Julião",
+ "regiao": "sul",
+ "near": [
+  "Sapê",
+  "Maranduba",
+  "Praia da Lagoa"
+ ],
+ "cor": "#2E6B3F",
+ "acento": "#F0C04A",
+ "fotos": [
+  "https://naturam.com.br/wp-content/uploads/2025/10/juliao-1.jpg",
+  "https://naturam.com.br/wp-content/uploads/2025/10/juliao-2.jpg",
+  "https://naturam.com.br/wp-content/uploads/2025/10/juliao-3.jpg",
+  "https://naturam.com.br/wp-content/uploads/2025/10/juliao-4.jpg",
+  "https://naturam.com.br/wp-content/uploads/2025/10/juliao-5.jpg"
+ ],
+ "catFotos": {
+  "casa": "https://naturam.com.br/wp-content/uploads/2025/10/juliao-1.jpg"
+ },
+ "endereco": "Rua das Amazonas, 120, Lagoinha, Ubatuba/SP",
+ "whatsapp": "5511943985301",
+ "fonteFotos": "https://naturam.com.br/pousada-juliao/"
+}

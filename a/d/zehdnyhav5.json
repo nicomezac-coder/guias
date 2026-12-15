@@ -1,0 +1,25 @@
+{
+ "nome": "Pousada Vivamar",
+ "regiao": "centro",
+ "near": [
+  "Itaguá",
+  "Barra da Lagoa",
+  "Centro"
+ ],
+ "fotos": [
+  "https://itin-dev.wanderlogstatic.com/freeImage/3ZtHFrWfuNHUDv4ZvKsCw4UzIOrKm2G6",
+  "https://itin-dev.wanderlogstatic.com/freeImage/FDGGjtKatEybqa9AExEgyjErz7A5lNBe",
+  "https://itin-dev.wanderlogstatic.com/freeImage/JDeHUsHRcj9Cb1sOOWXkFAB8YnRMc5Qy",
+  "https://h-img2.cloudbeds.com/uploads/5258/web-pousadavivamar-160~~5e56a33c167fe.jpg",
+  "https://h-img3.cloudbeds.com/uploads/5258/web-pousadavivamar-155~~5e56a239f3b54.jpg"
+ ],
+ "catFotos": {
+  "casa": "https://itin-dev.wanderlogstatic.com/freeImage/3ZtHFrWfuNHUDv4ZvKsCw4UzIOrKm2G6"
+ },
+ "lat": -23.44417572,
+ "lng": -45.07378769,
+ "googleNota": "4,6 com 715 avaliações (Google, via Wanderlog)",
+ "endereco": "R. Borba Gato, 50, Parque Vivamar, Ubatuba/SP, 11689-062",
+ "whatsapp": "5512982490583",
+ "fonteFotos": "https://hotels.cloudbeds.com/reservas/2zmfxA"
+}

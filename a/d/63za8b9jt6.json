@@ -1,0 +1,25 @@
+{
+ "nome": "Pousada Refúgio Prumirim",
+ "regiao": "norte",
+ "near": [
+  "Prumirim",
+  "Praia do Félix",
+  "Itamambuca"
+ ],
+ "cor": "#2E6B4F",
+ "acento": "#F2A541",
+ "fotos": [
+  "https://www.kayak.com/rimg/himg/88/8e/32/expedia_group-2934607-158561085-514576.jpg",
+  "https://q-xx.bstatic.com/xdata/images/hotel/max1280/692148139.jpg?k=226d0233ede64db4c84b65a0b81ddc297a167451db65b4fd1095252dd91cb8b2&o=&a=328129",
+  "https://www.kayak.com/rimg/himg/5a/0c/93/expedia_group-2934607-259571280-556922.jpg",
+  "https://www.kayak.com/rimg/himg/1b/73/fe/expedia_group-2934607-180818820-474273.jpg",
+  "https://www.kayak.com/rimg/himg/c3/7d/f4/expedia_group-2934607-801218-655980.jpg"
+ ],
+ "catFotos": {
+  "casa": "https://www.kayak.com/rimg/himg/88/8e/32/expedia_group-2934607-158561085-514576.jpg"
+ },
+ "googleNota": "Kayak 8,5 com 281 avaliações (não é Google)",
+ "endereco": "Vereda Sete, 153, Prumirim, Ubatuba - SP, 11697-428",
+ "whatsapp": "5512997621822",
+ "fonteFotos": "https://www.kayak.com/Ubatuba-Hotels-Refugio-Prumirim.2934607.ksp"
+}

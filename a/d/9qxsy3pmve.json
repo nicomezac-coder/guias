@@ -1,0 +1,27 @@
+{
+ "nome": "Banana Bamboo Ecolodge",
+ "regiao": "norte",
+ "near": [
+  "Ubatumirim",
+  "Puruba",
+  "Estaleiro do Padre"
+ ],
+ "cor": "#2F4A2B",
+ "acento": "#D9A441",
+ "logoUrl": "https://cdn0.casamentos.com.br/vendor/9348/3_2/960/jpg/banana-bamboo-logo_13_2118-162014239638572.jpeg",
+ "logoFundo": "branco",
+ "fotos": [
+  "https://cdn0.casamentos.com.br/vendor/9348/3_2/960/jpg/banana-bamboo-ubatuba-biopiscina_13_2118-162014223114332.jpeg",
+  "https://cdn0.casamentos.com.br/vendor/9348/3_2/960/jpg/banana-bamboo-ubatuba-lounge-a-noite_13_2118-162014225569558.jpeg",
+  "https://cdn0.casamentos.com.br/vendor/9348/3_2/960/jpg/banana-bamboo-ubatuba-spa-e-piscina_13_2118-162014231444600.jpeg",
+  "https://cdn0.casamentos.com.br/vendor/9348/3_2/960/jpg/banana-bamboo-ubatuba-caminho-quartos_13_2118-162014224941360.jpeg",
+  "https://cdn0.casamentos.com.br/vendor/9348/3_2/960/jpg/banana-bamboo-ubatuba-suite-1_13_2118-162014233981647.jpeg"
+ ],
+ "catFotos": {
+  "casa": "https://cdn0.casamentos.com.br/vendor/9348/3_2/960/jpg/banana-bamboo-ubatuba-biopiscina_13_2118-162014223114332.jpeg"
+ },
+ "googleNota": "9,6 (Google, segundo pousadastop.com.br); Kayak 9,1 com 174 avaliações",
+ "endereco": "Estrada do Pasto Grande, 2145 - Sertão do Ubatumirim, Ubatuba - SP, 11680-000",
+ "whatsapp": "5512996002145",
+ "fonteFotos": "https://www.casamentos.com.br/hotel-casamento/banana-bamboo--e319348"
+}

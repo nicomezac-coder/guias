@@ -1,0 +1,27 @@
+{
+ "nome": "Pousada Casa na Praia",
+ "regiao": "sul",
+ "near": [
+  "Lagoinha",
+  "Maranduba",
+  "Praia do Pulso"
+ ],
+ "cor": "#0F4C75",
+ "acento": "#F6C667",
+ "fotos": [
+  "https://naturam.com.br/wp-content/uploads/2026/09/Pousada-Casa-na-Praia-imagem.jpg",
+  "https://naturam.com.br/wp-content/uploads/2026/09/Pousada-Casa-na-Praia-piscina-1.jpg",
+  "https://naturam.com.br/wp-content/uploads/2026/09/Pousada-Casa-na-Praia-piscina-2.jpg",
+  "https://naturam.com.br/wp-content/uploads/2026/09/Pousada-Casa-na-Praia-acesso-1.jpg",
+  "https://naturam.com.br/wp-content/uploads/2026/09/Pousada-Casa-na-Praia-quarto-1.jpg"
+ ],
+ "catFotos": {
+  "casa": "https://naturam.com.br/wp-content/uploads/2026/09/Pousada-Casa-na-Praia-imagem.jpg"
+ },
+ "lat": -23.534423,
+ "lng": -45.226543,
+ "googleNota": "4,5 com 1.058 avaliações (Google)",
+ "endereco": "R. Seis, 619 e 610, Praia do Sapê, Ubatuba/SP, CEP 11680-000",
+ "whatsapp": "551238431163",
+ "fonteFotos": "https://naturam.com.br/pousada-casa-na-praia/"
+}

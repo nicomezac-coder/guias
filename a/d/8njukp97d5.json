@@ -1,0 +1,27 @@
+{
+ "nome": "Pousada Omnimare",
+ "regiao": "centro",
+ "near": [
+  "Itaguá",
+  "Centro",
+  "Praia Grande"
+ ],
+ "cor": "#0B4F8A",
+ "acento": "#F2B33D",
+ "fotos": [
+  "https://naturam.com.br/wp-content/uploads/2026/10/Pousada-Omnimare-piscina-1.jpg",
+  "https://naturam.com.br/wp-content/uploads/2026/09/Pousada-Omnimare-imagem.jpg",
+  "https://naturam.com.br/wp-content/uploads/2026/10/Pousada-Omnimare-jardim-1.jpg",
+  "https://naturam.com.br/wp-content/uploads/2026/10/Pousada-Omnimare-piscina-2.jpg",
+  "https://naturam.com.br/wp-content/uploads/2026/09/Pousada-Omnimare-cafe-1.jpg"
+ ],
+ "catFotos": {
+  "casa": "https://naturam.com.br/wp-content/uploads/2026/10/Pousada-Omnimare-piscina-1.jpg"
+ },
+ "lat": -23.443917,
+ "lng": -45.070348,
+ "googleNota": "4,6 com 345 avaliações (Google, via Wanderlog)",
+ "endereco": "Rua Guaicurus, 30, Barra da Lagoa, Ubatuba/SP, 11689-048",
+ "whatsapp": "5512991700361",
+ "fonteFotos": "https://naturam.com.br/pousada-omnimare/"
+}

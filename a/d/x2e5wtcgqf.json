@@ -1,0 +1,24 @@
+{
+ "nome": "Pousada Praia de Itamambuca",
+ "regiao": "norte",
+ "near": [
+  "Félix",
+  "Vermelha do Norte",
+  "Prumirim"
+ ],
+ "fotos": [
+  "https://images.trvl-media.com/lodging/20000000/19320000/19313200/19313153/f6edd331.jpg?impolicy=resizecrop&rw=1200&ra=fit",
+  "https://images.trvl-media.com/lodging/20000000/19320000/19313200/19313153/d23096e9.jpg?impolicy=resizecrop&rw=1200&ra=fit",
+  "https://images.trvl-media.com/lodging/20000000/19320000/19313200/19313153/09d0175e.jpg?impolicy=resizecrop&rw=1200&ra=fit",
+  "https://images.trvl-media.com/lodging/20000000/19320000/19313200/19313153/7d9b9de8.jpg?impolicy=resizecrop&rw=1200&ra=fit",
+  "https://images.trvl-media.com/lodging/20000000/19320000/19313200/19313153/c1358556.jpg?impolicy=fcrop&w=1200&h=800"
+ ],
+ "catFotos": {
+  "casa": "https://images.trvl-media.com/lodging/20000000/19320000/19313200/19313153/f6edd331.jpg?impolicy=resizecrop&rw=1200&ra=fit"
+ },
+ "lat": -23.39568,
+ "lng": -45.00673,
+ "endereco": "Av. de Acesso, 270, Itamambuca, Ubatuba/SP, 11680-000",
+ "whatsapp": "551238451114",
+ "fonteFotos": "https://www.hotels.com/ho619020896/pousada-praia-de-itamambuca-ubatuba-brazil/"
+}

@@ -1,0 +1,24 @@
+{
+ "nome": "Pousada Flores do Lázaro",
+ "regiao": "centro",
+ "near": [
+  "Domingas Dias",
+  "Saco da Ribeira",
+  "Praia Dura"
+ ],
+ "fotos": [
+  "https://images.trvl-media.com/lodging/118000000/117160000/117154500/117154411/c85607ab.jpg?impolicy=resizecrop&rw=1200&ra=fit",
+  "https://images.trvl-media.com/lodging/118000000/117160000/117154500/117154411/cac26b0d.jpg?impolicy=resizecrop&rw=1200&ra=fit",
+  "https://images.trvl-media.com/lodging/118000000/117160000/117154500/117154411/530c2d64.jpg?impolicy=resizecrop&rw=1200&ra=fit",
+  "https://images.trvl-media.com/lodging/118000000/117160000/117154500/117154411/3abb2e12.jpg?impolicy=resizecrop&rw=1200&ra=fit",
+  "https://www.kayak.com/rimg/himg/48/6f/49/expedia_group-710305-51129700-061284.jpg"
+ ],
+ "catFotos": {
+  "casa": "https://images.trvl-media.com/lodging/118000000/117160000/117154500/117154411/530c2d64.jpg?impolicy=resizecrop&rw=1200&ra=fit"
+ },
+ "lat": -23.50212,
+ "lng": -45.13293,
+ "endereco": "Rua Jaboticabeira, 288, Lázaro, Ubatuba/SP, 11685-470 (Kayak/Hotels.com; CRM tem nº 324)",
+ "whatsapp": "5512997849716",
+ "fonteFotos": "https://www.hotels.com/ho3749941152/"
+}

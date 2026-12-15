@@ -1,0 +1,26 @@
+{
+ "nome": "Pousada Pataxó",
+ "regiao": "centro",
+ "near": [
+  "Enseada",
+  "Praia Grande",
+  "Lázaro"
+ ],
+ "cor": "#7A3E1D",
+ "acento": "#E9B44C",
+ "fotos": [
+  "https://img.cnt.traveloka.com/tvlk/apr-asset/TzEv3ZUmG4-4Dz22hvmO9NUDzw1DGCIdWl4oPtKumOg=/lodging/11000000/10120000/10118000/10117955/30f68a88_z.jpg?tr=q-80,c-at_max,w-1280,h-720&_src=imagekit",
+  "https://h-img2.cloudbeds.com/uploads/544/suite-master-superior-12~~5dc0dd446132d.jpg",
+  "https://h-img2.cloudbeds.com/uploads/544/suite-master-4~~6079f8d395168.jpg",
+  "https://h-img2.cloudbeds.com/uploads/544/familia-1~~6079f9acde3b3.jpg"
+ ],
+ "catFotos": {
+  "casa": "https://img.cnt.traveloka.com/tvlk/apr-asset/TzEv3ZUmG4-4Dz22hvmO9NUDzw1DGCIdWl4oPtKumOg=/lodging/11000000/10120000/10118000/10117955/30f68a88_z.jpg?tr=q-80,c-at_max,w-1280,h-720&_src=imagekit"
+ },
+ "lat": -23.48539352,
+ "lng": -45.09150314,
+ "googleNota": "9,4 com 105 avaliações (Expedia); 8,8 com 671 avaliações (Kayak/Booking), não Google",
+ "endereco": "Rua das Américas, 251, Toninhas, Ubatuba/SP, 11687-204",
+ "whatsapp": "5512996714480",
+ "fonteFotos": "https://hotels.cloudbeds.com/pt-br/reservas/Rw4Lok e https://www.traveloka.com/en-sg/hotel/brazil/pousada-patax-1000000497437"
+}

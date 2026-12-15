@@ -1,0 +1,25 @@
+{
+ "nome": "Pousada Jamboo",
+ "regiao": "centro",
+ "near": [
+  "Barra da Lagoa",
+  "Centro",
+  "Perequê-Açu"
+ ],
+ "fotos": [
+  "https://www.kayak.com/rimg/himg/36/df/75/expedia_group-2503143-106810676-588126.jpg",
+  "https://www.kayak.com/rimg/himg/a5/a5/67/expedia_group-2503143-7eb6eb-256062.jpg",
+  "https://www.kayak.com/rimg/himg/1b/79/c5/expedia_group-2503143-11441694-298386.jpg",
+  "https://www.kayak.com/rimg/himg/5a/c0/b8/expedia_group-2503143-132578452-674897.jpg",
+  "https://itin-dev.wanderlogstatic.com/freeImage/aWFWPzYbL4DjWepkseIzgvYx8FrOus6z"
+ ],
+ "catFotos": {
+  "casa": "https://www.kayak.com/rimg/himg/36/df/75/expedia_group-2503143-106810676-588126.jpg"
+ },
+ "lat": -23.448566,
+ "lng": -45.070818,
+ "googleNota": "4,6 com 746 avaliações (Google, via Wanderlog)",
+ "endereco": "Av. Prof. Chico Santos, 333, Barra da Lagoa/Itaguá, Ubatuba/SP, 11689-010",
+ "whatsapp": "551238334628",
+ "fonteFotos": "https://www.kayak.com/Ubatuba-Hotels-Pousada-Jamboo.2503143.ksp"
+}
