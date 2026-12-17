@@ -1,0 +1,28 @@
+{
+ "nome": "Pousada na Maranduba Suítes Império",
+ "regiao": "sul",
+ "near": [
+  "Maranduba",
+  "Sapê",
+  "Lagoinha"
+ ],
+ "cor": "#7A1F2B",
+ "acento": "#D4AF37",
+ "logoBusca": "site oficial (inexistente), Trip.com, Hotels.com, Cloudbeds, Google/benditoguia, Instagram/Facebook indexados",
+ "fotos": [
+  "https://ak-d.tripcdn.com/images/0224k12000r8qdtez87BC_R_960_660_R5_D.jpg",
+  "https://ak-d.tripcdn.com/images/0226f12000lt07ztiDB23_R_960_660_R5_D.jpg",
+  "https://ak-d.tripcdn.com/images/0223h12000pwqpxus2D5F_R_960_660_R5_D.jpg",
+  "https://ak-d.tripcdn.com/images/0226v12000pwqpuaeEFEC_R_960_660_R5_D.jpg",
+  "https://ak-d.tripcdn.com/images/0220k12000pwqpt42E068_R_960_660_R5_D.jpg"
+ ],
+ "catFotos": {
+  "casa": "https://ak-d.tripcdn.com/images/0224k12000r8qdtez87BC_R_960_660_R5_D.jpg"
+ },
+ "review": "",
+ "placeIdPendente": true,
+ "googleNota": "7,5/10 Trip.com (48)",
+ "endereco": "Rua Adhemar de Barros, 192, Maranduba, Ubatuba/SP, 11680-624",
+ "whatsapp": "5511940256310",
+ "fonteFotos": "https://in.trip.com/hotels/ubatuba-hotel-detail-115921163/pousada-na-maranduba-suites-imperio/"
+}

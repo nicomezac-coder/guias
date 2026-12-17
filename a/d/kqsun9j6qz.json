@@ -1,0 +1,26 @@
+{
+ "nome": "Pousada Sol Nascente Itamambuca",
+ "regiao": "norte",
+ "near": [
+  "Itamambuca",
+  "Recanto Itamambuca",
+  "Félix"
+ ],
+ "cor": "#E89A3C",
+ "acento": "#2B5F75",
+ "fotos": [
+  "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/7488/velinn-pousada-sol-nascente-17.jpg",
+  "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/7488/velinn-pousada-sol-nascente-18.jpg",
+  "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/7488/velinn-pousada-sol-nascente-16.jpg",
+  "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/7488/velinn-pousada-sol-nascente-24.jpg",
+  "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/7488/velinn-pousada-sol-nascente-22.jpg"
+ ],
+ "catFotos": {
+  "casa": "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/7488/velinn-pousada-sol-nascente-17.jpg"
+ },
+ "review": "",
+ "placeIdPendente": true,
+ "endereco": "R. Manoel Soares da Silva, 1261, Recanto Itamambuca, Ubatuba/SP, 11696-406",
+ "whatsapp": "5512996572620",
+ "fonteFotos": "https://www.maispousadas.com.br/pousadas-em-ubatuba-sp/pousada-sol-nascente-itamambuca.html"
+}

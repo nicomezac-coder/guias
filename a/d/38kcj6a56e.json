@@ -1,0 +1,30 @@
+{
+ "nome": "Chalés Mar Virado",
+ "regiao": "sul",
+ "near": [
+  "Maranduba",
+  "Sapê",
+  "Lagoinha"
+ ],
+ "cor": "#155E75",
+ "acento": "#F59E0B",
+ "logoBusca": "site oficial (inexistente), Trip.com, Hotels.com, Cloudbeds, Google/benditoguia, Instagram/Facebook indexados",
+ "fotos": [
+  "https://ak-d.tripcdn.com/images/0585f12000sy9voif2865_R_960_660_R5_D.jpg",
+  "https://images.trvl-media.com/lodging/58000000/57340000/57336900/57336833/853ab1ac.jpg?impolicy=fcrop&w=1200&h=800",
+  "https://images.trvl-media.com/lodging/58000000/57340000/57336900/57336833/84d84582.jpg?impolicy=fcrop&w=1200&h=800",
+  "https://images.trvl-media.com/lodging/58000000/57340000/57336900/57336833/027d5276.jpg?impolicy=fcrop&w=1200&h=800",
+  "https://images.trvl-media.com/lodging/58000000/57340000/57336900/57336833/1f528c4f.jpg?impolicy=fcrop&w=1200&h=800"
+ ],
+ "catFotos": {
+  "casa": "https://ak-d.tripcdn.com/images/0585f12000sy9voif2865_R_960_660_R5_D.jpg"
+ },
+ "review": "",
+ "placeIdPendente": true,
+ "googleNota": "9,2/10 Trip.com (60); 9,2 Hotels.com (13)",
+ "endereco": "R. Srg. Geraldo Santana, 178, Maranduba, Ubatuba/SP, 11680-000",
+ "whatsapp": "5512981324692",
+ "fonteFotos": "https://ph.trip.com/hotels/ubatuba-hotel-detail-15836746/chales-mar-virado ; https://id.hotels.com/es/ho1835778656/chales-mar-virado-ubatuba-brasil",
+ "lat": -23.54079,
+ "lng": -45.23195
+}

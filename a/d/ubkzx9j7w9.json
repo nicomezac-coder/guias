@@ -1,0 +1,20 @@
+{
+ "nome": "Vila do Sol Ubatuba 2",
+ "regiao": "centro",
+ "logoBadge": true,
+ "review": "",
+ "placeIdPendente": true,
+ "whatsapp": "5512996154428",
+ "near": [
+  "Toninhas",
+  "Tenório",
+  "Praia Vermelha"
+ ],
+ "cor": "#E8A317",
+ "acento": "#1B4965",
+ "fotos": [],
+ "lat": -23.4709978,
+ "lng": -45.0687276,
+ "endereco": "R. Praia Grande, 196, Praia Grande, Ubatuba/SP",
+ "logoBusca": "benditoguia, hotels.com, airbnb (busca), kayak não testado"
+}

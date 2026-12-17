@@ -6,9 +6,22 @@
   "Praia Grande",
   "Tenório"
  ],
- "endereco": "Rua Ary de Carvalho, 116, Toninhas, Ubatuba/SP, 11680-000",
+ "endereco": "Rua Ari de Carvalho, 116, Praia das Toninhas, Ubatuba/SP, 11687-104",
  "whatsapp": "5512997600411",
  "review": "https://search.google.com/local/writereview?placeid=ChIJqTVLLKhWzZQRl80H7IDqhJU",
  "lat": -23.4926014,
- "lng": -45.0751038
+ "lng": -45.0751038,
+ "logoUrl": "https://pouso54.com/wp-content/uploads/2026/08/cropped-icone-270x270.png",
+ "fotos": [
+  "https://pouso54.com/wp-content/smush-avif/2026/08/pouso54-frente03_1.jpg.avif",
+  "https://pouso54.com/wp-content/smush-avif/2026/08/pouso54-piscina01_1.jpg.avif",
+  "https://pouso54.com/wp-content/smush-avif/2026/08/dsc5062-1024x682.jpg.avif",
+  "https://pouso54.com/wp-content/uploads/2026/08/cafe-da-manha-pouso54-6.jpg",
+  "https://pouso54.com/wp-content/uploads/2026/08/piscina.jpeg"
+ ],
+ "catFotos": {
+  "casa": "https://pouso54.com/wp-content/smush-avif/2026/08/pouso54-frente03_1.jpg.avif"
+ },
+ "fonteFotos": "https://pouso54.com/nossa-estrutura/",
+ "googleNota": "9,3 com 705 avaliações (Momondo/Kayak, não Google)"
 }

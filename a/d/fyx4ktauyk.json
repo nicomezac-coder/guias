@@ -1,0 +1,31 @@
+{
+ "nome": "Pousada Casa Verde",
+ "regiao": "centro",
+ "logoBadge": true,
+ "review": "",
+ "placeIdPendente": true,
+ "whatsapp": "5512996221599",
+ "near": [
+  "Itaguá",
+  "Centro",
+  "Praia do Cruzeiro"
+ ],
+ "cor": "#2E7D32",
+ "acento": "#F2C14E",
+ "fotos": [
+  "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/5894/pousada-casa-verde-38.jpg",
+  "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/5894/pousada-casa-verde-47.jpg",
+  "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/5894/pousada-casa-verde-46.jpg",
+  "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/5894/pousada-casa-verde-45.jpg",
+  "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/5894/pousada-casa-verde-44.jpg"
+ ],
+ "lat": -23.429254,
+ "lng": -45.066276,
+ "googleNota": 4.3,
+ "endereco": "Av. Félix Guisard, 386, Perequê-Açu, Ubatuba/SP",
+ "fonteFotos": "https://www.maispousadas.com.br/pousadas-em-ubatuba-sp/pousada-casa-verde.html",
+ "logoBusca": "maispousadas, wanderlog, kayak; site oficial casaverdeubatuba.com.br não pôde ser aberto",
+ "catFotos": {
+  "casa": "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/5894/pousada-casa-verde-38.jpg"
+ }
+}

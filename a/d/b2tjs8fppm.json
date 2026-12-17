@@ -8,10 +8,21 @@
  ],
  "cor": "#1E6F8C",
  "acento": "#F4C95D",
- "googleNota": "Momondo/Kayak 9,7 com 465 avaliações (não é Google)",
+ "googleNota": "Kayak 9,7 com 466 avaliações (não é Google)",
  "endereco": "Rua Manoel Soares da Silva, 1435, Itamambuca, Ubatuba - SP, 11680-000",
  "whatsapp": "5512996593145",
  "review": "https://search.google.com/local/writereview?placeid=ChIJF6xwEmZTzZQRiUhBFRA8cA4",
  "lat": -23.4087823,
- "lng": -45.0149574
+ "lng": -45.0149574,
+ "fotos": [
+  "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/16/0f/42/df/photo5jpg.jpg?w=1200&h=-1&s=1",
+  "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/16/0f/42/de/photo4jpg.jpg?w=1200&h=-1&s=1",
+  "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/16/0f/42/dd/photo3jpg.jpg?w=1200&h=-1&s=1",
+  "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/16/0f/42/dc/photo2jpg.jpg?w=1200&h=-1&s=1",
+  "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/16/0f/42/db/photo1jpg.jpg?w=1200&h=-1&s=1"
+ ],
+ "catFotos": {
+  "casa": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/16/0f/42/df/photo5jpg.jpg?w=1200&h=-1&s=1"
+ },
+ "fonteFotos": "https://www.tripadvisor.com/Hotel_Review-g303633-d3895027-Reviews-Itamambuca_Casa_de_Praia-Ubatuba_State_of_Sao_Paulo.html"
 }

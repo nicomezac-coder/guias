@@ -1,0 +1,27 @@
+{
+ "nome": "Pousada Marthi",
+ "regiao": "norte",
+ "near": [
+  "Itamambuca",
+  "Félix",
+  "Praia do Alto"
+ ],
+ "cor": "#3D7A5A",
+ "acento": "#F2C14E",
+ "fotos": [
+  "https://itin-dev.wanderlogstatic.com/freeImage/fZZaZMb5KONbHQi88FotxxBWuClxmLC7",
+  "https://itin-dev.wanderlogstatic.com/freeImage/uVRVhupjM9CCtlHsBLDb4RnPD9Dnzsqh",
+  "https://itin-dev.wanderlogstatic.com/freeImage/KsKv5XbyhzXB3cm8YMDiZfgorFnOinN2"
+ ],
+ "catFotos": {
+  "casa": "https://itin-dev.wanderlogstatic.com/freeImage/fZZaZMb5KONbHQi88FotxxBWuClxmLC7"
+ },
+ "review": "",
+ "placeIdPendente": true,
+ "lat": -23.396165,
+ "lng": -45.008665,
+ "googleNota": 4.5,
+ "endereco": "Rua Paulo Verzoline, 67, Praia do Itamambuca, Ubatuba/SP, 11696-436",
+ "whatsapp": "5512988380646",
+ "fonteFotos": "https://wanderlog.com/place/details/12813261/pousada-marthi"
+}

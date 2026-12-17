@@ -1,0 +1,26 @@
+{
+ "nome": "Suítes Alto Itamambuca",
+ "regiao": "norte",
+ "near": [
+  "Itamambuca",
+  "Praia do Alto",
+  "Félix"
+ ],
+ "cor": "#2E6E8E",
+ "acento": "#E8B04B",
+ "fotos": [
+  "https://www.kayak.com/rimg/himg/65/aa/7c/ostrovok-808304-cd5343-971266.jpg",
+  "https://www.kayak.com/rimg/himg/3d/07/e9/ostrovok-808304-feaad9-993391.jpg",
+  "https://www.kayak.com/rimg/himg/ae/5b/1b/ostrovok-808304-fc62c2-998821.jpg",
+  "https://www.kayak.com/rimg/himg/40/69/f7/ostrovok-808304-14b573-986982.jpg",
+  "https://www.kayak.com/rimg/himg/86/af/38/ostrovok-808304-f2566a-026776.jpg"
+ ],
+ "catFotos": {
+  "casa": "https://www.kayak.com/rimg/himg/65/aa/7c/ostrovok-808304-cd5343-971266.jpg"
+ },
+ "review": "",
+ "placeIdPendente": true,
+ "endereco": "BR-101 km 37,9, casa 2178, Itamambuca, Ubatuba/SP, 11680-000",
+ "whatsapp": "5512996696945",
+ "fonteFotos": "https://www.kayak.co.uk/Ubatuba-Hotels-Suites-Alto-Itamambuca.808304.ksp"
+}

@@ -1,0 +1,28 @@
+{
+ "nome": "Chalés Mirante da Lagoinha",
+ "regiao": "sul",
+ "near": [
+  "Lagoinha",
+  "Sapê",
+  "Maranduba"
+ ],
+ "cor": "#2F6B3A",
+ "acento": "#E9A23B",
+ "logoBusca": "site oficial (inexistente), Trip.com, Hotels.com, Cloudbeds, Google/benditoguia, Instagram/Facebook indexados",
+ "fotos": [
+  "https://ak-d.tripcdn.com/images/0225x12000l4mtoglC246_R_960_660_R5_D.jpg",
+  "https://ak-d.tripcdn.com/images/0220r12000l4mtqoeB692_R_960_660_R5_D.jpg",
+  "https://ak-d.tripcdn.com/images/0220o12000l4mtqh97472_R_960_660_R5_D.jpg",
+  "https://ak-d.tripcdn.com/images/0225y12000l4mtkg9852A_R_960_660_R5_D.jpg",
+  "https://ak-d.tripcdn.com/images/0226u12000l4mtmliC515_R_960_660_R5_D.jpg"
+ ],
+ "catFotos": {
+  "casa": "https://ak-d.tripcdn.com/images/0225x12000l4mtoglC246_R_960_660_R5_D.jpg"
+ },
+ "review": "",
+ "placeIdPendente": true,
+ "googleNota": "9,8/10 Hotels.com (6); 8,9 Trip.com (4)",
+ "endereco": "Rua dos Antúrios, 263, Lagoinha, Ubatuba/SP, 11682-438",
+ "whatsapp": "5511910373532",
+ "fonteFotos": "https://www.trip.com/hotels/ubatuba-hotel-detail-15833996/chales-mirante-da-lagoinha/"
+}

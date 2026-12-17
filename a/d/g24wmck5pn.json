@@ -1,0 +1,27 @@
+{
+ "nome": "Sintonia Surf Hostel e Bar",
+ "regiao": "norte",
+ "near": [
+  "Itamambuca",
+  "Félix",
+  "Praia do Alto"
+ ],
+ "cor": "#E07A2F",
+ "acento": "#2A9D8F",
+ "fotos": [
+  "https://itin-dev.wanderlogstatic.com/freeImage/2nzWP90GwXg9wANtNNlE2MNg1Wywx9Fj",
+  "https://itin-dev.wanderlogstatic.com/freeImage/8hDsX5v9UiVG3mgdrJVZg0MYUPUPgWTr",
+  "https://itin-dev.wanderlogstatic.com/freeImage/IaKMzMGqPQqompn1JQhnCqvot5BfS4zu"
+ ],
+ "catFotos": {
+  "casa": "https://itin-dev.wanderlogstatic.com/freeImage/2nzWP90GwXg9wANtNNlE2MNg1Wywx9Fj"
+ },
+ "review": "",
+ "placeIdPendente": true,
+ "lat": -23.408525,
+ "lng": -45.013061,
+ "googleNota": 4.3,
+ "endereco": "R. Carlos Eduardo Oliveira Correa, Praia do Itamambuca, Ubatuba/SP, 11680-000",
+ "whatsapp": "5512996197292",
+ "fonteFotos": "https://wanderlog.com/place/details/5627154/sintonia-surf-hostel-e-bar-itamambuca"
+}

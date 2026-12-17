@@ -1,0 +1,28 @@
+{
+ "nome": "Chalés Mata Atlântica",
+ "regiao": "centro",
+ "logoBadge": true,
+ "review": "",
+ "placeIdPendente": true,
+ "whatsapp": "5512996757551",
+ "near": [
+  "Centro",
+  "Itaguá",
+  "Praia do Cruzeiro"
+ ],
+ "cor": "#1F5E3B",
+ "acento": "#C9A227",
+ "fotos": [
+  "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/4516/chales-mata-atlantica-29.jpg",
+  "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/4516/chales-mata-atlantica-34.jpg",
+  "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/4516/chales-mata-atlantica-33.jpg",
+  "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/4516/chales-mata-atlantica-32.jpg",
+  "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/4516/chales-mata-atlantica-31.jpg"
+ ],
+ "endereco": "Rua Casa Branca, 72, Perequê-Açu, Ubatuba/SP",
+ "fonteFotos": "https://www.maispousadas.com.br/pousadas-em-ubatuba-sp/chales-mata-atlantica.html",
+ "logoBusca": "maispousadas, kayak, expedia (sem logo); sem site oficial",
+ "catFotos": {
+  "casa": "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/4516/chales-mata-atlantica-29.jpg"
+ }
+}

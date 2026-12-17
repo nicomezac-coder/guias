@@ -1,0 +1,30 @@
+{
+ "nome": "Moriah Flats",
+ "regiao": "sul",
+ "near": [
+  "Lagoinha",
+  "Maranduba",
+  "Sapê"
+ ],
+ "cor": "#2E4A62",
+ "acento": "#C8A165",
+ "logoBusca": "site oficial (inexistente), Trip.com, Hotels.com, Cloudbeds, Google/benditoguia, Instagram/Facebook indexados",
+ "fotos": [
+  "https://images.trvl-media.com/lodging/84000000/83480000/83472100/83472030/88facdfa.jpg?impolicy=fcrop&w=1200&h=800",
+  "https://images.trvl-media.com/lodging/84000000/83480000/83472100/83472030/9c15e151.jpg?impolicy=fcrop&w=1200&h=800",
+  "https://images.trvl-media.com/lodging/84000000/83480000/83472100/83472030/15e5e8b6.jpg?impolicy=fcrop&w=1200&h=800",
+  "https://images.trvl-media.com/lodging/84000000/83480000/83472100/83472030/345b4efd.jpg?impolicy=fcrop&w=1200&h=800",
+  "https://h-img2.cloudbeds.com/uploads/211354/20220320_170323~~6293bdfcb4f00.jpg"
+ ],
+ "catFotos": {
+  "casa": "https://images.trvl-media.com/lodging/84000000/83480000/83472100/83472030/88facdfa.jpg?impolicy=fcrop&w=1200&h=800"
+ },
+ "review": "",
+ "placeIdPendente": true,
+ "googleNota": "10/10 Hotels.com (10)",
+ "endereco": "Rua Paraná, 180, Ubatuba/SP, 11682-508",
+ "whatsapp": "5512987031515",
+ "fonteFotos": "https://sg.hotels.com/ho2672104960/moriah-flats-ubatuba-brazil ; https://hotels.cloudbeds.com/pt/reservation/wVZrTi",
+ "lat": -23.5124855,
+ "lng": -45.19792557
+}
