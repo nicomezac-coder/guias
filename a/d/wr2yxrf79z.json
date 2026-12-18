@@ -1,0 +1,24 @@
+{
+ "nome": "Pousada do Rei",
+ "regiao": "centro",
+ "near": [
+  "Centro",
+  "Perequê-Açu",
+  "Barra da Lagoa"
+ ],
+ "cor": "#1F4E79",
+ "acento": "#D4A64A",
+ "fotos": [
+  "https://naturam.com.br/wp-content/uploads/2025/09/PDR-25-1024x768.jpg",
+  "https://naturam.com.br/wp-content/uploads/2025/09/PDR-28-1024x768.jpg",
+  "https://naturam.com.br/wp-content/uploads/2025/09/PDR-31-1024x731.jpg",
+  "https://naturam.com.br/wp-content/uploads/2025/09/PDR-01-1024x683.jpg",
+  "https://naturam.com.br/wp-content/uploads/2025/09/PDR-44-1024x743.jpg"
+ ],
+ "catFotos": {
+  "casa": "https://naturam.com.br/wp-content/uploads/2025/09/PDR-25-1024x768.jpg"
+ },
+ "endereco": "Rua Rubilard de Marigny, 97, Itaguá, Ubatuba/SP, 11680-000",
+ "whatsapp": "5512997563737",
+ "fonteFotos": "https://naturam.com.br/pousada-do-rei-ubatuba/"
+}

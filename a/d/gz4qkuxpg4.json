@@ -1,0 +1,20 @@
+{
+ "nome": "Chalés Camping Family",
+ "regiao": "sul",
+ "near": [
+  "Lagoinha",
+  "Sapê",
+  "Praia da Fortaleza"
+ ],
+ "cor": "#2F7D4A",
+ "acento": "#F29E38",
+ "fotos": [
+  "https://lh5.googleusercontent.com/p/AF1QipMNMLqvhc60j6reW_yIlIm7qt-ikyzgMFt84SI=w408-h306-k-no"
+ ],
+ "catFotos": {
+  "casa": "https://lh5.googleusercontent.com/p/AF1QipMNMLqvhc60j6reW_yIlIm7qt-ikyzgMFt84SI=w408-h306-k-no"
+ },
+ "endereco": "Rod. Rio-Santos, km 75, nº 100 - Maranduba, Ubatuba - SP, 11680-000",
+ "whatsapp": "5512997158776",
+ "fonteFotos": "https://www.benditoguia.com.br/empresa/chales-camping-family-ubatuba-sp"
+}

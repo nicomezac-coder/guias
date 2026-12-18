@@ -1,0 +1,26 @@
+{
+ "nome": "Marujo Hostel",
+ "regiao": "centro",
+ "near": [
+  "Itaguá",
+  "Perequê-Açu",
+  "Iperoig"
+ ],
+ "cor": "#0B3D5C",
+ "acento": "#E07A3F",
+ "fotos": [
+  "https://ak-d.tripcdn.com/images/0226m12000k6sehlmC7B4_R_960_660_R5_D.jpg",
+  "https://images.trvl-media.com/lodging/79000000/78120000/78111300/78111220/272814c3.jpg",
+  "https://images.trvl-media.com/lodging/79000000/78120000/78111300/78111220/f68ec689.jpg",
+  "https://images.trvl-media.com/lodging/79000000/78120000/78111300/78111220/12535bd8.jpg",
+  "https://images.trvl-media.com/lodging/79000000/78120000/78111300/78111220/e4dc95eb.jpg"
+ ],
+ "catFotos": {
+  "casa": "https://ak-d.tripcdn.com/images/0226m12000k6sehlmC7B4_R_960_660_R5_D.jpg"
+ },
+ "lat": -23.43164,
+ "lng": -45.07117,
+ "endereco": "R. Jordão Homem da Costa, 24, Ubatuba/SP, 11690-015",
+ "whatsapp": "5512983090172",
+ "fonteFotos": "https://us.trip.com/hotels/ubatuba-hotel-detail-96124913/marujo-hostel/ ; https://www.hotels.com/ho2500559040/marujo-hostel-ubatuba-brazil"
+}

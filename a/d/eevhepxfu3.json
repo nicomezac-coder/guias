@@ -1,0 +1,24 @@
+{
+ "nome": "Pousada Lara Mar",
+ "regiao": "sul",
+ "near": [
+  "Maranduba",
+  "Lagoinha",
+  "Praia Dura"
+ ],
+ "cor": "#1E5A7A",
+ "acento": "#E8B04B",
+ "fotos": [
+  "https://ak-d.tripcdn.com/images/0585312000l4m6wy1DA57_R_960_660_R5_D.jpg",
+  "https://ak-d.tripcdn.com/images/0225v12000l4m5cxm89E6_R_960_660_R5_D.jpg",
+  "https://ak-d.tripcdn.com/images/0226d12000l4m54pdC8B0_R_960_660_R5_D.jpg",
+  "https://ak-d.tripcdn.com/images/0223b12000l4m55rt15A5_R_960_660_R5_D.jpg",
+  "https://ak-d.tripcdn.com/images/0585z12000l4m6wy3B9DC_R_960_660_R5_D.jpg"
+ ],
+ "catFotos": {
+  "casa": "https://ak-d.tripcdn.com/images/0585312000l4m6wy1DA57_R_960_660_R5_D.jpg"
+ },
+ "endereco": "Rua Justina Adelaide do Nascimento Rulli, 170, Tabatinga, Ubatuba - SP",
+ "whatsapp": "5511984001064",
+ "fonteFotos": "https://www.trip.com/hotels/ubatuba-hotel-detail-122435831/pousada-lara-mar/"
+}

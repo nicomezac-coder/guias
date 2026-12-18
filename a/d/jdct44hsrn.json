@@ -1,0 +1,26 @@
+{
+ "nome": "Chalé Mirante do Félix",
+ "regiao": "norte",
+ "near": [
+  "Félix",
+  "Itamambuca",
+  "Prumirim"
+ ],
+ "cor": "#2B6E8F",
+ "acento": "#F2C14E",
+ "fotos": [
+  "https://ak-d.tripcdn.com/images/0225j12000k3m94tpCD7F_R_960_660_R5_D.jpg",
+  "https://images.trvl-media.com/lodging/101000000/100150000/100144900/100144845/da3315d6.jpg",
+  "https://images.trvl-media.com/lodging/101000000/100150000/100144900/100144845/adca0124.jpg",
+  "https://images.trvl-media.com/lodging/101000000/100150000/100144900/100144845/251f1297.jpg",
+  "https://images.trvl-media.com/lodging/101000000/100150000/100144900/100144845/669e92ff.jpg"
+ ],
+ "catFotos": {
+  "casa": "https://ak-d.tripcdn.com/images/0225j12000k3m94tpCD7F_R_960_660_R5_D.jpg"
+ },
+ "lat": -23.38831,
+ "lng": -44.97987,
+ "endereco": "Alameda Um, 310, Praia do Félix, Ubatuba/SP",
+ "whatsapp": "5512996668637",
+ "fonteFotos": "https://www.trip.com/hotels/ubatuba-hotel-detail-119240082/chal-mirante-do-flix/ ; https://uk.hotels.com/ho3205635040/chale-mirante-do-felix-ubatuba-ubatuba-brazil"
+}

@@ -1,0 +1,24 @@
+{
+ "nome": "Villabuca",
+ "regiao": "norte",
+ "near": [
+  "Itamambuca",
+  "Félix",
+  "Vermelha do Norte"
+ ],
+ "cor": "#1F5F5B",
+ "acento": "#E8B04B",
+ "fotos": [
+  "https://ak-d.tripcdn.com/images/0220q12000l3y2a095F19_R_960_660_R5_D.jpg",
+  "https://ak-d.tripcdn.com/images/0223v12000k73xars7A0F_R_960_660_R5_D.jpg",
+  "https://ak-d.tripcdn.com/images/0220k12000l3y2inoE7DF_R_960_660_R5_D.jpg",
+  "https://ak-d.tripcdn.com/images/0221c12000l3y2lyc138D_R_960_660_R5_D.jpg",
+  "https://ak-d.tripcdn.com/images/0227112000l3y2fzd334B_R_960_660_R5_D.jpg"
+ ],
+ "catFotos": {
+  "casa": "https://ak-d.tripcdn.com/images/0220q12000l3y2a095F19_R_960_660_R5_D.jpg"
+ },
+ "endereco": "Rua Carlos Eduardo Oliveira Correa, 7, Recanto Itamambuca, Ubatuba/SP, 11696-414",
+ "whatsapp": "5519991517499",
+ "fonteFotos": "https://www.trip.com/hotels/ubatuba-hotel-detail-106073229/villabuca/"
+}

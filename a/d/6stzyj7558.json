@@ -1,0 +1,24 @@
+{
+ "nome": "Chalés Carioca Prumirim",
+ "regiao": "norte",
+ "near": [
+  "Prumirim",
+  "Félix",
+  "Itamambuca"
+ ],
+ "cor": "#2E7D4F",
+ "acento": "#F28C28",
+ "fotos": [
+  "https://ak-d.tripcdn.com/images/0585e12000stcevgrFCC9_R_960_660_R5_D.jpg",
+  "https://ak-d.tripcdn.com/images/0581712000snfwbjqC287_R_960_660_R5_D.jpg",
+  "https://ak-d.tripcdn.com/images/0222a12000s822zps8170_R_960_660_R5_D.jpg",
+  "https://ak-d.tripcdn.com/images/0224z12000s83lzhu1665_R_960_660_R5_D.jpg",
+  "https://ak-d.tripcdn.com/images/0581912000sqh9k0kE2BC_R_960_660_R5_D.jpg"
+ ],
+ "catFotos": {
+  "casa": "https://ak-d.tripcdn.com/images/0585e12000stcevgrFCC9_R_960_660_R5_D.jpg"
+ },
+ "endereco": "BR-101 Rio-Santos, km 30, Prumirim, Ubatuba/SP, 11680-000",
+ "whatsapp": "5511973283974",
+ "fonteFotos": "https://in.trip.com/hotels/ubatuba-hotel-detail-13676988/chals-carioca-prumirim-ubatuba/"
+}

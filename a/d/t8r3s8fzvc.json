@@ -1,0 +1,27 @@
+{
+ "nome": "Yabás Praia",
+ "regiao": "sul",
+ "near": [
+  "Lagoinha",
+  "Maranduba",
+  "Praia da Fortaleza"
+ ],
+ "cor": "#2E6B4F",
+ "acento": "#F2C14E",
+ "fotos": [
+  "https://naturam.com.br/wp-content/uploads/2026/03/imagem-1.jpg",
+  "https://naturam.com.br/wp-content/uploads/2026/03/jardim-1.jpg",
+  "https://naturam.com.br/wp-content/uploads/2026/03/cafe-1-1.jpg",
+  "https://naturam.com.br/wp-content/uploads/2026/03/quarto-1-1.jpg",
+  "https://naturam.com.br/wp-content/uploads/2026/03/jardim-2.jpg"
+ ],
+ "catFotos": {
+  "casa": "https://naturam.com.br/wp-content/uploads/2026/03/imagem-1.jpg"
+ },
+ "lat": -23.529979,
+ "lng": -45.222545,
+ "googleNota": "4,5 (64 avaliações)",
+ "endereco": "Condomínio Sapê, Av. Marginal Esquerda, R. Quatro, 405 - Praia do Sapê, Ubatuba - SP, 11682-160",
+ "whatsapp": "5511963730237",
+ "fonteFotos": "https://naturam.com.br/yabas-praia/"
+}

@@ -1,0 +1,26 @@
+{
+ "nome": "Marencanto Pousada",
+ "regiao": "centro",
+ "near": [
+  "Saco da Ribeira",
+  "Domingas Dias",
+  "Sununga"
+ ],
+ "cor": "#1B6A8A",
+ "acento": "#F2C14E",
+ "fotos": [
+  "https://naturam.com.br/wp-content/uploads/2024/07/piscina.jpg",
+  "https://images.trvl-media.com/lodging/25000000/24040000/24036800/24036774/5233988a.jpg",
+  "https://naturam.com.br/wp-content/uploads/2024/07/flat-terreo-2-1024x768.jpg",
+  "https://naturam.com.br/wp-content/uploads/2024/07/IMG_5209-1024x768.jpg",
+  "https://naturam.com.br/wp-content/uploads/2024/07/IMG_3154-1024x768.jpg"
+ ],
+ "catFotos": {
+  "casa": "https://naturam.com.br/wp-content/uploads/2024/07/piscina.jpg"
+ },
+ "lat": -23.50031,
+ "lng": -45.1301,
+ "endereco": "Av. Marginal Ubatuba-Caraguá, 596, Lázaro, Ubatuba/SP, 11680-000",
+ "whatsapp": "5512974010514",
+ "fonteFotos": "https://naturam.com.br/marencanto-pousada/ ; https://uk.hotels.com/ho770176768/marencanto-pousada-ubatuba-brazil"
+}

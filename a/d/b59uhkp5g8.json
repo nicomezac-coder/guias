@@ -1,0 +1,24 @@
+{
+ "nome": "Pousada Flor de Jambo",
+ "regiao": "centro",
+ "near": [
+  "Centro",
+  "Barra da Lagoa",
+  "Perequê-Açu"
+ ],
+ "cor": "#7A1F3D",
+ "acento": "#F4A259",
+ "fotos": [
+  "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/5296/pousada-flor-de-jambo-26.jpg",
+  "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/5296/pousada-flor-de-jambo-40.jpg",
+  "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/5296/pousada-flor-de-jambo-38.jpg",
+  "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/5296/pousada-flor-de-jambo-34.jpg",
+  "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/5296/pousada-flor-de-jambo-30.jpg"
+ ],
+ "catFotos": {
+  "casa": "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/5296/pousada-flor-de-jambo-26.jpg"
+ },
+ "endereco": "Av. Leovigildo Dias Vieira, 218, Itaguá, Ubatuba/SP, 11680-000",
+ "whatsapp": "5512991023665",
+ "fonteFotos": "https://www.maispousadas.com.br/pousadas-em-ubatuba-sp/pousada-flor-de-jambo.html"
+}
