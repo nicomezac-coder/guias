@@ -1,0 +1,21 @@
+{
+ "nome": "Casarão Prumirim",
+ "regiao": "norte",
+ "near": [
+  "Prumirim",
+  "Puruba",
+  "Itamambuca"
+ ],
+ "fotos": [
+  "https://ak-d.tripcdn.com/images/220g1a0000018rsutC7F8_R_960_660_R5_D.jpg",
+  "https://cdn.ostrovok.ru/t/640x400/content/e2/f9/e2f981894f170f26db657c4d8962f874e3b1ebe2.JPEG",
+  "https://cdn.ostrovok.ru/t/640x400/content/21/3f/213f84b8465064d558423fefb066e94bd3134245.JPEG",
+  "https://cdn.ostrovok.ru/t/640x400/content/75/21/7521e0eea3896b0b6af0afc294aac8a338ca2888.JPEG"
+ ],
+ "catFotos": {
+  "casa": "https://ak-d.tripcdn.com/images/220g1a0000018rsutC7F8_R_960_660_R5_D.jpg"
+ },
+ "endereco": "Rua Girassóis, 19 - Puruba, Ubatuba-SP",
+ "whatsapp": "5512981373861",
+ "fonteFotos": "Trip.com (960x660) + Ostrovok (640x400, horizontais)"
+}

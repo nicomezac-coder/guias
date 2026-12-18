@@ -1,0 +1,27 @@
+{
+ "nome": "Surf Base Hostel",
+ "regiao": "norte",
+ "near": [
+  "Félix",
+  "Prumirim",
+  "Praia do Alto"
+ ],
+ "logoClaro": "https://surfbase.com.br/home/wp-content/uploads/2022/07/Surf-Base_logo_surfbase_white.png",
+ "logoBadge": true,
+ "fotos": [
+  "https://surfbase.com.br/home/wp-content/uploads/2022/07/drone-hostel1-scaled.jpeg",
+  "https://surfbase.com.br/home/wp-content/uploads/2022/07/IMG_7349-scaled.jpeg",
+  "https://surfbase.com.br/home/wp-content/uploads/2022/07/CASA-4-scaled.jpeg",
+  "https://surfbase.com.br/home/wp-content/uploads/2022/07/001-Surfbase-Hostel-scaled.jpeg",
+  "https://surfbase.com.br/home/wp-content/uploads/2022/07/IMG_7341-scaled.jpeg"
+ ],
+ "catFotos": {
+  "casa": "https://surfbase.com.br/home/wp-content/uploads/2022/07/drone-hostel1-scaled.jpeg"
+ },
+ "lat": -23.4009855,
+ "lng": -45.0157577,
+ "endereco": "Rua das Amendoeiras, 160 - Recanto da Itamambuca, Ubatuba-SP, 11696-426",
+ "googleNota": "4.2 (Google, via Wanderlog)",
+ "whatsapp": "5512992248709",
+ "fonteFotos": "https://surfbase.com.br/home/estrutura/ (legendas: drone, fachada casa principal, sala, cozinha, quartos)"
+}

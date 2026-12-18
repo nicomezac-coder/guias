@@ -1,0 +1,20 @@
+{
+ "nome": "Pousada Prumirim Surf Suítes",
+ "regiao": "norte",
+ "near": [
+  "Itamambuca",
+  "Félix",
+  "Puruba"
+ ],
+ "fotos": [
+  "https://dynamic-media-cdn.tripadvisor.com/media/partner/bookingcom/photo-o/30/33/37/fd/pousada-prumirim-surf.jpg",
+  "https://dynamic-media-cdn.tripadvisor.com/media/partner/bookingcom/photo-o/31/ef/39/1a/pousada-prumirim-surf.jpg",
+  "https://dynamic-media-cdn.tripadvisor.com/media/partner/bookingcom/photo-o/31/ef/39/17/pousada-prumirim-surf.jpg"
+ ],
+ "catFotos": {
+  "casa": "https://dynamic-media-cdn.tripadvisor.com/media/partner/bookingcom/photo-o/30/33/37/fd/pousada-prumirim-surf.jpg"
+ },
+ "endereco": "Rua Vereda 7, 155 (ao lado do Prumirim Surf Lanches), Prumirim, Ubatuba-SP",
+ "whatsapp": "5512991210690",
+ "fonteFotos": "Tripadvisor (parceiro Booking), conteúdo das fotos não descrito"
+}

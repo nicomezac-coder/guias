@@ -1,0 +1,27 @@
+{
+ "nome": "Ubatuba Eco Hotel",
+ "regiao": "centro",
+ "near": [
+  "Enseada",
+  "Praia Grande",
+  "Saco da Ribeira"
+ ],
+ "logoUrl": "https://irp.cdn-website.com/a20c3a5a/dms3rep/multi/opt/Ubatuba+Eco+Hotel+Logo-1920w.png",
+ "logoBadge": true,
+ "fotos": [
+  "https://h-img1.cloudbeds.com/uploads/295766/440588703_314701641651043_3523328093150908874_n~~663c10c7d4056.jpg",
+  "https://h-img1.cloudbeds.com/uploads/295766/436329546_301176839670190_7122527874102210029_n~~663c10b8c9d4f.jpg",
+  "https://h-img1.cloudbeds.com/uploads/295766/439462572_309711585483382_1354179944656053185_n~~663c11285109b.jpg",
+  "https://h-img3.cloudbeds.com/uploads/295766/439850341_17894805579004269_2327664811737684123_n~~663c10bfa364f.jpg",
+  "https://h-img1.cloudbeds.com/uploads/295766/440313300_317407238047150_5286651818151323804_n~~663c10c627c5b.jpg"
+ ],
+ "catFotos": {
+  "casa": "https://h-img1.cloudbeds.com/uploads/295766/440588703_314701641651043_3523328093150908874_n~~663c10c7d4056.jpg"
+ },
+ "lat": -23.492433,
+ "lng": -45.076237,
+ "endereco": "Rua Dr. Ary de Carvalho, 244 - Toninhas, Ubatuba - SP",
+ "googleNota": "4.8 (1.458 avaliações, Wanderlog)",
+ "whatsapp": "5512996480733",
+ "fonteFotos": "https://hotels.cloudbeds.com/reservas/2plKkL"
+}

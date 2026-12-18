@@ -1,0 +1,25 @@
+{
+ "nome": "Pousada Vista Dell Mar",
+ "regiao": "centro",
+ "near": [
+  "Enseada",
+  "Praia Grande",
+  "Saco da Ribeira"
+ ],
+ "fotos": [
+  "https://ak-d.tripcdn.com/images/0584y12000ubm8e9739E1_R_960_660_R5_D.jpg",
+  "https://ak-d.tripcdn.com/images/0584112000upl81h9374B_R_960_660_R5_D.jpg",
+  "https://ak-d.tripcdn.com/images/0224q12000lo05jqr1D1C_R_960_660_R5_D.jpg",
+  "https://ak-d.tripcdn.com/images/0581r12000upl80pfA5D6_R_960_660_R5_D.jpg",
+  "https://ak-d.tripcdn.com/images/0220l12000lo05m2qFFD5_R_600_360_R5.webp"
+ ],
+ "catFotos": {
+  "casa": "https://ak-d.tripcdn.com/images/0584y12000ubm8e9739E1_R_960_660_R5_D.jpg"
+ },
+ "lat": -23.489487,
+ "lng": -45.080132,
+ "endereco": "R. do Acesso, 196 - Praia das Toninhas, Ubatuba - SP, 11687-156",
+ "googleNota": "4.7 (169 avaliações, Wanderlog)",
+ "whatsapp": "5511941756961",
+ "fonteFotos": "https://ph.trip.com/hotels/ubatuba-hotel-detail-57332329/pousada-vista-dell-mar"
+}

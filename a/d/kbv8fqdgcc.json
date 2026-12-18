@@ -1,0 +1,18 @@
+{
+ "nome": "Pousada Recanto da Traineira",
+ "regiao": "centro",
+ "near": [
+  "Itaguá",
+  "Iperoig",
+  "Barra Seca"
+ ],
+ "fotos": [
+  "https://ak-d.tripcdn.com/images/220q0k000000bdyun5249_R_960_660_R5_D.jpg"
+ ],
+ "catFotos": {
+  "casa": "https://ak-d.tripcdn.com/images/220q0k000000bdyun5249_R_960_660_R5_D.jpg"
+ },
+ "endereco": "Rua Carlos Augusto do Amaral, 81 - Perequê-Açu, Ubatuba/SP",
+ "whatsapp": "5512996556080",
+ "fonteFotos": "https://www.trip.com/hotels/ubatuba-hotel-detail-10836740/pousada-recanto-da-traineira/"
+}

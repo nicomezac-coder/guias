@@ -1,0 +1,22 @@
+{
+ "nome": "Pousada Recanto do Papito",
+ "regiao": "sul",
+ "near": [
+  "Sapê",
+  "Maranduba",
+  "Praia Grande do Bonete"
+ ],
+ "fotos": [
+  "https://naturam.com.br/wp-content/uploads/2023/09/recanto-do-papito.jpg",
+  "https://ak-d.tripcdn.com/images/0222t12000k3bxg6vC6C1_R_960_660_R5_D.jpg",
+  "https://naturam.com.br/wp-content/uploads/2023/09/320764128.jpg",
+  "https://naturam.com.br/wp-content/uploads/2023/09/332910385.jpg",
+  "https://naturam.com.br/wp-content/uploads/2023/09/apartamento_1-26-51-1024x472.jpg"
+ ],
+ "catFotos": {
+  "casa": "https://naturam.com.br/wp-content/uploads/2023/09/recanto-do-papito.jpg"
+ },
+ "endereco": "R. Pará, 34 - Praia da Lagoinha, Ubatuba/SP",
+ "whatsapp": "5512997711252",
+ "fonteFotos": "https://naturam.com.br/recanto-do-papito/ ; https://nz.trip.com/hotels/ubatuba-hotel-detail-47020845/recanto-do-papito"
+}

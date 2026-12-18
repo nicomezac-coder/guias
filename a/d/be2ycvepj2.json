@@ -1,0 +1,23 @@
+{
+ "nome": "Macondo Itamambuca",
+ "regiao": "norte",
+ "near": [
+  "Félix",
+  "Prumirim",
+  "Praia do Alto"
+ ],
+ "fotos": [
+  "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/11/d1/32/ec/lindo.jpg",
+  "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/11/d1/32/bf/muito-simples-e-confortavel.jpg",
+  "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/11/d1/32/6a/hostel-super-aconchegante.jpg"
+ ],
+ "catFotos": {
+  "casa": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/11/d1/32/ec/lindo.jpg"
+ },
+ "lat": -23.408604,
+ "lng": -45.013098,
+ "endereco": "R. Carlos Eduardo Oliveira Correa, 2 - Praia do Itamambuca, Ubatuba-SP, 11496-414 (Tripadvisor: Rua do Mangue, 40)",
+ "googleNota": "4.5 (Google, via Wanderlog)",
+ "whatsapp": "5512988170608",
+ "fonteFotos": "Tripadvisor (fotos de hóspedes, 2017-19; orientação não verificada)"
+}

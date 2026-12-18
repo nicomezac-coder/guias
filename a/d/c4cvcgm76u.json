@@ -1,0 +1,22 @@
+{
+ "nome": "Velas Chalés",
+ "regiao": "sul",
+ "near": [
+  "Lagoinha",
+  "Sapê",
+  "Perequê-Mirim"
+ ],
+ "fotos": [
+  "https://static.wixstatic.com/media/17c480_e8aa97ed9b754505b07ccd97958a95ec~mv2.jpg/v1/fill/w_2500,h_1671,al_c/17c480_e8aa97ed9b754505b07ccd97958a95ec~mv2.jpg",
+  "https://naturam.com.br/wp-content/uploads/2025/09/velas-1-1.jpg",
+  "https://naturam.com.br/wp-content/uploads/2025/09/velas-2-1.jpg",
+  "https://naturam.com.br/wp-content/uploads/2025/09/velas-3-1.jpg",
+  "https://naturam.com.br/wp-content/uploads/2025/09/velas-4-1.jpg"
+ ],
+ "catFotos": {
+  "casa": "https://static.wixstatic.com/media/17c480_e8aa97ed9b754505b07ccd97958a95ec~mv2.jpg/v1/fill/w_2500,h_1671,al_c/17c480_e8aa97ed9b754505b07ccd97958a95ec~mv2.jpg"
+ },
+ "endereco": "Av. Marginal, 1062, Maranduba - Ubatuba/SP",
+ "whatsapp": "551238431674",
+ "fonteFotos": "https://www.velaschales.com.br/contato (og:image Wix) ; https://naturam.com.br/velas-chales/"
+}

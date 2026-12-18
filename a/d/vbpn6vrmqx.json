@@ -1,0 +1,25 @@
+{
+ "nome": "Hotel Pousada Dellamares",
+ "regiao": "centro",
+ "near": [
+  "Centro",
+  "Itaguá",
+  "Praia Grande"
+ ],
+ "fotos": [
+  "https://ak-d.tripcdn.com/images/0222412000lo0xcco0085_R_960_660_R5_D.jpg",
+  "https://ak-d.tripcdn.com/images/0225q120009tbwhav8E11_R_960_660_R5_D.jpg",
+  "https://ak-d.tripcdn.com/images/0222c12000lo0yz296353_R_960_660_R5_D.jpg",
+  "https://ak-d.tripcdn.com/images/0220x12000lo0ytyi4824_R_960_660_R5_D.jpg",
+  "https://ak-d.tripcdn.com/images/0225o12000lo0z168C62C_R_600_360_R5.webp"
+ ],
+ "catFotos": {
+  "casa": "https://ak-d.tripcdn.com/images/0222412000lo0xcco0085_R_960_660_R5_D.jpg"
+ },
+ "lat": -23.419451,
+ "lng": -45.061444,
+ "endereco": "Av. Gov. Abreu Sodré, 1047 - Perequê-Açu, Ubatuba - SP",
+ "googleNota": "4.2 (747 avaliações, Wanderlog)",
+ "whatsapp": "5512981654599",
+ "fonteFotos": "https://in.trip.com/hotels/ubatuba-hotel-detail-124095915/hotel-dellamares/"
+}

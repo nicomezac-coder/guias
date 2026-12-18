@@ -7,6 +7,7 @@
   "Centro"
  ],
  "fotos": [
+  "https://pousadavivamar.com.br/wp-content/uploads/2019/09/banner-fachada.jpg",
   "https://itin-dev.wanderlogstatic.com/freeImage/3ZtHFrWfuNHUDv4ZvKsCw4UzIOrKm2G6",
   "https://itin-dev.wanderlogstatic.com/freeImage/FDGGjtKatEybqa9AExEgyjErz7A5lNBe",
   "https://itin-dev.wanderlogstatic.com/freeImage/JDeHUsHRcj9Cb1sOOWXkFAB8YnRMc5Qy",
@@ -14,7 +15,7 @@
   "https://h-img3.cloudbeds.com/uploads/5258/web-pousadavivamar-155~~5e56a239f3b54.jpg"
  ],
  "catFotos": {
-  "casa": "https://itin-dev.wanderlogstatic.com/freeImage/3ZtHFrWfuNHUDv4ZvKsCw4UzIOrKm2G6"
+  "casa": "https://pousadavivamar.com.br/wp-content/uploads/2019/09/banner-fachada.jpg"
  },
  "lat": -23.44417572,
  "lng": -45.07378769,
@@ -22,5 +23,7 @@
  "endereco": "R. Borba Gato, 50, Parque Vivamar, Ubatuba/SP, 11689-062",
  "whatsapp": "5512982490583",
  "fonteFotos": "https://hotels.cloudbeds.com/reservas/2zmfxA",
- "review": "https://search.google.com/local/writereview?placeid=ChIJXRZXmoBRzZQRPUYWkJ1tYkU"
+ "review": "https://search.google.com/local/writereview?placeid=ChIJXRZXmoBRzZQRPUYWkJ1tYkU",
+ "logoUrl": "https://pousadavivamar.com.br/wp-content/uploads/2019/09/LOGO-VIVAMAR-SEM-FUNDO-746.gif",
+ "logoBadge": true
 }
