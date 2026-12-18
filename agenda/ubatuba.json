@@ -1,5 +1,5 @@
 {
- "updated": "18/12/2026 14:50",
+ "updated": "18/12/2026 20:10",
  "items": [
   {
    "data": "2026-12-18",
@@ -57,17 +57,6 @@
    "status": "confirmado"
   },
   {
-   "data": "2026-12-18",
-   "hora": "23h30",
-   "titulo": "Funktronic 3.0 (eletrônica e funk, DJs Hodking e W-Beatz)",
-   "local": "Vegas Club (Av. Prof. Chico Santos, 17)",
-   "bairro": "Itaguá",
-   "tipo": "dj",
-   "preco": "ingresso no Sympla",
-   "fonte": "https://www.vibeindex.com.br/event/ubatuba-sp-funktronic-3-0-dec-18-2026",
-   "status": "confirmado"
-  },
-  {
    "data": "2026-12-19",
    "hora": "19h",
    "titulo": "Ubafest: Samba do Banana",
@@ -112,6 +101,17 @@
    "status": "confirmado"
   },
   {
+   "data": "2026-12-19",
+   "hora": "23h",
+   "titulo": "Maurinho (pop rock)",
+   "local": "Green Haven Hostel",
+   "bairro": "Centro",
+   "tipo": "pop rock",
+   "preco": "consultar",
+   "fonte": "https://tocaonde.com.br/events/422322-maurinho-green-haven-hostel-ubatuba",
+   "status": "confirmado"
+  },
+  {
    "data": "2026-12-20",
    "hora": "12h30",
    "titulo": "Samba do Banana na praia",
@@ -131,17 +131,6 @@
    "tipo": "show",
    "preco": "grátis",
    "fonte": "https://www.cbnvale.com.br/ubafest-tem-shows-gratis-e-gastronomia-variada-em-ubatuba/",
-   "status": "confirmado"
-  },
-  {
-   "data": "2026-12-20",
-   "hora": "0h (virada de sáb para dom)",
-   "titulo": "Flash Noel: festa flashback com banda 1406 e DJs Guará e Regis",
-   "local": "Varanda Espetinhos (Av. Armando Barros Pereira, 349)",
-   "bairro": "Praia Grande",
-   "tipo": "dj",
-   "preco": "ingresso no Sympla",
-   "fonte": "https://www.vibeindex.com.br/event/ubatuba-sp-flash-noel-a-maior-festa-flashback-do-litoral-norte-sp-dec-20-2026",
    "status": "confirmado"
   },
   {
@@ -197,6 +186,17 @@
    "tipo": "musica_ao_vivo",
    "preco": "",
    "fonte": "https://tocaonde.com.br/events/406953-will-nery-coronel-cachaca-ubatuba",
+   "status": "confirmado"
+  },
+  {
+   "data": "2026-12-25",
+   "hora": "19h",
+   "titulo": "Ubafest: República Urbana",
+   "local": "Praça de Eventos João Terra, Av. Iperoig",
+   "bairro": "Centro",
+   "tipo": "pop rock",
+   "preco": "grátis",
+   "fonte": "https://www.netcampos.com/noticias/2026/12/ubafest-tem-shows-gratuitos-em-ubatuba-ate-janeiro-com-sampa-crew-e-festa-da-virada.html",
    "status": "confirmado"
   }
  ]
