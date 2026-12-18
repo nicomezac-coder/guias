@@ -1,0 +1,27 @@
+{
+ "nome": "Pousada Villa Caiçara",
+ "regiao": "centro",
+ "near": [
+  "Centro",
+  "Iperoig",
+  "Itaguá"
+ ],
+ "cor": "#0E6E78",
+ "acento": "#F4A259",
+ "fotos": [
+  "https://images.trvl-media.com/lodging/131000000/130340000/130336500/130336427/dc3c6632.jpg?impolicy=fcrop&w=1200&h=800",
+  "https://images.trvl-media.com/lodging/131000000/130340000/130336500/130336427/7572d7e4.jpg?impolicy=fcrop&w=1200&h=800",
+  "https://images.trvl-media.com/lodging/131000000/130340000/130336500/130336427/c9f07155.jpg?impolicy=fcrop&w=1200&h=800",
+  "https://images.trvl-media.com/lodging/131000000/130340000/130336500/130336427/afdad64e.jpg?impolicy=fcrop&w=1200&h=800",
+  "https://ak-d.tripcdn.com/images/0225812000sgqa7uh1E62_R_960_660_R5_D.jpg"
+ ],
+ "catFotos": {
+  "casa": "https://ak-d.tripcdn.com/images/0225812000sgqa7uh1E62_R_960_660_R5_D.jpg"
+ },
+ "lat": -23.41677,
+ "lng": -45.06498,
+ "googleNota": "Trip.com 9,0/10; Hoteles.com 9,0 (1 avaliação)",
+ "endereco": "R. Toninhas, 11, Centro, Ubatuba/SP, 11680-000 (endereço como no Trip.com; conferir)",
+ "whatsapp": "5512996268863",
+ "fonteFotos": "https://www.hoteles.com/ho4171765664/pousada-villa-caicara/"
+}

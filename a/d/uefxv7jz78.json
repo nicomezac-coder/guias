@@ -1,0 +1,24 @@
+{
+ "nome": "Chalé da Ju",
+ "regiao": "sul",
+ "near": [
+  "Enseada",
+  "Santa Rita",
+  "Sapê"
+ ],
+ "cor": "#2E7D6B",
+ "acento": "#F2B544",
+ "fotos": [
+  "https://naturam.com.br/wp-content/uploads/2017/06/chale-da-ju-ubatuba-pereque-mirim-1.jpg",
+  "https://naturam.com.br/wp-content/uploads/2017/06/chale-da-ju-ubatuba-pereque-mirim-16.jpg",
+  "https://naturam.com.br/wp-content/uploads/2017/06/chale-da-ju-ubatuba-pereque-mirim-21.jpg",
+  "https://naturam.com.br/wp-content/uploads/2017/06/chale-da-ju-ubatuba-pereque-mirim-6.jpg",
+  "https://naturam.com.br/wp-content/uploads/2017/06/chale-da-ju-ubatuba-pereque-mirim-4.jpg"
+ ],
+ "catFotos": {
+  "casa": "https://naturam.com.br/wp-content/uploads/2017/06/chale-da-ju-ubatuba-pereque-mirim-5.jpg"
+ },
+ "endereco": "Entre Praia da Enseada e Perequê-Mirim, a ~500 m da praia, perto da Santa Rita (rua não informada)",
+ "whatsapp": "551238422044",
+ "fonteFotos": "https://naturam.com.br/chale-da-ju/"
+}

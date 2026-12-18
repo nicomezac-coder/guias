@@ -1,0 +1,26 @@
+{
+ "nome": "Hotel Ponta das Toninhas",
+ "regiao": "centro",
+ "near": [
+  "Toninhas",
+  "Enseada",
+  "Praia Grande"
+ ],
+ "cor": "#1F4E79",
+ "acento": "#F2C14E",
+ "logoUrl": "https://media.omnibees.com/BEImages/29245.png",
+ "fotos": [
+  "https://media.omnibees.com/Images/19760/Property/1200x630/1314122.jpg",
+  "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/7235/hotel-ponta-das-toninhas-1.jpg",
+  "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/7235/hotel-ponta-das-toninhas-2.jpg",
+  "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/7235/hotel-ponta-das-toninhas-3.jpg",
+  "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/7235/hotel-ponta-das-toninhas-4.jpg"
+ ],
+ "catFotos": {
+  "casa": "https://media.omnibees.com/Images/19760/Property/1200x630/1314122.jpg"
+ },
+ "endereco": "Rua Dr. Ary de Carvalho, 136, Toninhas, Ubatuba/SP, 11687-104",
+ "whatsapp": "5512997668574",
+ "fonteFotos": "https://www.maispousadas.com.br/pousadas-em-ubatuba-sp/hotel-ponta-das-toninhas.html",
+ "logoBadge": true
+}

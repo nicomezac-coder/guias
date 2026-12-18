@@ -1,0 +1,25 @@
+{
+ "nome": "Pousada Recanto das Palmeiras",
+ "regiao": "centro",
+ "near": [
+  "Itaguá",
+  "Centro",
+  "Barra da Lagoa"
+ ],
+ "cor": "#2F6B4F",
+ "acento": "#E8B04B",
+ "fotos": [
+  "https://ak-d.tripcdn.com/images/0223d12000rwkf120AD37_R_960_660_R5_D.jpg",
+  "https://www.kayak.com/rimg/himg/7b/8f/7e/expedia_group-694867-239982504-048019.jpg",
+  "https://ak-d.tripcdn.com/images/0226j12000rwvm0fv6105_R_960_660_R5_D.jpg",
+  "https://ak-d.tripcdn.com/images/0226r12000s6yy6nx5A2E_R_960_660_R5_D.jpg",
+  "https://ak-d.tripcdn.com/images/0224k12000rwvlxq38B0E_R_960_660_R5_D.jpg"
+ ],
+ "catFotos": {
+  "casa": "https://ak-d.tripcdn.com/images/0223d12000rwkf120AD37_R_960_660_R5_D.jpg"
+ },
+ "googleNota": "Trip.com 8,9/10 (19 avaliações); Kayak 9,0 (484 avaliações)",
+ "endereco": "Rua Lola Kerr, 391, Itaguá, Ubatuba/SP, 11680-000",
+ "whatsapp": "5512997012106",
+ "fonteFotos": "https://pk.trip.com/hotels/ubatuba-hotel-detail-9861457/pousada-recanto-das-palmeiras-ubatuba-itagua/"
+}

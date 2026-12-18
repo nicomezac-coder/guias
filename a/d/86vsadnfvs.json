@@ -1,0 +1,27 @@
+{
+ "nome": "Pousada Estalagem Casa Grande",
+ "regiao": "centro",
+ "near": [
+  "Toninhas",
+  "Enseada",
+  "Praia Grande"
+ ],
+ "cor": "#7A3E1D",
+ "acento": "#E9C46A",
+ "fotos": [
+  "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/6687/estalagem-casa-grande-pousada-32.jpg",
+  "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/6687/estalagem-casa-grande-pousada-54.jpg",
+  "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/6687/estalagem-casa-grande-pousada-55.jpg",
+  "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/6687/estalagem-casa-grande-pousada-53.jpg",
+  "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/6687/estalagem-casa-grande-pousada-52.jpg"
+ ],
+ "catFotos": {
+  "casa": "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/6687/estalagem-casa-grande-pousada-32.jpg"
+ },
+ "lat": -23.491744,
+ "lng": -45.078569,
+ "googleNota": "3,7 (698 avaliações, via Wanderlog)",
+ "endereco": "R. Profa. Dionísia Bueno Veloso, 170, Toninhas, Ubatuba/SP, 11680-000",
+ "whatsapp": "5512988782332",
+ "fonteFotos": "https://www.maispousadas.com.br/pousadas-em-ubatuba-sp/estalagem-casa-grande-pousada.html"
+}

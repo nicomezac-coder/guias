@@ -9,14 +9,19 @@
  "cor": "#2a7f62",
  "acento": "#f0b429",
  "fotos": [
-  "https://lh7-us.googleusercontent.com/sitesv-images-rt/APXyLQdT0fuNqVI_zxcgif-p-CuB_1Bq17Z9GBmUSMjkRyeSWcwsCqASxWIKDqR6Zi5149mfKHQW7AnKQcE2I5A0WsMD4sbC1C_ghM7GS5TX7xhtK5i25EAKZws8FB8Del-JKHubKknTdrDjT0xix8ZRL9aviWBsQreIjT1fFwKgj_mKGm0j6xH2_2gdI849Y6hPxPCBJTp5h11wcyLTr9SnU9zOzrUneNCJ3d5qtB_wMTs=w1280",
-  "https://lh7-us.googleusercontent.com/sitesv-images-rt/APXyLQcN5pMwk779g1e9uRLugD1k1Xm_NnisnUOVRCJU6WvXonTSStmLAxFzNNf9wNioFfRuvUn04JO3nnSR3Wt7USVpsEY7R0Dxv4zV-wGMLLhPli8zAGNmHyJjGjqV-Ao6Og269jjvDgLeZ4K69GN__Fox1GK9cspqP2nm9dFTPWBaEHmW1cYHL43B0wyN5u0=w1280",
-  "https://lh7-us.googleusercontent.com/sitesv-images-rt/APXyLQeySKcVFCMZpL-pvxeJzu6rSA9-5Jeh30wnuYKGRTi6TJAnDL9-buIn-jp6feySCyt0q-UL2VNoNuvx1D7mtWQcTSIkoMwDp6DS0uae0zd0FibDETBTzO4MqJIDA2_mfD62se7NzfYruqdklFaiqmLYR_-a2Eg4OMgCgcykOed8oZR9ll8VmpFzOtclzCA=w1280"
+  "https://lh7-us.googleusercontent.com/sitesv-images-rt/APXyLQdBq_x2OZldKvZZL_7rYXLm2ZP9uV4KRZlSo1lOADZFdZhhpmbjJDp7QzfOShN7CNOH7pILFCwrbrOowpCPvBy2wSCO_ii_bOQLJaGQBKM1c_ujmIVXreUaMn__Ct3WEh5Z_iCstCInhijNDbaIvumlUKRpYVXoqv4lLiB_0DkhOg9YbseNV1hEc37cq4hyqkCKSsGq63FyzPFhT03CgP3csyuituVKFV63O-Xmo64=w1280",
+  "https://lh7-us.googleusercontent.com/sitesv-images-rt/APXyLQeuJH1u4b7gFMyXBA2Cpq4VG-Ub__f8lj2IAV3DGFGICnDKz8IEt2ZkDz5vomxsGgJUE_DE20fWPyNBBQywfYX_GFdMjLe8_-FivXMfwW6c7Z0WD__pyhQcU6GGz5tC31KPMvsbEcfh9lzQbJY6-S2ilooNBfbqYOgDCol8nk7RqA4mxTlc5ApvAzSZoc8=w1280",
+  "https://lh7-us.googleusercontent.com/sitesv-images-rt/APXyLQe82mqwfV1vQw_akcpTcC2vpVP7QIyvAD2l_tmPv7domJIC04Um1Rtn1TU57lZUVWkwGImzdllYiwVMQqUTPJF9-BgMZhh3f97yg7SrhYR4Zg2_-6ol9SADd0mZJRfaP9UMSM6_yU9CWOd9tfgLat921O3YHdlffEL8kxPJc5oevzY_cVAc1_zMkuMJHPw=w1280",
+  "https://lh7-us.googleusercontent.com/sitesv-images-rt/APXyLQf1S1PuMgCTprho_dDq0CyzQfvNaHu_Rd2-r6wlZitxttEXCeWjQO4dZQ3MMtBq8qXPljo0Zs1qAFYztX0Al3BKoM3HQEzL3ajUfFaI5YsfR7B_DoTe97voL2wdvdqPjFTIoPo3W5g9jdpSwF3pFfOMHb6j0TPo8xRovh5SaCOOIVLyG1ZCLRPZTSm6=w1280",
+  "https://lh7-us.googleusercontent.com/sitesv-images-rt/APXyLQcKFOKnqzc7OXFvtY6wr-JCxKDF-glpX1VIOSwVvA45UrlTunJVE72QsDSErxHGR817mK-d5LEEzw6t9WhuBtNn9ahqJI43ihqfQYBbNxYabse9u_Bpy-nnmLBVZrbucIjJCL9lAIA_oWmRwrUPr8ra36XM_FB35fRW2YRgLpffIg443mYt1979m-7_d8yDY6PXzKpWVo912td8CJ27JChYeXYK50Vo6UlIs1X6=w1280"
  ],
  "endereco": "Associação Samola, Praia da Lagoinha, Ubatuba",
  "whatsapp": "5519984122931",
  "fonteFotos": "https://www.hospedagemfamiliarlagoinha.com.br/",
  "review": "https://search.google.com/local/writereview?placeid=ChIJV1w64O1bzZQR7-r_VGercCc",
  "lat": -23.5194508,
- "lng": -45.2060119
+ "lng": -45.2060119,
+ "catFotos": {
+  "casa": "https://lh7-us.googleusercontent.com/sitesv-images-rt/APXyLQdBq_x2OZldKvZZL_7rYXLm2ZP9uV4KRZlSo1lOADZFdZhhpmbjJDp7QzfOShN7CNOH7pILFCwrbrOowpCPvBy2wSCO_ii_bOQLJaGQBKM1c_ujmIVXreUaMn__Ct3WEh5Z_iCstCInhijNDbaIvumlUKRpYVXoqv4lLiB_0DkhOg9YbseNV1hEc37cq4hyqkCKSsGq63FyzPFhT03CgP3csyuituVKFV63O-Xmo64=w1280"
+ }
 }

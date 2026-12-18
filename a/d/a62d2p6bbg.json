@@ -1,0 +1,26 @@
+{
+ "nome": "SR Beach Containers Maranduba (antiga Eco Encanto Pousada)",
+ "regiao": "sul",
+ "near": [
+  "Lagoinha",
+  "Sapê",
+  "Praia Dura"
+ ],
+ "cor": "#1F3B4D",
+ "acento": "#E0A030",
+ "logoUrl": "https://www.santanasranchhoteis.com.br/_next/image?url=%2Fsr%2Flogo-novo2.png&w=256&q=75",
+ "fotos": [
+  "https://ak-d.tripcdn.com/images/0225112000l0qs3kn7DFD_R_960_660_R5_D.jpg",
+  "https://www.kayak.com/rimg/himg/7b/99/75/ostrovok-861621-4111e8-630372.jpg?width=836&height=607&crop=true",
+  "https://ak-d.tripcdn.com/images/0583812000j6g2z6376B7_R_339_206_R5_D.jpg",
+  "https://ak-d.tripcdn.com/images/0224n12000ke093mrB6A2_R_339_206_R5_D.jpg",
+  "https://ak-d.tripcdn.com/images/0224k12000pw5b3ol48E2_R_339_206_R5_D.jpg"
+ ],
+ "lat": -23.539282,
+ "lng": -45.233977,
+ "googleNota": "4,4 (723 avaliações)",
+ "endereco": "Av. dos Expedicionários, 156, Maranduba, Ubatuba/SP, 11681-266",
+ "whatsapp": "5519985990235",
+ "fonteFotos": "https://www.trip.com/hotels/ubatuba-hotel-detail-9710743/eco-encanto-pousada/",
+ "logoBadge": true
+}
