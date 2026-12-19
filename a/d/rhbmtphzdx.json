@@ -1,0 +1,25 @@
+{
+ "nome": "Hotel Village Enseada",
+ "regiao": "centro",
+ "near": [
+  "Enseada",
+  "Perequê-Mirim",
+  "Saco da Ribeira"
+ ],
+ "cor": "#1B4F8A",
+ "acento": "#F4C26B",
+ "fotos": [
+  "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/7509/hotel-village-enseada-7.jpg",
+  "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/7509/hotel-village-enseada-1.jpg",
+  "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/7509/hotel-village-enseada-2.jpg",
+  "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/7509/hotel-village-enseada-3.jpg",
+  "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/7509/hotel-village-enseada-4.jpg"
+ ],
+ "googleNota": "9,1 (Momondo, 954 avaliações)",
+ "endereco": "Rua Silvino Moreira, 53, Enseada, Ubatuba/SP",
+ "whatsapp": "5512997647764",
+ "fonteFotos": "https://www.maispousadas.com.br/pousadas-em-ubatuba-sp/hotel-village-enseada.html",
+ "catFotos": {
+  "casa": "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/7509/hotel-village-enseada-7.jpg"
+ }
+}

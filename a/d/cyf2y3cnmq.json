@@ -1,0 +1,24 @@
+{
+ "nome": "Pousada Ubatuba Paradise",
+ "regiao": "centro",
+ "near": [
+  "Toninhas",
+  "Enseada",
+  "Praia Grande"
+ ],
+ "cor": "#2E7D4F",
+ "acento": "#F2C14E",
+ "fotos": [
+  "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/3434/pousada-ubatuba-paradise-36.jpg",
+  "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/3434/pousada-ubatuba-paradise-47.jpg",
+  "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/3434/pousada-ubatuba-paradise-46.jpg",
+  "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/3434/pousada-ubatuba-paradise-45.jpg",
+  "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/3434/pousada-ubatuba-paradise-44.jpg"
+ ],
+ "endereco": "Rua São Luiz, 155-175, Praia das Toninhas, Ubatuba/SP",
+ "whatsapp": "5512996324327",
+ "fonteFotos": "https://www.maispousadas.com.br/pousadas-em-ubatuba-sp/pousada-ubatuba-paradise.html",
+ "catFotos": {
+  "casa": "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/3434/pousada-ubatuba-paradise-36.jpg"
+ }
+}

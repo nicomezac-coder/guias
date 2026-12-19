@@ -18,9 +18,12 @@
  "catFotos": {
   "casa": "https://ak-d.tripcdn.com/images/0226m12000k6sehlmC7B4_R_960_660_R5_D.jpg"
  },
- "lat": -23.43164,
- "lng": -45.07117,
+ "lat": -23.431645,
+ "lng": -45.071171,
  "endereco": "R. Jordão Homem da Costa, 24, Ubatuba/SP, 11690-015",
  "whatsapp": "5512983090172",
- "fonteFotos": "https://us.trip.com/hotels/ubatuba-hotel-detail-96124913/marujo-hostel/ ; https://www.hotels.com/ho2500559040/marujo-hostel-ubatuba-brazil"
+ "fonteFotos": "https://us.trip.com/hotels/ubatuba-hotel-detail-96124913/marujo-hostel/ ; https://www.hotels.com/ho2500559040/marujo-hostel-ubatuba-brazil",
+ "logoUrl": "https://artaxnet-assets.s3.amazonaws.com/uploads/images/800x600/627f6cc6420cc.jpg",
+ "logoBadge": true,
+ "googleNota": 4.7
 }

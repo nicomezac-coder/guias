@@ -1,0 +1,24 @@
+{
+ "nome": "Pousada Ilha do Pontal",
+ "regiao": "sul",
+ "near": [
+  "Lagoinha",
+  "Praia do Pontal",
+  "Sapê"
+ ],
+ "cor": "#1f6f8b",
+ "acento": "#f2b84b",
+ "fotos": [
+  "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/3447/hotel-pousada-ilha-do-pontal-23.jpg",
+  "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/3447/hotel-pousada-ilha-do-pontal-33.jpg",
+  "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/3447/hotel-pousada-ilha-do-pontal-31.jpg",
+  "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/3447/hotel-pousada-ilha-do-pontal-32.jpg",
+  "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/3447/hotel-pousada-ilha-do-pontal-30.jpg"
+ ],
+ "catFotos": {
+  "casa": "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/3447/hotel-pousada-ilha-do-pontal-33.jpg"
+ },
+ "endereco": "Av. Beira Mar, 126, Praia da Lagoinha, Ubatuba/SP, 11680-000",
+ "whatsapp": "5511940132550",
+ "fonteFotos": "https://www.maispousadas.com.br/pousadas-em-ubatuba-sp/pousada-ilha-do-pontal.html"
+}

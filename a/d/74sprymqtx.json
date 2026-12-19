@@ -1,0 +1,25 @@
+{
+ "nome": "Hotel Pousada Ancoradouro",
+ "regiao": "centro",
+ "near": [
+  "Toninhas",
+  "Enseada",
+  "Praia Grande"
+ ],
+ "cor": "#0E4C6B",
+ "acento": "#E8A33D",
+ "fotos": [
+  "https://images.trvl-media.com/lodging/7000000/6150000/6150000/6149964/18acae3b.jpg",
+  "https://images.trvl-media.com/lodging/7000000/6150000/6150000/6149964/864b508b.jpg",
+  "https://images.trvl-media.com/lodging/7000000/6150000/6150000/6149964/4ea6b91a.jpg"
+ ],
+ "catFotos": {
+  "casa": "https://images.trvl-media.com/lodging/7000000/6150000/6150000/6149964/4ea6b91a.jpg"
+ },
+ "lat": -23.48484,
+ "lng": -45.07489,
+ "googleNota": "7,6 (Hotels.com, 17 avaliações)",
+ "endereco": "Estrada Caraguá-Ubatuba, km 56, Praia das Toninhas, Ubatuba/SP",
+ "whatsapp": "5512996188360",
+ "fonteFotos": "https://ca.hotels.com/ho433426/hotel-pousada-ancoradouro"
+}

@@ -1,0 +1,25 @@
+{
+ "nome": "Água Doce Praia Hotel",
+ "regiao": "sul",
+ "near": [
+  "Praia Dura",
+  "Lamberto",
+  "Perequê-Mirim"
+ ],
+ "cor": "#0f6fae",
+ "acento": "#5cc8d7",
+ "logoUrl": "https://media.omnibees.com/BEImages/27215.png",
+ "fotos": [
+  "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/3285/agua-doce-praia-hotel-39.jpg",
+  "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/3285/agua-doce-praia-hotel-53.jpg",
+  "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/3285/agua-doce-praia-hotel-52.jpg",
+  "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/3285/agua-doce-praia-hotel-51.jpg",
+  "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/3285/agua-doce-praia-hotel-50.jpg"
+ ],
+ "catFotos": {
+  "casa": "https://media.omnibees.com/Images/18576/Property/1200x630/5194876.png"
+ },
+ "endereco": "Rodovia SP-55, km 68,5, s/n, Praia Dura, Ubatuba/SP, 11683-526",
+ "whatsapp": "5511971674585",
+ "fonteFotos": "https://www.maispousadas.com.br/pousadas-em-ubatuba-sp/agua-doce-praia-hotel.html"
+}

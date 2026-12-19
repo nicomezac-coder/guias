@@ -24,5 +24,6 @@
  "fonteFotos": "https://naturam.com.br/pousada-enseada-dos-buzios/",
  "review": "https://search.google.com/local/writereview?placeid=ChIJM2chZDRRzZQRav4qbYDNdwo",
  "lat": -23.4903985,
- "lng": -45.0972147
+ "lng": -45.0972147,
+ "logoBusca": "Rodadas anteriores: naturam, Kayak, Hotels.com, Expedia, Tripadvisor, Facebook/Instagram (robots). 19/12: achada página antiga própria http://www.ubatuba.com.br/buzios/galeria.htm (título '*** Pousada Enseada dos Búzios ***', site antigo hospedado no portal ubatuba.com.br), mas WebFetch falhou (client_error) e curl não testado/bloqueado; home ubatuba.com.br não linka mais. Buscas em trip.com, wanderlog, maispousadas, benditoguia: nada da pousada. Pedir logo ao anfitrião na negociação (o mais rápido). | 19/12 19h40 (agentes): ubatuba.com.br/buzios/galeria.htm reaparece na busca (allowed_domains ubatuba.com.br), mas WebFetch dá client_error de novo e curl é barrado pelo proxy; busca em instagram/facebook só devolve os perfis já conhecidos. Única saída: pedir logo no WhatsApp ou abrir a galeria antiga num navegador real."
 }

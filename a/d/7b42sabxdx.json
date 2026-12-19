@@ -1,0 +1,25 @@
+{
+ "nome": "Pousada Pisco Chalés",
+ "regiao": "centro",
+ "near": [
+  "Perequê-Açu",
+  "Centro",
+  "Itaguá"
+ ],
+ "cor": "#1F6F78",
+ "acento": "#F2B33D",
+ "fotos": [
+  "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/1204/pousada-pisco-chales-74.jpg",
+  "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/1204/pousada-pisco-chales-79.jpg",
+  "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/1204/pousada-pisco-chales-78.jpg",
+  "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/1204/pousada-pisco-chales-64.jpg",
+  "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/1204/pousada-pisco-chales-61.jpg"
+ ],
+ "googleNota": "8,0 (Kayak, 299 avaliações)",
+ "endereco": "Rua Praia do Promirim, 114, Perequê-Açu, Ubatuba/SP",
+ "whatsapp": "5511996493127",
+ "fonteFotos": "https://www.maispousadas.com.br/pousadas-em-ubatuba-sp/pousada-pisco-chales.html",
+ "catFotos": {
+  "casa": "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/1204/pousada-pisco-chales-74.jpg"
+ }
+}

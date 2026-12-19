@@ -1,0 +1,24 @@
+{
+ "nome": "Residencial Maia",
+ "regiao": "sul",
+ "near": [
+  "Maranduba",
+  "Sapê",
+  "Lagoinha"
+ ],
+ "cor": "#8a5a3c",
+ "acento": "#e9c46a",
+ "fotos": [
+  "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/6828/residencial-maia-11.jpg",
+  "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/6828/residencial-maia-01.jpg",
+  "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/6828/residencial-maia-02.jpg",
+  "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/6828/residencial-maia-03.jpg",
+  "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/6828/residencial-maia-04.jpg"
+ ],
+ "catFotos": {
+  "casa": "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/6828/residencial-maia-01.jpg"
+ },
+ "endereco": "Rua Cabo Norberto Henrique Weber, 629, Maranduba, Ubatuba/SP, 11680-000",
+ "whatsapp": "5511995636699",
+ "fonteFotos": "https://www.maispousadas.com.br/pousadas-em-ubatuba-sp/residencial-maia.html"
+}

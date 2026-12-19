@@ -24,7 +24,7 @@
  "googleNota": 4.3,
  "endereco": "Av. Félix Guisard, 386, Perequê-Açu, Ubatuba/SP",
  "fonteFotos": "https://www.maispousadas.com.br/pousadas-em-ubatuba-sp/pousada-casa-verde.html",
- "logoBusca": "maispousadas, wanderlog, kayak; site oficial casaverdeubatuba.com.br não pôde ser aberto",
+ "logoBusca": "maispousadas, wanderlog, kayak; site oficial casaverdeubatuba.com.br não pôde ser aberto | 19/12 19h40 (agentes): WebSearch com allowed_domains casaverdeubatuba.com.br: zero resultados (site não indexado); busca geral do domínio não devolve o site; WebFetch direto travou sem aprovação (5 min perdidos) e curl é barrado pelo proxy (403). Achada página Facebook /casaverdeubatuba (logo deve ser a foto de perfil, FB não é raspado). Abrir o site num navegador real ou pedir ao anfitrião.",
  "catFotos": {
   "casa": "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/5894/pousada-casa-verde-38.jpg"
  }

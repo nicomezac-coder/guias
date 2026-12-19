@@ -1,5 +1,5 @@
 {
- "updated": "19/12/2026 14:55",
+ "updated": "19/12/2026 20:10",
  "items": [
   {
    "data": "2026-12-19",
@@ -10,17 +10,6 @@
    "tipo": "samba",
    "preco": "grátis",
    "fonte": "https://www.netcampos.com/noticias/2026/12/ubafest-tem-shows-gratuitos-em-ubatuba-ate-janeiro-com-sampa-crew-e-festa-da-virada.html",
-   "status": "confirmado"
-  },
-  {
-   "data": "2026-12-19",
-   "hora": "19h",
-   "titulo": "Joyce Cristine",
-   "local": "Belisco - Comes e Bebes",
-   "bairro": "Centro",
-   "tipo": "música ao vivo",
-   "preco": "consultar",
-   "fonte": "https://tocaonde.com.br/events/424334-joyce-cristine-belisco-ubatuba",
    "status": "confirmado"
   },
   {
@@ -46,28 +35,6 @@
    "status": "confirmado"
   },
   {
-   "data": "2026-12-19",
-   "hora": "noite",
-   "titulo": "Samba do Maurão",
-   "local": "Pikorua Gastrobar",
-   "bairro": "",
-   "tipo": "samba",
-   "preco": "consultar",
-   "fonte": "https://tocaonde.com.br/events/428826-samba-do-maurao-pikorua-gastrobar-ubatuba",
-   "status": "confirmado"
-  },
-  {
-   "data": "2026-12-20",
-   "hora": "12h30",
-   "titulo": "Samba do Banana na praia",
-   "local": "Quiosque Bichu do Mar",
-   "bairro": "Perequê-Açu",
-   "tipo": "pagode",
-   "preco": "consultar",
-   "fonte": "https://tocaonde.com.br/events/418781-samba-do-banana-bichu-do-mar-ubatuba",
-   "status": "confirmado"
-  },
-  {
    "data": "2026-12-20",
    "hora": "13h",
    "titulo": "Partido Baixo",
@@ -80,6 +47,17 @@
   },
   {
    "data": "2026-12-20",
+   "hora": "17h",
+   "titulo": "Ras Ital B e Nyabinghi Ises",
+   "local": "Mucunã (R. Cuaquira, 503, Prainha do Matarazzo)",
+   "bairro": "Perequê-Açu",
+   "tipo": "reggae",
+   "preco": "consultar",
+   "fonte": "https://tocaonde.com.br/events/427316-ras-ital-b-mucuna-ubatuba",
+   "status": "confirmado"
+  },
+  {
+   "data": "2026-12-20",
    "hora": "19h",
    "titulo": "Ubafest: Sampa Crew",
    "local": "Praça de Eventos João Terra, Av. Iperoig",
@@ -87,6 +65,28 @@
    "tipo": "show",
    "preco": "grátis",
    "fonte": "https://www.netcampos.com/noticias/2026/12/ubafest-tem-shows-gratuitos-em-ubatuba-ate-janeiro-com-sampa-crew-e-festa-da-virada.html",
+   "status": "confirmado"
+  },
+  {
+   "data": "2026-12-20",
+   "hora": "20h",
+   "titulo": "Gabi Phavanello",
+   "local": "Arts Buteko Gastronomia",
+   "bairro": "",
+   "tipo": "sertanejo",
+   "preco": "consultar",
+   "fonte": "https://tocaonde.com.br/events/425531-gabi-phavanello-arts-buteko-gastronomia-ubatuba",
+   "status": "confirmado"
+  },
+  {
+   "data": "2026-12-20",
+   "hora": "12h30",
+   "titulo": "Samba do Banana na praia",
+   "local": "Quiosque Bichu do Mar",
+   "bairro": "Perequê-Açu",
+   "tipo": "pagode",
+   "preco": "consultar",
+   "fonte": "https://tocaonde.com.br/events/418781-samba-do-banana-bichu-do-mar-ubatuba",
    "status": "confirmado"
   },
   {

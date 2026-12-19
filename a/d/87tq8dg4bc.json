@@ -1,0 +1,27 @@
+{
+ "nome": "Pousada Ana e o Mar",
+ "regiao": "centro",
+ "near": [
+  "Perequê-Açu",
+  "Centro",
+  "Itaguá"
+ ],
+ "cor": "#C8962E",
+ "acento": "#B23A2E",
+ "fotos": [
+  "https://images.trvl-media.com/lodging/20000000/19170000/19160900/19160869/v2/febb75df.jpg",
+  "https://images.trvl-media.com/lodging/20000000/19170000/19160900/19160869/7ca1d387.jpg",
+  "https://images.trvl-media.com/lodging/20000000/19170000/19160900/19160869/cd9540f7.jpg",
+  "https://images.trvl-media.com/lodging/20000000/19170000/19160900/19160869/104d7850.jpg?impolicy=fcrop&w=1200&h=800",
+  "https://images.trvl-media.com/lodging/20000000/19170000/19160900/19160869/203ac3a3.jpg?impolicy=fcrop&w=1200&h=800"
+ ],
+ "catFotos": {
+  "casa": "https://images.trvl-media.com/lodging/20000000/19170000/19160900/19160869/104d7850.jpg?impolicy=fcrop&w=1200&h=800"
+ },
+ "lat": -23.41015,
+ "lng": -45.06016,
+ "googleNota": "8,4 (Hotels.com, 64 avaliações)",
+ "endereco": "Av. Padre Manoel da Nóbrega, 2315, Perequê-Açu, Ubatuba/SP",
+ "whatsapp": "5512997778948",
+ "fonteFotos": "https://sg.hotels.com/ho614147808/pousada-ana-e-o-mar-ubatuba-brazil"
+}
