@@ -1,0 +1,26 @@
+{
+ "nome": "Espaço CurAmar (Casa Iara)",
+ "regiao": "norte",
+ "near": [
+  "Itamambuca",
+  "Félix",
+  "Vermelha do Norte"
+ ],
+ "cor": "#2F5D50",
+ "acento": "#E8B86D",
+ "fotos": [
+  "https://q-xx.bstatic.com/xdata/images/hotel/max1280x900/663009401.jpg?k=9dc86c3a4356db80e506022ce3da74f01ac1f69af91bf760c1975ef30fef070b&o=&a=2237691",
+  "https://q-xx.bstatic.com/xdata/images/hotel/max1280x900/663053071.jpg?k=ef1abb9976dd83991002e5ee1a846f4af5ac3c52bd8c0149f63b26ee27958817&o=&a=2237691",
+  "https://q-xx.bstatic.com/xdata/images/hotel/max1280x900/663053068.jpg?k=e92429f2e11b9327170e9f5573cba16447e02f69fdcc0bfe5d3ca0d3aa36a102&o=&a=2237691",
+  "https://q-xx.bstatic.com/xdata/images/hotel/max1280x900/662994239.jpg?k=77bc28a08d4c780399c27bb13ecc16cf67df88e89929d19e0b82299bfb186572&o=&a=2237691",
+  "https://q-xx.bstatic.com/xdata/images/hotel/max1280x900/663003697.jpg?k=83ae5bc3671b56160b54033eb9a4f43e50d10219cfcd450df5705652ad2dff12&o=&a=2237691"
+ ],
+ "catFotos": {
+  "casa": "https://q-xx.bstatic.com/xdata/images/hotel/max1280x900/663009401.jpg?k=9dc86c3a4356db80e506022ce3da74f01ac1f69af91bf760c1975ef30fef070b&o=&a=2237691"
+ },
+ "review": "",
+ "placeIdPendente": true,
+ "endereco": "Rua Manoel Soares da Silva, 720, Itamambuca, Ubatuba/SP",
+ "whatsapp": "5511983167806",
+ "fonteFotos": "https://bedandbreakfast.eu/en/a/BE2vFSxMQ0s3/espaco-curamar-praia-de-itamambuca"
+}

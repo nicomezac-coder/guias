@@ -1,0 +1,30 @@
+{
+ "nome": "Ubatuba Flats",
+ "regiao": "centro",
+ "near": [
+  "Centro",
+  "Perequê-Açu",
+  "Toninhas"
+ ],
+ "cor": "#0E3B5C",
+ "acento": "#F2A541",
+ "logoUrl": "https://ubatubaflats.com.br/wp-content/uploads/2016/04/logoS.png",
+ "logoBadge": true,
+ "fotos": [
+  "https://ubatubaflats.com.br/wp-content/uploads/2023/05/UbatubaFlats-010-e1690724349865.jpg",
+  "https://ubatubaflats.com.br/wp-content/uploads/2023/05/UbatubaFlats-083-e1690673818424.jpg",
+  "https://ubatubaflats.com.br/wp-content/uploads/2023/05/UbatubaFlats-156-e1690672593964.jpg",
+  "https://ubatubaflats.com.br/wp-content/uploads/2015/03/ubatubaflatssite04_3.jpg"
+ ],
+ "catFotos": {
+  "casa": "https://ubatubaflats.com.br/wp-content/uploads/2023/05/UbatubaFlats-083-e1690673818424.jpg"
+ },
+ "review": "",
+ "placeIdPendente": true,
+ "lat": -23.455706,
+ "lng": -45.064423,
+ "googleNota": 4.8,
+ "endereco": "R. Martins Fontes, 260, Itaguá, Ubatuba/SP, 11680-000",
+ "whatsapp": "5512997440880",
+ "fonteFotos": "https://ubatubaflats.com.br/ (wp-content/uploads, tamanho cheio)"
+}

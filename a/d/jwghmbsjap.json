@@ -1,0 +1,31 @@
+{
+ "nome": "Pousada Naia Suítes",
+ "regiao": "centro",
+ "near": [
+  "Enseada",
+  "Itaguá",
+  "Praia Grande"
+ ],
+ "cor": "#1F4E5F",
+ "acento": "#E8B04B",
+ "logoUrl": "https://static.wixstatic.com/media/82834d_8d457b3d7d75470f9697651e40d99a72~mv2_d_2419_1785_s_2.png",
+ "logoBadge": true,
+ "fotos": [
+  "https://static.wixstatic.com/media/82834d_3ffb552106524f50ae08500e46d3d17d~mv2.jpg",
+  "https://static.wixstatic.com/media/82834d_bdc24c1722204e31815e2c0098aa731b~mv2.jpg",
+  "https://static.wixstatic.com/media/82834d_dcdc8779fc294e0ead1e9c99fd7166dd~mv2.jpeg",
+  "https://static.wixstatic.com/media/82834d_67c20e10c23748feb6bc0ae78df73b15~mv2_d_4032_3024_s_4_2.jpg",
+  "https://static.wixstatic.com/media/82834d_7b41c776245946fdbcb5e9b0c129486f~mv2.jpeg"
+ ],
+ "catFotos": {
+  "casa": "https://static.wixstatic.com/media/82834d_dcdc8779fc294e0ead1e9c99fd7166dd~mv2.jpeg"
+ },
+ "review": "",
+ "placeIdPendente": true,
+ "lat": -23.490564,
+ "lng": -45.077783,
+ "googleNota": 4.8,
+ "endereco": "Rua Maria Ribeiro, 91-113, Praia das Toninhas, Ubatuba/SP, 11687-144",
+ "whatsapp": "5512996483208",
+ "fonteFotos": "https://www.naiasuites.com.br/ e /nossos-espacos (Wix, originais sem /v1/)"
+}

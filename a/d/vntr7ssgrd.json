@@ -1,0 +1,27 @@
+{
+ "nome": "Green Haven Hostel",
+ "regiao": "centro",
+ "near": [
+  "Centro",
+  "Itaguá",
+  "Itamambuca"
+ ],
+ "cor": "#2E6B3A",
+ "acento": "#F2C14E",
+ "fotos": [
+  "https://cdn.ostrovok.ru/t/640x400/content/ac/55/ac55a8a1ff391df67b5ea301a59fa649bb689d50.jpeg",
+  "https://cdn.ostrovok.ru/t/640x400/content/6d/12/6d12c3c8380ad53541a1576f98f3677a5c1434db.JPEG",
+  "https://cdn.ostrovok.ru/t/640x400/content/c7/85/c785b1b458696eaffee5abe298d151104832bbf4.jpeg",
+  "https://cdn.ostrovok.ru/t/640x400/content/6c/67/6c679ea71b013cccc275df080a278e1c6c67f5e3.JPEG",
+  "https://cdn.ostrovok.ru/t/640x400/content/5d/af/5dafefa21f7b2a355f6690eb903a2bf436252546.JPEG"
+ ],
+ "review": "",
+ "placeIdPendente": true,
+ "googleNota": 4.7,
+ "endereco": "Av. Gov. Abreu Sodré, 1245, Perequê-Açu, Ubatuba/SP, 11695-240",
+ "whatsapp": "5512997582833",
+ "fonteFotos": "https://ostrovok.ru/hotel/brazil/ubatuba/mid8108411/green_haven_hostel (galeria 640x400)",
+ "catFotos": {
+  "casa": "https://cdn.ostrovok.ru/t/640x400/content/ac/55/ac55a8a1ff391df67b5ea301a59fa649bb689d50.jpeg"
+ }
+}

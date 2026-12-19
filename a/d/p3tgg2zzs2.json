@@ -1,0 +1,27 @@
+{
+ "nome": "Hotel Pousada do Sol",
+ "regiao": "centro",
+ "near": [
+  "Tenório",
+  "Praia Vermelha",
+  "Itaguá"
+ ],
+ "cor": "#C8551B",
+ "acento": "#F6C343",
+ "fotos": [
+  "https://ak-d.tripcdn.com/images/0582v12000tisren5B1C2_R_960_660_R5_D.jpg",
+  "https://ak-d.tripcdn.com/images/0226g12000l43rnkf8C33_R_960_660_R5_D.jpg",
+  "https://ak-d.tripcdn.com/images/0584p12000un4idml7319_R_960_660_R5_D.jpg",
+  "https://ak-d.tripcdn.com/images/0581v12000tr95anf510D_R_960_660_R5_D.jpg",
+  "https://ak-d.tripcdn.com/images/0226l120009q05a9tC396_R_960_660_R5_D.jpg"
+ ],
+ "review": "",
+ "placeIdPendente": true,
+ "googleNota": 4.4,
+ "endereco": "R. Antônio de Pádua, 67, Praia Grande (Tenório), Ubatuba/SP, 11680-000",
+ "whatsapp": "5512997207177",
+ "fonteFotos": "https://uk.trip.com/hotels/ubatuba-hotel-detail-9903786/hotel-pousada-do-sol (miniaturas trocadas para _R_960_660)",
+ "catFotos": {
+  "casa": "https://ak-d.tripcdn.com/images/0582v12000tisren5B1C2_R_960_660_R5_D.jpg"
+ }
+}

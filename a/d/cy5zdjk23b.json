@@ -1,0 +1,29 @@
+{
+ "nome": "Chalés Marazul",
+ "regiao": "centro",
+ "near": [
+  "Enseada",
+  "Itaguá",
+  "Praia Grande"
+ ],
+ "cor": "#1B5E8C",
+ "acento": "#F4D35E",
+ "fotos": [
+  "https://cdn.ostrovok.ru/t/640x400/content/f3/db/f3dbee38dbf1266163b6bae1c0c1e0f6052aef22.jpeg",
+  "https://cdn.ostrovok.ru/t/640x400/content/80/0c/800c0106c48ef88ba4cd6f7a4b060b96d2347a07.jpeg",
+  "https://cdn.ostrovok.ru/t/640x400/content/3c/0e/3c0e55b3546801446c40ad174a1916da0470ffbf.jpeg",
+  "https://cdn.ostrovok.ru/t/640x400/content/8b/7b/8b7b4a01a63045b6e355e59f2c5b7c6fac8e6975.jpeg",
+  "https://cdn.ostrovok.ru/t/640x400/content/bb/23/bb2394016e1660dc1acd41c0c67668855ad12117.jpeg"
+ ],
+ "review": "",
+ "placeIdPendente": true,
+ "lat": -23.488413,
+ "lng": -45.077498,
+ "googleNota": 4.6,
+ "endereco": "R. Francisco Labate, 115, Toninhas, Ubatuba/SP, 11680-000",
+ "whatsapp": "5512981385973",
+ "fonteFotos": "https://ostrovok.ru/hotel/brazil/ubatuba/mid10066120/chales_marazul (galeria 640x400)",
+ "catFotos": {
+  "casa": "https://cdn.ostrovok.ru/t/640x400/content/f3/db/f3dbee38dbf1266163b6bae1c0c1e0f6052aef22.jpeg"
+ }
+}
