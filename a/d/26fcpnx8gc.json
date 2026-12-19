@@ -1,0 +1,26 @@
+{
+ "nome": "Fric Pousada",
+ "regiao": "centro",
+ "near": [
+  "Enseada",
+  "Perequê-Açu",
+  "Praia Grande"
+ ],
+ "cor": "#2E7D6B",
+ "acento": "#F4A261",
+ "fotos": [
+  "https://q-xx.bstatic.com/xdata/images/hotel/max1280/783890635.jpg?k=1ec4d182b0ba318d36a07cf10ab596ca97576bfd9868db9155ae02ee1bfe4d4c&o=&a=328129",
+  "https://itin-dev.wanderlogstatic.com/freeImage/wtwqzomAbHmdqzIq756uMGmSFntW54pJ",
+  "https://itin-dev.wanderlogstatic.com/freeImage/mM4tBkHmv8obyn4L07lPaX7QA7KIB0et",
+  "https://itin-dev.wanderlogstatic.com/freeImage/CTxpHrYsDQi8AMnjJ5oiAngRFmxdF0ij"
+ ],
+ "catFotos": {
+  "casa": "https://q-xx.bstatic.com/xdata/images/hotel/max1280/783890635.jpg?k=1ec4d182b0ba318d36a07cf10ab596ca97576bfd9868db9155ae02ee1bfe4d4c&o=&a=328129"
+ },
+ "lat": -23.48856,
+ "lng": -45.077711,
+ "googleNota": "4,7 com 154",
+ "endereco": "R. Francisco Labate, 133, Toninhas, Ubatuba/SP, 11687-174",
+ "whatsapp": "5512991180048",
+ "fonteFotos": "https://www.laterooms.com/hotel/ubatuba/fric-pousada/ ; https://wanderlog.com/place/details/1803638/fric-pousada"
+}

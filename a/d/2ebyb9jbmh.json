@@ -7,14 +7,17 @@
   "Toninhas"
  ],
  "fotos": [
-  "https://q-xx.bstatic.com/xdata/images/hotel/max1280/904729184.jpg"
+  "https://dynamic-media-cdn.tripadvisor.com/media/partner/bookingcom/photo-o/32/3d/95/0b/property-building.jpg?w=1200&h=-1&s=1",
+  "https://dynamic-media-cdn.tripadvisor.com/media/partner/bookingcom/photo-o/34/26/b3/c6/garden.jpg?w=1200&h=-1&s=1",
+  "https://q-xx.bstatic.com/xdata/images/hotel/max1280/904729184.jpg",
+  "https://dynamic-media-cdn.tripadvisor.com/media/partner/bookingcom/photo-o/34/0d/ad/37/breakfast.jpg?w=1200&h=-1&s=1"
  ],
  "catFotos": {
-  "casa": "https://q-xx.bstatic.com/xdata/images/hotel/max1280/904729184.jpg"
+  "casa": "https://dynamic-media-cdn.tripadvisor.com/media/partner/bookingcom/photo-o/32/3d/95/0b/property-building.jpg?w=1200&h=-1&s=1"
  },
  "endereco": "Rua José de Barros Morgado, 265, Ubatuba/SP, 11687-564",
  "whatsapp": "5512988771007",
- "fonteFotos": "https://www.laterooms.com/en-us/hotel/ubatuba/makai-guesthouse",
+ "fonteFotos": "https://www.tripadvisor.com/Hotel_Review-g303633-d34085225-Reviews-Makai_Suites-Ubatuba_State_of_Sao_Paulo.html ; https://www.laterooms.com/en-us/hotel/ubatuba/makai-guesthouse",
  "review": "https://search.google.com/local/writereview?placeid=ChIJhyUtstlTzZQRdLSvSk_8bPk",
  "lat": -23.4646309,
  "lng": -45.0652063

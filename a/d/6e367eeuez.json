@@ -1,0 +1,25 @@
+{
+ "nome": "Pousada Morena Raiz",
+ "regiao": "norte",
+ "near": [
+  "Itamambuca",
+  "Vermelha do Norte",
+  "Félix"
+ ],
+ "cor": "#7a4a2e",
+ "acento": "#e0a458",
+ "fotos": [
+  "https://itin-dev.wanderlogstatic.com/freeImage/a6feiH2nvvgrIHSOcN7axPijWvIgiq4s",
+  "https://itin-dev.wanderlogstatic.com/freeImage/zjqzLB7p08o3s4YcK08iWC0hZuPhkv8m",
+  "https://itin-dev.wanderlogstatic.com/freeImage/Xnhw7UYCn1FHIYD7UHFlfX2W1JpWGoI5"
+ ],
+ "catFotos": {
+  "casa": "https://itin-dev.wanderlogstatic.com/freeImage/a6feiH2nvvgrIHSOcN7axPijWvIgiq4s"
+ },
+ "lat": -23.407806,
+ "lng": -45.014064,
+ "googleNota": "4,8 com 97",
+ "endereco": "R. Manoel Soares da Silva, 1203 - Itamambuca, Ubatuba - SP, 11696-406",
+ "whatsapp": "5511966794236",
+ "fonteFotos": "https://wanderlog.com/place/details/4402107/morena-raiz-flats-e-su%C3%ADtes"
+}

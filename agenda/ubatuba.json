@@ -1,5 +1,5 @@
 {
- "updated": "19/12/2026 06:10",
+ "updated": "19/12/2026 14:55",
  "items": [
   {
    "data": "2026-12-19",
@@ -47,13 +47,13 @@
   },
   {
    "data": "2026-12-19",
-   "hora": "23h",
-   "titulo": "Maurinho (pop rock)",
-   "local": "Green Haven Hostel",
-   "bairro": "Perequê-Açu",
-   "tipo": "pop rock",
+   "hora": "noite",
+   "titulo": "Samba do Maurão",
+   "local": "Pikorua Gastrobar",
+   "bairro": "",
+   "tipo": "samba",
    "preco": "consultar",
-   "fonte": "https://tocaonde.com.br/events/422322-maurinho-green-haven-hostel-ubatuba",
+   "fonte": "https://tocaonde.com.br/events/428826-samba-do-maurao-pikorua-gastrobar-ubatuba",
    "status": "confirmado"
   },
   {
@@ -76,17 +76,6 @@
    "tipo": "pagode",
    "preco": "consultar",
    "fonte": "https://tocaonde.com.br/events/428885-partido-baixo-quiosque-da-mimi-ubatuba",
-   "status": "confirmado"
-  },
-  {
-   "data": "2026-12-20",
-   "hora": "17h",
-   "titulo": "Ras Ital B e Nyabinghi Ises",
-   "local": "Mucunã (R. Cuaquira, 503, Prainha do Matarazzo)",
-   "bairro": "Perequê-Açu",
-   "tipo": "reggae",
-   "preco": "consultar",
-   "fonte": "https://tocaonde.com.br/events/427316-ras-ital-b-mucuna-ubatuba",
    "status": "confirmado"
   },
   {
@@ -164,6 +153,17 @@
    "tipo": "show",
    "preco": "grátis",
    "fonte": "https://www.netcampos.com/noticias/2026/12/ubafest-tem-shows-gratuitos-em-ubatuba-ate-janeiro-com-sampa-crew-e-festa-da-virada.html",
+   "status": "confirmado"
+  },
+  {
+   "data": "2026-12-24",
+   "hora": "19h",
+   "titulo": "Will Nery",
+   "local": "Coronel Cachaça (Costelaria & Cachaçaria)",
+   "bairro": "",
+   "tipo": "música ao vivo",
+   "preco": "consultar",
+   "fonte": "https://tocaonde.com.br/events/406953-will-nery-coronel-cachaca-ubatuba",
    "status": "confirmado"
   },
   {

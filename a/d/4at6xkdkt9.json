@@ -1,0 +1,24 @@
+{
+ "nome": "Recanto do Teimoso",
+ "regiao": "centro",
+ "near": [
+  "Praia Vermelha",
+  "Praia Grande",
+  "Itaguá"
+ ],
+ "cor": "#1F6F8B",
+ "acento": "#F2B33D",
+ "fotos": [
+  "https://www.kayak.com/rimg/himg/61/c1/09/expedia_group-634774-160951115-092447.jpg",
+  "https://www.kayak.com/rimg/himg/e4/de/cf/expedia_group-634774-3e312363-496895.jpg",
+  "https://www.kayak.com/rimg/himg/48/cb/15/expedia_group-634774-3ba3a57f-484541.jpg",
+  "https://www.kayak.com/rimg/himg/0f/67/e8/expedia_group-634774-197362848-032606.jpg",
+  "https://www.kayak.com/rimg/himg/33/80/fd/expedia_group-634774-7350550c-603065.jpg"
+ ],
+ "catFotos": {
+  "casa": "https://www.kayak.com/rimg/himg/61/c1/09/expedia_group-634774-160951115-092447.jpg"
+ },
+ "endereco": "Av. Franklin de Toledo Piza, 791, Praia do Tenório, Ubatuba/SP",
+ "whatsapp": "5511960309001",
+ "fonteFotos": "https://www.kayak.com/Ubatuba-Hotels-Recanto-do-Teimoso.634774.ksp"
+}

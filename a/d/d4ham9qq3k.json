@@ -9,18 +9,20 @@
  "cor": "#1B6A8A",
  "acento": "#F2C14E",
  "fotos": [
-  "https://naturam.com.br/wp-content/uploads/2024/07/piscina.jpg",
-  "https://images.trvl-media.com/lodging/25000000/24040000/24036800/24036774/5233988a.jpg",
-  "https://naturam.com.br/wp-content/uploads/2024/07/flat-terreo-2-1024x768.jpg",
-  "https://naturam.com.br/wp-content/uploads/2024/07/IMG_5209-1024x768.jpg",
-  "https://naturam.com.br/wp-content/uploads/2024/07/IMG_3154-1024x768.jpg"
+  "https://marencantopousada.com.br/wp-content/uploads/2024/10/marencanto-lazaro-piscina-5.jpg",
+  "https://marencantopousada.com.br/wp-content/uploads/2022/09/marencanto-pousada-2.jpg",
+  "https://marencantopousada.com.br/wp-content/uploads/2024/10/marencanto-lazaro-terraco-1.jpg",
+  "https://marencantopousada.com.br/wp-content/uploads/2024/10/marencanto-lazaro-piscina-2.jpg",
+  "https://marencantopousada.com.br/wp-content/uploads/2024/10/marencanto-lazaro-cafe-13.jpg"
  ],
  "catFotos": {
-  "casa": "https://naturam.com.br/wp-content/uploads/2024/07/piscina.jpg"
+  "casa": "https://marencantopousada.com.br/wp-content/uploads/2024/10/marencanto-lazaro-piscina-5.jpg"
  },
  "lat": -23.50031,
  "lng": -45.1301,
- "endereco": "Av. Marginal Ubatuba-Caraguá, 596, Lázaro, Ubatuba/SP, 11680-000",
+ "endereco": "Avenida Marginal Ubatuba-Caraguatatuba, 596, Praia do Lázaro, Ubatuba/SP",
  "whatsapp": "5512974010514",
- "fonteFotos": "https://naturam.com.br/marencanto-pousada/ ; https://uk.hotels.com/ho770176768/marencanto-pousada-ubatuba-brazil"
+ "fonteFotos": "https://marencantopousada.com.br/",
+ "logoUrl": "https://marencantopousada.com.br/wp-content/uploads/2022/09/cropped-Marencanto-pousada-1-270x270.png",
+ "logoBadge": true
 }

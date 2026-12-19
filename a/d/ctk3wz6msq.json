@@ -1,0 +1,27 @@
+{
+ "nome": "Hospedaria Vitória Mar",
+ "regiao": "sul",
+ "near": [
+  "Enseada",
+  "Praia Dura",
+  "Lázaro"
+ ],
+ "cor": "#1E5AA8",
+ "acento": "#F2A541",
+ "fotos": [
+  "https://ak-d.tripcdn.com/images/0586712000szhvi4e3BDE_R_960_660_R5_D.jpg",
+  "https://ak-d.tripcdn.com/images/0582412000u3tcuqk5914_R_960_660_R5_D.jpg",
+  "https://ak-d.tripcdn.com/images/0584212000u3tl9j2BEBE_R_960_660_R5_D.jpg",
+  "https://ak-d.tripcdn.com/images/0583p12000u3tcup24638_R_960_660_R5_D.jpg",
+  "https://ak-d.tripcdn.com/images/0585q12000u3tcrxxA7EA_R_960_660_R5_D.jpg"
+ ],
+ "catFotos": {
+  "casa": "https://ak-d.tripcdn.com/images/0586712000szhvi4e3BDE_R_960_660_R5_D.jpg"
+ },
+ "lat": -23.48481,
+ "lng": -45.099819,
+ "googleNota": "4,3 com 314",
+ "endereco": "Rua Jacatirão II, 293, Perequê-Mirim, Ubatuba/SP, 11686-490",
+ "whatsapp": "5512996599624",
+ "fonteFotos": "https://sg.trip.com/hotels/ubatuba-hotel-detail-10435227/hospedaria-vitria-mar/"
+}
