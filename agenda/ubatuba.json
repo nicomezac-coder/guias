@@ -1,37 +1,15 @@
 {
- "updated": "19/12/2026 20:10",
+ "updated": "20/12/2026 06:10",
  "items": [
   {
-   "data": "2026-12-19",
-   "hora": "19h",
-   "titulo": "Ubafest: Samba do Banana",
-   "local": "Praça de Eventos João Terra, Av. Iperoig",
-   "bairro": "Centro",
-   "tipo": "samba",
-   "preco": "grátis",
-   "fonte": "https://www.netcampos.com/noticias/2026/12/ubafest-tem-shows-gratuitos-em-ubatuba-ate-janeiro-com-sampa-crew-e-festa-da-virada.html",
-   "status": "confirmado"
-  },
-  {
-   "data": "2026-12-19",
-   "hora": "20h",
-   "titulo": "Grupo Batukada Muleke",
-   "local": "Arts Buteko Gastronomia",
-   "bairro": "",
+   "data": "2026-12-20",
+   "hora": "12h30",
+   "titulo": "Samba do Banana na praia",
+   "local": "Quiosque Bichu do Mar",
+   "bairro": "Perequê-Açu",
    "tipo": "pagode",
    "preco": "consultar",
-   "fonte": "https://tocaonde.com.br/events/425532-grupo-batukada-muleke-arts-buteko-gastronomia-ubatuba",
-   "status": "confirmado"
-  },
-  {
-   "data": "2026-12-19",
-   "hora": "21h",
-   "titulo": "Trio Juazeiro + Baile do Araripe",
-   "local": "Mucunã (R. Cuaquira, 503, Prainha do Matarazzo)",
-   "bairro": "Perequê-Açu",
-   "tipo": "forro",
-   "preco": "R$ 20 (1º lote)",
-   "fonte": "https://tocaonde.com.br/events/370619-trio-juazeiro-mucuna-ubatuba",
+   "fonte": "https://tocaonde.com.br/events/418781-samba-do-banana-bichu-do-mar-ubatuba",
    "status": "confirmado"
   },
   {
@@ -43,6 +21,17 @@
    "tipo": "pagode",
    "preco": "consultar",
    "fonte": "https://tocaonde.com.br/events/428885-partido-baixo-quiosque-da-mimi-ubatuba",
+   "status": "confirmado"
+  },
+  {
+   "data": "2026-12-20",
+   "hora": "14h",
+   "titulo": "Gabi Phavanello",
+   "local": "Bar do Juh",
+   "bairro": "",
+   "tipo": "sertanejo",
+   "preco": "consultar",
+   "fonte": "https://tocaonde.com.br/events/422181-gabi-phavanello-bar-do-juh-ubatuba",
    "status": "confirmado"
   },
   {
@@ -62,9 +51,20 @@
    "titulo": "Ubafest: Sampa Crew",
    "local": "Praça de Eventos João Terra, Av. Iperoig",
    "bairro": "Centro",
-   "tipo": "show",
-   "preco": "grátis",
+   "tipo": "festival",
+   "preco": "Grátis",
    "fonte": "https://www.netcampos.com/noticias/2026/12/ubafest-tem-shows-gratuitos-em-ubatuba-ate-janeiro-com-sampa-crew-e-festa-da-virada.html",
+   "status": "confirmado"
+  },
+  {
+   "data": "2026-12-20",
+   "hora": "20h",
+   "titulo": "Banda Lira Padre Anchieta: concerto de encerramento",
+   "local": "Secretaria de Turismo (Setur)",
+   "bairro": "Centro",
+   "tipo": "concerto",
+   "preco": "consultar",
+   "fonte": "https://litoralempauta.com.br/programacao-de-natal-roberto-carlos-20-12-em-caragua-forro-encantado-11-a-13-12-em-sao-seba-a-voz-da-ilha-13-12-e-sampa-crew-20-12-em-ubatuba-agitam-dezembro/",
    "status": "confirmado"
   },
   {
@@ -79,24 +79,13 @@
    "status": "confirmado"
   },
   {
-   "data": "2026-12-20",
-   "hora": "12h30",
-   "titulo": "Samba do Banana na praia",
-   "local": "Quiosque Bichu do Mar",
-   "bairro": "Perequê-Açu",
-   "tipo": "pagode",
-   "preco": "consultar",
-   "fonte": "https://tocaonde.com.br/events/418781-samba-do-banana-bichu-do-mar-ubatuba",
-   "status": "confirmado"
-  },
-  {
    "data": "2026-12-21",
    "hora": "19h",
    "titulo": "Ubafest: Kafé",
    "local": "Praça de Eventos João Terra, Av. Iperoig",
    "bairro": "Centro",
-   "tipo": "show",
-   "preco": "grátis",
+   "tipo": "festival",
+   "preco": "Grátis",
    "fonte": "https://www.netcampos.com/noticias/2026/12/ubafest-tem-shows-gratuitos-em-ubatuba-ate-janeiro-com-sampa-crew-e-festa-da-virada.html",
    "status": "confirmado"
   },
@@ -117,8 +106,8 @@
    "titulo": "Ubafest: Kauan Brogio",
    "local": "Praça de Eventos João Terra, Av. Iperoig",
    "bairro": "Centro",
-   "tipo": "show",
-   "preco": "grátis",
+   "tipo": "festival",
+   "preco": "Grátis",
    "fonte": "https://www.netcampos.com/noticias/2026/12/ubafest-tem-shows-gratuitos-em-ubatuba-ate-janeiro-com-sampa-crew-e-festa-da-virada.html",
    "status": "confirmado"
   },
@@ -128,8 +117,8 @@
    "titulo": "Ubafest: Cauê Banda",
    "local": "Praça de Eventos João Terra, Av. Iperoig",
    "bairro": "Centro",
-   "tipo": "show",
-   "preco": "grátis",
+   "tipo": "festival",
+   "preco": "Grátis",
    "fonte": "https://www.netcampos.com/noticias/2026/12/ubafest-tem-shows-gratuitos-em-ubatuba-ate-janeiro-com-sampa-crew-e-festa-da-virada.html",
    "status": "confirmado"
   },
@@ -150,8 +139,8 @@
    "titulo": "Ubafest: Banda Complexo B",
    "local": "Praça de Eventos João Terra, Av. Iperoig",
    "bairro": "Centro",
-   "tipo": "show",
-   "preco": "grátis",
+   "tipo": "festival",
+   "preco": "Grátis",
    "fonte": "https://www.netcampos.com/noticias/2026/12/ubafest-tem-shows-gratuitos-em-ubatuba-ate-janeiro-com-sampa-crew-e-festa-da-virada.html",
    "status": "confirmado"
   },
@@ -172,8 +161,8 @@
    "titulo": "Ubafest: República Urbana",
    "local": "Praça de Eventos João Terra, Av. Iperoig",
    "bairro": "Centro",
-   "tipo": "pop rock",
-   "preco": "grátis",
+   "tipo": "festival",
+   "preco": "Grátis",
    "fonte": "https://www.netcampos.com/noticias/2026/12/ubafest-tem-shows-gratuitos-em-ubatuba-ate-janeiro-com-sampa-crew-e-festa-da-virada.html",
    "status": "confirmado"
   },
@@ -183,7 +172,7 @@
    "titulo": "Trio Praiano e Samba da Casca",
    "local": "Mucunã (R. Cuaquira, 503, Prainha do Matarazzo)",
    "bairro": "Perequê-Açu",
-   "tipo": "forro",
+   "tipo": "forró",
    "preco": "consultar",
    "fonte": "https://tocaonde.com.br/events/427319-trio-praiano-mucuna-ubatuba",
    "status": "confirmado"
@@ -194,8 +183,19 @@
    "titulo": "Ubafest: Sandro e Adriano",
    "local": "Praça de Eventos João Terra, Av. Iperoig",
    "bairro": "Centro",
-   "tipo": "show",
-   "preco": "grátis",
+   "tipo": "festival",
+   "preco": "Grátis",
+   "fonte": "https://www.netcampos.com/noticias/2026/12/ubafest-tem-shows-gratuitos-em-ubatuba-ate-janeiro-com-sampa-crew-e-festa-da-virada.html",
+   "status": "confirmado"
+  },
+  {
+   "data": "2026-12-27",
+   "hora": "19h",
+   "titulo": "Ubafest: Resenha em Dobro",
+   "local": "Praça de Eventos João Terra, Av. Iperoig",
+   "bairro": "Centro",
+   "tipo": "festival",
+   "preco": "Grátis",
    "fonte": "https://www.netcampos.com/noticias/2026/12/ubafest-tem-shows-gratuitos-em-ubatuba-ate-janeiro-com-sampa-crew-e-festa-da-virada.html",
    "status": "confirmado"
   }

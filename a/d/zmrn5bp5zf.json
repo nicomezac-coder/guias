@@ -1,0 +1,25 @@
+{
+ "nome": "Manacá Prumirim Suítes",
+ "regiao": "norte",
+ "near": [
+  "Prumirim",
+  "Félix",
+  "Itamambuca"
+ ],
+ "fotos": [
+  "https://images.trvl-media.com/lodging/94000000/93470000/93467400/93467359/394d6ee4.jpg",
+  "https://images.trvl-media.com/lodging/94000000/93470000/93467400/93467359/71c833be.jpg",
+  "https://images.trvl-media.com/lodging/94000000/93470000/93467400/93467359/6f64ff91.jpg",
+  "https://images.trvl-media.com/lodging/94000000/93470000/93467400/93467359/152c6b80.jpg",
+  "https://images.trvl-media.com/lodging/94000000/93470000/93467400/93467359/8c80993a.jpg"
+ ],
+ "catFotos": {
+  "casa": "https://images.trvl-media.com/lodging/94000000/93470000/93467400/93467359/5a89d03f.jpg"
+ },
+ "googleNota": "4,5 Google; 9,2 Hotels.com (52)",
+ "lat": -23.39095,
+ "lng": -44.97666,
+ "endereco": "Vereda Três, 170, Condomínio Prumirim, BR-101, Ubatuba/SP",
+ "whatsapp": "5511955202563",
+ "fonteFotos": "https://sg.hotels.com/ho2991955488/manaca-prumirim-suites-ubatuba-brazil"
+}

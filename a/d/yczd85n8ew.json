@@ -1,0 +1,23 @@
+{
+ "nome": "Pousada Capim Melado",
+ "regiao": "centro",
+ "near": [
+  "Saco da Ribeira",
+  "Lázaro"
+ ],
+ "cor": "#4f7a3a",
+ "acento": "#d9a441",
+ "fotos": [
+  "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/1772/pousada-capim-melado-47.jpg",
+  "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/1772/pousada-capim-melado-46.jpg",
+  "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/1772/pousada-capim-melado-45.jpg",
+  "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/1772/pousada-capim-melado-44.jpg",
+  "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/1772/pousada-capim-melado-43.jpg"
+ ],
+ "catFotos": {
+  "casa": "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/1772/pousada-capim-melado-46.jpg"
+ },
+ "endereco": "Rua 1 A, 9, Saco da Ribeira, Ubatuba/SP, CEP 11685-701",
+ "whatsapp": "5512991973832",
+ "fonteFotos": "https://www.maispousadas.com.br/pousadas-em-ubatuba-sp/pousada-capim-melado.html"
+}

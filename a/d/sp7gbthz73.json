@@ -1,0 +1,23 @@
+{
+ "nome": "Pousada Albatroz",
+ "regiao": "centro",
+ "near": [
+  "Lázaro",
+  "Domingas Dias"
+ ],
+ "cor": "#1f5f8b",
+ "acento": "#f2b544",
+ "fotos": [
+  "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/1366/pousada-albatroz-26.jpg",
+  "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/1366/pousada-albatroz-28.jpg",
+  "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/1366/pousada-albatroz-29.jpg",
+  "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/1366/pousada-albatroz-32.jpg",
+  "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/1366/pousada-albatroz-31.jpg"
+ ],
+ "catFotos": {
+  "casa": "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/1366/pousada-albatroz-28.jpg"
+ },
+ "endereco": "Rua Tapia, 156, Praia do Lázaro, Ubatuba/SP",
+ "whatsapp": "5512996317763",
+ "fonteFotos": "https://www.maispousadas.com.br/pousadas-em-ubatuba-sp/pousada-albatroz.html"
+}

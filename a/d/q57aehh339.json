@@ -1,0 +1,27 @@
+{
+ "nome": "Pousada Ilha Vitória",
+ "regiao": "sul",
+ "near": [
+  "Maranduba",
+  "Sapê",
+  "Lagoinha"
+ ],
+ "cor": "#1f6f8b",
+ "acento": "#f2b84b",
+ "fotos": [
+  "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/4692/pousada-ilha-vitoria-42.jpg",
+  "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/4692/pousada-ilha-vitoria-40.jpg",
+  "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/4692/pousada-ilha-vitoria-39.jpg",
+  "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/4692/pousada-ilha-vitoria-38.jpg",
+  "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/4692/pousada-ilha-vitoria-37.jpg"
+ ],
+ "googleNota": "7,6 (7) Hotels.com",
+ "lat": -23.53616,
+ "lng": -45.23196,
+ "endereco": "Rua Sargento Geraldo Berti, 25, Maranduba, Ubatuba/SP, 11680-000",
+ "whatsapp": "5519983100034",
+ "fonteFotos": "https://www.maispousadas.com.br/pousadas-em-ubatuba-sp/pousada-ilha-vitoria.html",
+ "catFotos": {
+  "casa": "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/4692/pousada-ilha-vitoria-42.jpg"
+ }
+}

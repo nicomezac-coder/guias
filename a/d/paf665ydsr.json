@@ -1,0 +1,22 @@
+{
+ "nome": "Drop House",
+ "regiao": "norte",
+ "near": [
+  "Itamambuca",
+  "Félix"
+ ],
+ "fotos": [
+  "https://q-xx.bstatic.com/xdata/images/hotel/max1280/933084199.jpg?k=aa515c3553bf8c1da492c3e8afb53fe5d080c2eba67e54ba6269a9837a4acb5b&o=&a=328129",
+  "https://a.hwstatic.com/image/upload/f_auto,q_auto,h_240,c_limit,e_sharpen,e_improve,e_vibrance:60/propertyimages/3/333620/cenqw8jrkdmdzltwoaul.jpg",
+  "https://a.hwstatic.com/image/upload/f_auto,q_auto,h_240,c_limit,e_sharpen,e_improve,e_vibrance:60/propertyimages/3/333620/zndcvdk7dx4yqp7vi2nu.jpg",
+  "https://a.hwstatic.com/image/upload/f_auto,q_auto,h_240,c_limit,e_sharpen,e_improve,e_vibrance:60/propertyimages/3/333620/uu0h6atazuuema0gyrrh.jpg",
+  "https://a.hwstatic.com/image/upload/f_auto,q_auto,h_240,c_limit,e_sharpen,e_improve,e_vibrance:60/propertyimages/3/333620/ok5d0olmkooowr8bnjfr.jpg"
+ ],
+ "googleNota": "4,3 (23)",
+ "endereco": "Rua Manoel Soares da Silva, 253, Itamambuca, Ubatuba/SP",
+ "whatsapp": "5512991615016",
+ "fonteFotos": "https://www.hostelworld.com/hostels/p/333620/drop-house/",
+ "catFotos": {
+  "casa": "https://q-xx.bstatic.com/xdata/images/hotel/max1280/933084199.jpg?k=aa515c3553bf8c1da492c3e8afb53fe5d080c2eba67e54ba6269a9837a4acb5b&o=&a=328129"
+ }
+}

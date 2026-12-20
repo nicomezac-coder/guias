@@ -1,0 +1,24 @@
+{
+ "nome": "Residence Picinguaba",
+ "regiao": "norte",
+ "near": [
+  "Picinguaba",
+  "Cambury"
+ ],
+ "fotos": [
+  "https://q-xx.bstatic.com/xdata/images/hotel/max1280x900/623845258.jpg?k=58f2de46c0b364afe29b7015020dfc382d863526bea3f4fd7f85477bf4aff85a&o=&a=2237691",
+  "https://q-xx.bstatic.com/xdata/images/hotel/max1280x900/76940118.jpg?k=0305adba396b453210cef364531a3eaae58d892248cbe00781c7dd7735d6a5fa&o=&a=2237691",
+  "https://q-xx.bstatic.com/xdata/images/hotel/max1280x900/76940062.jpg?k=4ee817c6fcedcca87cd1ecfc95f73565b29d950983cd1a3d84276cee3b14e9d8&o=&a=2237691",
+  "https://q-xx.bstatic.com/xdata/images/hotel/max1280x900/285855903.jpg?k=ebca416a819722a490648e826f50fca625f3ad5adf38e967c64a7203a6e2b710&o=&a=2237691",
+  "https://ak-d.tripcdn.com/images/02274120008ftrbfaA685_R_960_660_R5_D.jpg"
+ ],
+ "catFotos": {
+  "casa": "https://q-xx.bstatic.com/xdata/images/hotel/max1280x900/285855903.jpg?k=ebca416a819722a490648e826f50fca625f3ad5adf38e967c64a7203a6e2b710&o=&a=2237691"
+ },
+ "googleNota": "9,7 Booking (10)",
+ "lat": -23.37724,
+ "lng": -44.83702,
+ "endereco": "Rua D, 6, Vila Picinguaba, Ubatuba/SP",
+ "whatsapp": "5511992666761",
+ "fonteFotos": "https://bedandbreakfast.eu/en/a/dKdiuoYzGPap/residence-picinguaba"
+}

@@ -1,0 +1,23 @@
+{
+ "nome": "Pousada A Cor do Sol",
+ "regiao": "centro",
+ "near": [
+  "Lázaro",
+  "Domingas Dias"
+ ],
+ "cor": "#e07a2e",
+ "acento": "#2a7f8f",
+ "fotos": [
+  "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/5334/pousada-a-cor-do-sol-30.jpg",
+  "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/5334/pousada-a-cor-do-sol-39.jpg",
+  "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/5334/pousada-a-cor-do-sol-37.jpg",
+  "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/5334/pousada-a-cor-do-sol-38.jpg",
+  "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/5334/pousada-a-cor-do-sol-32.jpg"
+ ],
+ "catFotos": {
+  "casa": "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/5334/pousada-a-cor-do-sol-39.jpg"
+ },
+ "endereco": "R. Jaboticabeira, 337, Lázaro, Ubatuba/SP",
+ "whatsapp": "5512997605209",
+ "fonteFotos": "https://www.maispousadas.com.br/pousadas-em-ubatuba-sp/pousada-a-cor-do-sol.html"
+}

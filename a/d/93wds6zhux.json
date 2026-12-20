@@ -18,11 +18,15 @@
  "catFotos": {
   "casa": "https://static.prod.r53.tablethotels.com/media/hotels/slideshow_images_staged/large/1244146.jpg"
  },
- "googleNota": "8,8 (Google, segundo pousadastop.com.br); trip.com 9,2 com 31 avaliações",
+ "googleNota": "4,4 (283)",
  "endereco": "Rua G, 130 - Vila Picinguaba, Ubatuba - SP",
  "whatsapp": "5512991042493",
  "fonteFotos": "https://guide.michelin.com/ar/es/hotels-stays/paraty/pousada-picinguaba-78",
  "review": "https://search.google.com/local/writereview?placeid=ChIJVbH0kJtRzZQRRk3OZQc7wNQ",
  "lat": -23.3807564,
- "lng": -44.8390744
+ "lng": -44.8390744,
+ "logoUrl": "https://media.omnibees.com/BEImages/30286.png",
+ "logoBadge": true,
+ "logoH": 44,
+ "logoFundo": "branco"
 }

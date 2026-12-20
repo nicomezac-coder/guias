@@ -1,0 +1,23 @@
+{
+ "nome": "Pousada Ubatuba do Alto",
+ "regiao": "centro",
+ "near": [
+  "Praia Vermelha",
+  "Centro"
+ ],
+ "cor": "#24507a",
+ "acento": "#e8c27a",
+ "fotos": [
+  "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/6693/pousada-ubatuba-do-alto-41.jpg",
+  "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/6693/pousada-ubatuba-do-alto-40.jpg",
+  "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/6693/pousada-ubatuba-do-alto-39.jpg",
+  "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/6693/pousada-ubatuba-do-alto-38.jpg",
+  "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/6693/pousada-ubatuba-do-alto-37.jpg"
+ ],
+ "catFotos": {
+  "casa": "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/6693/pousada-ubatuba-do-alto-40.jpg"
+ },
+ "endereco": "Rua D, 115, Praia Vermelha, Ubatuba/SP",
+ "whatsapp": "5512996282753",
+ "fonteFotos": "https://www.maispousadas.com.br/pousadas-em-ubatuba-sp/pousada-ubatuba-do-alto.html"
+}

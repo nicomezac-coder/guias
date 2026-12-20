@@ -1,0 +1,24 @@
+{
+ "nome": "Casa do Reinaldo",
+ "regiao": "sul",
+ "near": [
+  "Maranduba",
+  "Sapê",
+  "Lagoinha"
+ ],
+ "cor": "#2a7f62",
+ "acento": "#f0c05a",
+ "fotos": [
+  "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/6815/casa-do-reinaldo-ubatuba-15.jpg",
+  "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/6815/casa-do-reinaldo-ubatuba-7.jpg",
+  "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/6815/casa-do-reinaldo-ubatuba-8.jpg",
+  "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/6815/casa-do-reinaldo-ubatuba-9.jpg",
+  "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/6815/casa-do-reinaldo-ubatuba-2.jpg"
+ ],
+ "endereco": "Rua Soldado José Maria da Silveira Marquês, 750, Maranduba, Ubatuba/SP",
+ "whatsapp": "5512997372610",
+ "fonteFotos": "https://www.maispousadas.com.br/pousadas-em-ubatuba-sp/casa-do-reinaldo.html",
+ "catFotos": {
+  "casa": "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/6815/casa-do-reinaldo-ubatuba-15.jpg"
+ }
+}

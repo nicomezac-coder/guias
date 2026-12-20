@@ -1,0 +1,23 @@
+{
+ "nome": "Pousada Manacás",
+ "regiao": "centro",
+ "near": [
+  "Lázaro",
+  "Domingas Dias"
+ ],
+ "cor": "#8a3f74",
+ "acento": "#f3e6c8",
+ "fotos": [
+  "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/6720/pousada-manacas-03.jpg",
+  "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/6720/pousada-manacas-01.jpg",
+  "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/6720/pousada-manacas-02.jpg",
+  "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/6720/pousada-manacas-04.jpg",
+  "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/6720/pousada-manacas-05.jpg"
+ ],
+ "catFotos": {
+  "casa": "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/6720/pousada-manacas-01.jpg"
+ },
+ "endereco": "Av. Andrelino Miguel, 28, Lázaro, Ubatuba/SP",
+ "whatsapp": "5512991343165",
+ "fonteFotos": "https://www.maispousadas.com.br/pousadas-em-ubatuba-sp/pousada-manacas.html"
+}
