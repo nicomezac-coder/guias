@@ -18,10 +18,11 @@
  "catFotos": {
   "casa": "https://images.elasticrates.com/22/4c/72/ff/224c72ff-187e-4968-a0e4-82c0d877d421/897142759.jpg?aspect_ratio=623:354&width=1246"
  },
- "lat": -23.406288,
- "lng": -45.015162,
- "endereco": "Rua Manoel Lúcio de Abreu, 56, Recanto Itamambuca, Ubatuba/SP, CEP 11680-000",
+ "lat": -23.406524,
+ "lng": -45.015001,
+ "endereco": "R. Manoel Lucio de Abreu, 56 - Recanto Itamambuca, Ubatuba - SP, 11696-416",
  "whatsapp": "5512992033438",
  "fonteFotos": "https://only-apartments.com/d/ubatuba/aldeia-itamambuca-chale-camping-ubatuba-lstDY5QQK",
- "review": "https://search.google.com/local/writereview?placeid=ChIJLfKgar9SzZQRQX8DVwfapZI"
+ "review": "https://search.google.com/local/writereview?placeid=ChIJLfKgar9SzZQRQX8DVwfapZI",
+ "googleNota": "4,9 (167)"
 }

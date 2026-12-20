@@ -1,0 +1,27 @@
+{
+ "nome": "Pousada do Vovozinho",
+ "regiao": "centro",
+ "near": [
+  "Toninhas",
+  "Tenório",
+  "Itaguá"
+ ],
+ "cor": "#2E5E3A",
+ "acento": "#E8B04B",
+ "logoUrl": "https://media.omnibees.com/BEImages/21454.png",
+ "logoBadge": false,
+ "fotos": [
+  "https://media.omnibees.com/Images/12278/Property/1200x630/715579.jpg",
+  "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/6702/pousada-vovozinho-11.jpg",
+  "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/6702/pousada-vovozinho-30.jpg",
+  "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/6702/pousada-vovozinho-29.jpg",
+  "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/6702/pousada-vovozinho-28.jpg"
+ ],
+ "googleNota": "9,3 Kayak (210)",
+ "endereco": "Av. Maria Regina Jacinto de Oliveira, 142, Praia Grande, Ubatuba/SP, 11687-576",
+ "whatsapp": "5512978135419",
+ "fonteFotos": "https://www.maispousadas.com.br/pousadas-em-ubatuba-sp/pousada-vovozinho.html",
+ "catFotos": {
+  "casa": "https://media.omnibees.com/Images/12278/Property/1200x630/715579.jpg"
+ }
+}

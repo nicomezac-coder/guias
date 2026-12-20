@@ -1,0 +1,25 @@
+{
+ "nome": "Chalés Ki Bakana",
+ "regiao": "sul",
+ "near": [
+  "Maranduba",
+  "Sapê",
+  "Praia Dura"
+ ],
+ "cor": "#2E6B4F",
+ "acento": "#F2A541",
+ "fotos": [
+  "https://q-xx.bstatic.com/xdata/images/hotel/max1280x900/103380643.jpg?k=0ae78311a84adc44326e6fc1eb0802696020131521833d3e88dc90499ea834ae&o=&a=2237691",
+  "https://q-xx.bstatic.com/xdata/images/hotel/max1280x900/134076441.jpg?k=6781b1ce37a742d66162bfd4af569605ff8879f02a02ccb469b508eb40692db2&o=&a=2237691",
+  "https://q-xx.bstatic.com/xdata/images/hotel/max1280x900/131913735.jpg?k=231d1baf04743cfe07da6ef7f7a91efd3fe6fdcf297ef1b3b8bf1457464d2246&o=&a=2237691",
+  "https://q-xx.bstatic.com/xdata/images/hotel/max1280x900/154942242.jpg?k=9ae5441fdbdd6e094c020a662458892f5ad8692ae752b2f6d75933eadc7dec9b&o=&a=2237691",
+  "https://q-xx.bstatic.com/xdata/images/hotel/max1280x900/506830043.jpg?k=f91eaf7499b1a4511e1250fc82c44857467ade064950d5403dfe4723bd1fcfd9&o=&a=2237691"
+ ],
+ "googleNota": "9,0 Booking (21)",
+ "endereco": "Rua Maranhão, 122, Praia da Lagoinha, Ubatuba/SP, 11680-000",
+ "whatsapp": "5511958592007",
+ "fonteFotos": "https://www.bedandbreakfast.eu/en/a/i6rG7YRHUHit/chales-ki-bakana",
+ "catFotos": {
+  "casa": "https://q-xx.bstatic.com/xdata/images/hotel/max1280x900/103380643.jpg?k=0ae78311a84adc44326e6fc1eb0802696020131521833d3e88dc90499ea834ae&o=&a=2237691"
+ }
+}

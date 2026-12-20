@@ -1,0 +1,27 @@
+{
+ "nome": "Pousada Tribo do Sol",
+ "regiao": "sul",
+ "near": [
+  "Maranduba",
+  "Sapê",
+  "Praia Dura"
+ ],
+ "cor": "#E07A1F",
+ "acento": "#1F6F8B",
+ "fotos": [
+  "https://images.trvl-media.com/lodging/107000000/106820000/106810600/106810547/845c9157.jpg?impolicy=fcrop&w=1200&h=800",
+  "https://images.trvl-media.com/lodging/107000000/106820000/106810600/106810547/8267979a.jpg?impolicy=resizecrop&rw=1200&ra=fit",
+  "https://images.trvl-media.com/lodging/107000000/106820000/106810600/106810547/c194cb67.jpg?impolicy=resizecrop&rw=1200&ra=fit",
+  "https://images.trvl-media.com/lodging/107000000/106820000/106810600/106810547/dceb42e0.jpg?impolicy=resizecrop&rw=1200&ra=fit",
+  "https://images.trvl-media.com/lodging/107000000/106820000/106810600/106810547/e47bccd2.jpg?impolicy=resizecrop&rw=1200&ra=fit"
+ ],
+ "lat": -23.51855,
+ "lng": -45.20703,
+ "googleNota": "9,6 Hotels.com (18)",
+ "endereco": "Rua dos Crisântemos, 233, Lagoinha, Ubatuba/SP, 11682-434",
+ "whatsapp": "5512996732452",
+ "fonteFotos": "https://id.hotels.com/en/ho3418937504/pousada-tribo-do-sol",
+ "catFotos": {
+  "casa": "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/8001/pousada-tribo-do-sol-01.jpg"
+ }
+}

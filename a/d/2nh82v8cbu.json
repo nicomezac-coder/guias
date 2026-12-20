@@ -1,0 +1,27 @@
+{
+ "nome": "Pousada Torre Del Mar",
+ "regiao": "centro",
+ "near": [
+  "Centro",
+  "Perequê-Açu",
+  "Barra da Lagoa"
+ ],
+ "cor": "#1F4E79",
+ "acento": "#E0A43A",
+ "fotos": [
+  "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/7498/pousada-torre-del-mar-1.jpg",
+  "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/7498/pousada-torre-del-mar-10.jpg",
+  "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/7498/pousada-torre-del-mar-11.jpg",
+  "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/7498/pousada-torre-del-mar-9.jpg",
+  "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/7498/pousada-torre-del-mar-8.jpg"
+ ],
+ "lat": -23.451366,
+ "lng": -45.067644,
+ "googleNota": "4,7 (453)",
+ "endereco": "Av. Milton de Holanda Maia, 210, Itaguá, Ubatuba/SP, 11688-668",
+ "whatsapp": "5512982086761",
+ "fonteFotos": "https://www.maispousadas.com.br/pousadas-em-ubatuba-sp/pousada-torre-del-mar.html",
+ "catFotos": {
+  "casa": "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/7498/pousada-torre-del-mar-1.jpg"
+ }
+}

@@ -7,19 +7,20 @@
   "Saco da Ribeira"
  ],
  "fotos": [
-  "https://h-img1.cloudbeds.com/uploads/218430/20230726_151214~~64e7b80867955.jpg",
-  "https://h-img1.cloudbeds.com/uploads/218430/20230726_160725~~64ee03ede338d.jpg",
-  "https://h-img1.cloudbeds.com/uploads/218430/20230726_151046~~64e7b7c90db04.jpg",
-  "https://h-img2.cloudbeds.com/uploads/218430/20230726_152158~~64ee039aec4c3.jpg",
-  "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/3454/pousada-areia-do-mar-23.jpg"
+  "https://www.pousadaareiaemar.com.br/images/hero-recepcao-mar-wide-1080.jpg",
+  "https://www.pousadaareiaemar.com.br/images/jardim-entardecer-1080.jpg",
+  "https://www.pousadaareiaemar.com.br/images/caminho-portao-entardecer-1080.jpg",
+  "https://www.pousadaareiaemar.com.br/images/suite-3-familia-frente-mar-foto-03-1080.jpg",
+  "https://www.pousadaareiaemar.com.br/images/recepcao-foto-01-1080.jpg"
  ],
  "lat": -23.49316216,
  "lng": -45.08696747,
  "googleNota": "4,6",
  "endereco": "Av. Praia Enseada, 158 - Enseada, Ubatuba - SP, 11686-791",
  "whatsapp": "5512997900060",
- "fonteFotos": "hotels.cloudbeds.com/reservation/C9agxl (Suíte Casal Frente Mar e Suíte Família Frente Mar) + maispousadas.com.br",
+ "fonteFotos": "https://www.pousadaareiaemar.com.br/ e https://www.pousadaareiaemar.com.br/apousada",
  "catFotos": {
-  "casa": "https://h-img1.cloudbeds.com/uploads/218430/20230726_151214~~64e7b80867955.jpg"
- }
+  "casa": "https://www.pousadaareiaemar.com.br/images/fachada-jardim-682.jpg"
+ },
+ "cor": "#0f2e31"
 }

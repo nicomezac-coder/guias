@@ -1,0 +1,24 @@
+{
+ "nome": "Chalés Limeira",
+ "regiao": "centro",
+ "near": [
+  "Toninhas",
+  "Tenório",
+  "Itaguá"
+ ],
+ "cor": "#3D6B35",
+ "acento": "#D98E3A",
+ "fotos": [
+  "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/1209/pousada-chales-limeira-25.jpg",
+  "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/1209/pousada-chales-limeira-26.jpg",
+  "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/1209/pousada-chales-limeira-8.jpg",
+  "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/1209/pousada-chales-limeira-6.jpg",
+  "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/1209/pousada-chales-limeira-24.jpg"
+ ],
+ "endereco": "Rua Geni Sales Nogueira Braga, 286, Praia Grande, Ubatuba/SP",
+ "whatsapp": "5519988309555",
+ "fonteFotos": "https://www.maispousadas.com.br/pousadas-em-ubatuba-sp/pousada-chales-limeira.html",
+ "catFotos": {
+  "casa": "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/1209/pousada-chales-limeira-25.jpg"
+ }
+}

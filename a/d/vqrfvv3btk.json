@@ -1,0 +1,24 @@
+{
+ "nome": "Pousada Moça Bonita",
+ "regiao": "centro",
+ "near": [
+  "Centro",
+  "Perequê-Açu",
+  "Barra da Lagoa"
+ ],
+ "cor": "#C2185B",
+ "acento": "#F4C542",
+ "fotos": [
+  "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/7058/pousada-moca-bonita-5.jpg",
+  "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/7058/pousada-moca-bonita-1.jpg",
+  "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/7058/pousada-moca-bonita-2.jpg",
+  "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/7058/pousada-moca-bonita-3.jpg",
+  "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/7058/pousada-moca-bonita-4.jpg"
+ ],
+ "endereco": "Av. Milton Holanda Maia, 175, Itaguá, Ubatuba/SP",
+ "whatsapp": "5512991766808",
+ "fonteFotos": "https://www.maispousadas.com.br/pousadas-em-ubatuba-sp/pousada-moca-bonita.html",
+ "catFotos": {
+  "casa": "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/7058/pousada-moca-bonita-5.jpg"
+ }
+}

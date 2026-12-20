@@ -1,0 +1,26 @@
+{
+ "nome": "Mambuca Village",
+ "regiao": "norte",
+ "near": [
+  "Praia do Alto",
+  "Félix",
+  "Vermelha do Norte"
+ ],
+ "cor": "#1F5E4A",
+ "acento": "#E8A33D",
+ "fotos": [
+  "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/1439/mambuca-village-1.jpg",
+  "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/1439/mambuca-village-2.jpg",
+  "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/1439/mambuca-village-3.jpg",
+  "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/1439/mambuca-village-4.jpg",
+  "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/1439/mambuca-village-5.jpg"
+ ],
+ "lat": -23.39705,
+ "lng": -45.00766,
+ "endereco": "Rua D, 152, Praia de Itamambuca, Ubatuba/SP, 11696-454",
+ "whatsapp": "5512997756933",
+ "fonteFotos": "https://www.maispousadas.com.br/pousadas-em-ubatuba-sp/mambuca-village.html",
+ "catFotos": {
+  "casa": "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/1439/mambuca-village-1.jpg"
+ }
+}

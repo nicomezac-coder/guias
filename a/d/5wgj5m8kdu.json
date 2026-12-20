@@ -1,0 +1,25 @@
+{
+ "nome": "Pousada Villa Peixes do Mar",
+ "regiao": "centro",
+ "near": [
+  "Toninhas",
+  "Tenório",
+  "Itaguá"
+ ],
+ "cor": "#0E6E8C",
+ "acento": "#F28C38",
+ "fotos": [
+  "https://q-xx.bstatic.com/xdata/images/hotel/max1280x900/214587680.jpg?k=f03857a1eb4afc9f8641247f27f88a9e87f93810cce6d978edfee2b5fa9a0f1a&o=&a=2237691",
+  "https://q-xx.bstatic.com/xdata/images/hotel/max1280x900/214587702.jpg?k=6fc891e620a14d5ed69a4b78afd6f4f3ded10e1f2d8dac584e6a4768eb1c25ed&o=&a=2237691",
+  "https://q-xx.bstatic.com/xdata/images/hotel/max1280x900/215056772.jpg?k=9a37a4b16a7fc1a2e5a7600632ff1cea3b003fc46e3c0bf2fbd5b43dda506f6a&o=&a=2237691",
+  "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/7057/pousada-villa-peixes-do-mar-1.jpg",
+  "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/7057/pousada-villa-peixes-do-mar-2.jpg"
+ ],
+ "googleNota": "9,8 Booking (24) via bedandbreakfast.eu",
+ "endereco": "Rua Praia Grande, 153, Praia Grande, Ubatuba/SP, 11680-000",
+ "whatsapp": "5512988744100",
+ "fonteFotos": "https://www.bedandbreakfast.eu/en/a/aQpgAUZ4BmSm/pousada-villa-peixes-do-mar",
+ "catFotos": {
+  "casa": "https://q-xx.bstatic.com/xdata/images/hotel/max1280x900/214587680.jpg?k=f03857a1eb4afc9f8641247f27f88a9e87f93810cce6d978edfee2b5fa9a0f1a&o=&a=2237691"
+ }
+}
