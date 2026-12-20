@@ -10,7 +10,7 @@
  "acento": "#F5C04A",
  "logoUrl": "https://pousadamoradadapraia.com.br/wp-content/uploads/2021/07/logo-novo-favicon-300x300.png",
  "logoBadge": false,
- "logoH": 110,
+ "logoH": 120,
  "fotos": [
   "https://pousadamoradadapraia.com.br/wp-content/uploads/2024/10/pousada_novo_13.jpg",
   "https://pousadamoradadapraia.com.br/wp-content/uploads/2024/10/pousada_novo_7.jpg",
@@ -26,5 +26,6 @@
  "catFotos": {
   "casa": "https://pousadamoradadapraia.com.br/wp-content/uploads/2024/10/pousada_novo_13.jpg"
  },
- "review": "https://search.google.com/local/writereview?placeid=ChIJBaO_HuRTzZQROLtyJoFfy-k"
+ "review": "https://search.google.com/local/writereview?placeid=ChIJBaO_HuRTzZQROLtyJoFfy-k",
+ "logoClaro": "d/fa35s4psfb-logo-branco.png"
 }
