@@ -1,0 +1,285 @@
+{
+ "wifi": {
+  "ssid": "Wi-Fi da pousada",
+  "pass": "praiagrande2020"
+ },
+ "checkin": [
+  "Check-in · a partir das 14h",
+  "Check-in · desde las 14 h",
+  "Check-in · from 2 pm"
+ ],
+ "checkout": [
+  "Check-out · até 12h",
+  "Check-out · hasta las 12 h",
+  "Check-out · by noon"
+ ],
+ "access": [
+  "Recepção 24h: é só chegar e se apresentar. Estacionamento monitorado por câmeras 24h, com 1 vaga por suíte (entre duas árvores ficam sempre 2 vagas).",
+  "Recepción 24 h. Estacionamiento monitoreado 24 h, 1 plaza por suite.",
+  "24h front desk. CCTV-monitored parking, 1 space per suite."
+ ],
+ "food": {
+  "mode": "open",
+  "house": {
+   "t": [
+    "Café da manhã",
+    "Desayuno",
+    "Breakfast"
+   ],
+   "d": [
+    "Das 7h30 às 10h, self-service, incluso na diária.",
+    "De 7:30 a 10:00, autoservicio, incluido.",
+    "7:30 to 10:00 am, self-service, included."
+   ]
+  }
+ },
+ "rules": [
+  [
+   "Silêncio depois das 22h, pra todo mundo descansar.",
+   "Silencio después de las 22 h.",
+   "Quiet hours after 10 pm."
+  ],
+  [
+   "Caixas de som não são permitidas na pousada (Decreto municipal 4357/2020).",
+   "No se permiten parlantes (Decreto municipal 4357/2020).",
+   "Portable speakers are not allowed (municipal decree 4357/2020)."
+  ],
+  [
+   "Pousada 100% sem fumo, inclusive nas suítes. Se ficar cheiro, é cobrada uma taxa de desodorização.",
+   "Prohibido fumar en toda la posada; si queda olor, se cobra una tasa de limpieza.",
+   "No smoking anywhere; an odor-removal fee applies."
+  ],
+  [
+   "Ao sair da pousada, deixe a chave na recepção. Assim ela não se perde.",
+   "Al salir, deja la llave en recepción.",
+   "Leave your key at the front desk when you go out."
+  ],
+  [
+   "Arrumação diária opcional, das 8h às 15h: vire a placa da porta para o lado verde e deixe a chave na recepção. Não quer? Lado vermelho.",
+   "Limpieza opcional de 8 a 15 h: cartel verde en la puerta. Si no, rojo.",
+   "Optional housekeeping 8 am to 3 pm: green sign out; red if you'd rather not."
+  ],
+  [
+   "Piscina aquecida com cascata: das 10h às 20h, com toalhas da pousada. Passe na ducha antes, crianças sempre com um adulto, e nada de bola, pulos, vidro ou cremes que saem na água.",
+   "Piscina climatizada de 10 a 20 h. Ducha antes, niños con un adulto, sin pelotas, saltos ni vidrio.",
+   "Heated pool 10 am to 8 pm. Shower first, kids with an adult, no balls, jumping or glass."
+  ],
+  [
+   "Salão molhado escorrega: entre secos, por favor.",
+   "El salón mojado resbala.",
+   "The wet lounge floor is slippery."
+  ],
+  [
+   "Tatuagem de henna mancha a roupa de cama: leia o regulamento interno antes.",
+   "La henna mancha la ropa de cama: lee el reglamento.",
+   "Henna stains the linens: please read the house rules first."
+  ],
+  [
+   "As camas têm colchas, não cobertores. Se sentir frio, peça na recepção.",
+   "Las camas tienen colchas, no frazadas.",
+   "Beds have bedspreads, not blankets."
+  ]
+ ],
+ "checklist": [
+  [
+   "Chave entregue na recepção",
+   "Llave en recepción",
+   "Key returned to the front desk"
+  ],
+  [
+   "Vai sair de madrugada? Feche a conta na recepção até as 22h",
+   "¿Sales de madrugada? Cierra la cuenta hasta las 22 h",
+   "Leaving before dawn? Settle the bill by 10 pm"
+  ],
+  [
+   "Ar-condicionado e luzes desligados",
+   "Aire y luces apagados",
+   "AC and lights off"
+  ]
+ ],
+ "partners": [
+  {
+   "n": "Aluguel de praia na recepção",
+   "d": [
+    "Cadeiras, guarda-sol e caixa térmica. Valores na recepção.",
+    "Sillas, sombrilla y conservadora. Precios en recepción.",
+    "Chairs, umbrella and cooler. Prices at the front desk."
+   ]
+  }
+ ],
+ "near": [
+  "Praia Grande",
+  "Tenório",
+  "Toninhas"
+ ],
+ "beachOrder": [
+  "Praia Grande",
+  "Tenório",
+  "Enseada",
+  "Lázaro",
+  "Domingas Dias",
+  "Perequê-Açu"
+ ],
+ "wellnessIntro": [
+  "Terapias com a Atma (Alaya Day Spa), parceira de confiança da Almas Peregrinas: atende na sua suíte ou no espaço dela nas Toninhas, pertinho daqui.",
+  "Terapias con Atma (Alaya Day Spa), socia de confianza: en tu suite o en su espacio en Toninhas.",
+  "Therapies with Atma (Alaya Day Spa), a trusted partner: in your suite or at her space in Toninhas, nearby."
+ ],
+ "wellness": [
+  {
+   "n": "Yoga com a Atma",
+   "by": "almas",
+   "img": "p/atma/yoga.jpg",
+   "ar": "4/5",
+   "pos": "center 35%",
+   "d": [
+    "Aula individual ou em grupo, na praia ou no seu espaço. Mais de 30 anos de prática, instrutora desde 2000.",
+    "Clase individual o grupal, en la playa.",
+    "Private or group class, on the beach. Teaching since 2000."
+   ],
+   "dur": "1h a 1h30",
+   "u": "https://wa.me/5512988552843?text=Oi%20Atma!%20Estou%20na%20Pousada%20Morada%20da%20Praia%20e%20quero%20agendar%20uma%20aula%20de%20yoga"
+  },
+  {
+   "n": "Massagem Yoga Ayurvédica",
+   "by": "almas",
+   "img": "p/atma/massagem.jpg",
+   "d": [
+    "Massagem indiana com óleos e alongamentos do yoga. Solta o corpo depois da praia.",
+    "Masaje indio con aceites y estiramientos.",
+    "Indian oil massage with yoga stretches."
+   ],
+   "dur": "1h a 1h30",
+   "u": "https://wa.me/5512988552843?text=Oi%20Atma!%20Estou%20na%20Pousada%20Morada%20da%20Praia%20e%20quero%20agendar%20uma%20massagem"
+  },
+  {
+   "n": "Massagem com pedras quentes",
+   "by": "almas",
+   "img": "p/atma/pedras.jpg",
+   "d": [
+    "Pedras vulcânicas aquecidas e óleos essenciais. Muito relaxante.",
+    "Piedras volcánicas calientes y aceites.",
+    "Hot volcanic stones and essential oils."
+   ],
+   "dur": "1h30",
+   "u": "https://wa.me/5512988552843?text=Oi%20Atma!%20Estou%20na%20Pousada%20Morada%20da%20Praia%20e%20quero%20agendar%20pedras%20quentes"
+  },
+  {
+   "n": "Reiki, EFT e escalda-pés",
+   "by": "almas",
+   "img": "p/atma/escalda-pes.jpg",
+   "d": [
+    "Também atende com Reiki, EFT, massagem thai, ofurô e escalda-pés. Pergunte pelo combo de meio dia de spa.",
+    "También Reiki, EFT, thai, ofurô.",
+    "Also Reiki, EFT, Thai massage, ofuro."
+   ],
+   "dur": "30 min a 1h30",
+   "u": "https://wa.me/5512988552843?text=Oi%20Atma!%20Estou%20na%20Pousada%20Morada%20da%20Praia%20e%20quero%20saber%20das%20terapias"
+  }
+ ],
+ "eat": [
+  {
+   "tag": [
+    "Na mesma rua",
+    "En la misma calle",
+    "Same street"
+   ],
+   "items": [
+    {
+     "n": "Toka do Mar",
+     "d": [
+      "Rua Eng. João Ortiz, 305 · comida caseira, feijoada sob encomenda · fecha às terças",
+      "Comida casera, cierra los martes",
+      "Home cooking, closed Tuesdays"
+     ],
+     "q": "Toka do Mar Restaurante Ubatuba",
+     "ph": "(12) 99184-8109"
+    }
+   ]
+  },
+  {
+   "tag": [
+    "Pertinho, na orla",
+    "Cerca, en la playa",
+    "Beachfront, nearby"
+   ],
+   "items": [
+    {
+     "n": "Restaurante Praia Grande",
+     "d": [
+      "Av. Atlântica, 294 · peixe e frutos do mar, todo dia das 11h às 23h",
+      "Pescados, todos los días",
+      "Seafood, daily 11 am to 11 pm"
+     ],
+     "q": "Restaurante Praia Grande Ubatuba",
+     "ph": "(12) 99140-2209"
+    },
+    {
+     "n": "Solar de Minas",
+     "d": [
+      "R. Alcatraz, 225 · pizza e comida mineira",
+      "Pizza y comida mineira",
+      "Pizza and Minas food"
+     ],
+     "q": "Solar De Minas Praia Grande Ubatuba",
+     "ph": "(12) 98833-8314"
+    },
+    {
+     "n": "Integrale Padaria",
+     "d": [
+      "Av. Atlântica, 528 · café, pães integrais e lanches · das 7h às 19h",
+      "Panadería y café",
+      "Bakery and café"
+     ],
+     "q": "Integrale Padaria Praia Grande Ubatuba",
+     "ph": "(12) 3836-1836"
+    }
+   ]
+  },
+  {
+   "tag": [
+    "Premiados 2026",
+    "Premiados 2026",
+    "2026 winners"
+   ],
+   "items": [
+    {
+     "n": "Espaço Jundu Gastrobar",
+     "d": [
+      "Praia Grande · Caiçara Contemporâneo, Festival Sabor Caiçara",
+      "Praia Grande",
+      "Praia Grande"
+     ]
+    }
+   ]
+  },
+  {
+   "tag": [
+    "Para o dia a dia",
+    "Para el día a día",
+    "Everyday needs"
+   ],
+   "items": [
+    {
+     "n": "Da Praia Supermercados",
+     "d": [
+      "Av. Atlântica, 678 · com padaria e açougue · das 6h às 21h30",
+      "Supermercado, 6 a 21:30 h",
+      "Supermarket, 6 am to 9:30 pm"
+     ],
+     "q": "Da Praia Supermercados Av Atlantica 678 Ubatuba"
+    },
+    {
+     "n": "Drogaria Farmelhor",
+     "d": [
+      "R. Paul Harris, 40 · das 9h às 20h",
+      "Farmacia, 9 a 20 h",
+      "Pharmacy, 9 am to 8 pm"
+     ],
+     "q": "Drogaria Farmelhor Ubatuba Praia Grande",
+     "ph": "(12) 3835-1539"
+    }
+   ]
+  }
+ ]
+}
