@@ -1,0 +1,30 @@
+{
+ "nome": "Pousada Canto do Dado",
+ "regiao": "norte",
+ "near": [
+  "Itamambuca",
+  "Félix",
+  "Vermelha do Norte"
+ ],
+ "cor": "#8B5A2B",
+ "acento": "#2E7D5B",
+ "logoBadge": "CD",
+ "fotos": [
+  "https://images.trvl-media.com/lodging/79000000/78570000/78565600/78565524/v2/8d43fb46.jpg",
+  "https://images.trvl-media.com/lodging/79000000/78570000/78565600/78565524/v2/273ecdf6.jpg",
+  "https://images.trvl-media.com/lodging/79000000/78570000/78565600/78565524/v2/66ad87ec.jpg",
+  "https://images.trvl-media.com/lodging/79000000/78570000/78565600/78565524/v2/152c6d9c.jpg",
+  "https://images.trvl-media.com/lodging/79000000/78570000/78565600/78565524/v2/f6ee49e5.jpg"
+ ],
+ "catFotos": {
+  "casa": "https://images.trvl-media.com/lodging/79000000/78570000/78565600/78565524/v2/8d43fb46.jpg"
+ },
+ "placeIdPendente": true,
+ "lat": -23.40284,
+ "lng": -45.01532,
+ "googleNota": "10 Hotels.com (8)",
+ "endereco": "Rua dos Jequitibás, 101, Praia de Itamambuca, Ubatuba/SP",
+ "whatsapp": "5511995980123",
+ "fonteFotos": "https://sg.hotels.com/ho2515096768/pousada-canto-do-dado-ubatuba-brazil (pasta extra: maispousadas /imagens/pousadas/sp/ubatuba/4369/pousada-canto-do-dado-NN.jpg)",
+ "logoBusca": "maispousadas, hotels.com, Kayak, busca Instagram/WhatsApp: nenhuma logo nem perfil próprio"
+}

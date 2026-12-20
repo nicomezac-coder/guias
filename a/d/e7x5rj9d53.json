@@ -1,0 +1,27 @@
+{
+ "nome": "Pousada Picimbar",
+ "regiao": "norte",
+ "near": [
+  "Picinguaba",
+  "Almada",
+  "Ubatumirim"
+ ],
+ "cor": "#1F5F7A",
+ "acento": "#E0A458",
+ "logoBadge": "P",
+ "fotos": [
+  "https://ak-d.tripcdn.com/images/220k1e000001fpc2k04A8_R_960_660_R5_D.jpg",
+  "https://cdn.ostrovok.ru/t/640x400/content/65/32/6532f55ca521eb6a6ef95d8ba5a053a39f464437.JPEG",
+  "https://cdn.ostrovok.ru/t/640x400/content/30/f1/30f11f7cc28413a1cba84f694053af9f8777d497.JPEG",
+  "https://cdn.ostrovok.ru/t/640x400/content/81/7c/817c2d0d1a724970bebd0a666032a4eb397a7c21.JPEG",
+  "https://cdn.ostrovok.ru/t/640x400/content/a0/45/a045706ea3708afe88d6458e50270b155f7c37e5.JPEG"
+ ],
+ "catFotos": {
+  "casa": "https://ak-d.tripcdn.com/images/220k1e000001fpc2k04A8_R_960_660_R5_D.jpg"
+ },
+ "placeIdPendente": true,
+ "endereco": "Avenida Beira Mar, 233, Vila Picinguaba, Ubatuba/SP",
+ "whatsapp": "5519999550902",
+ "fonteFotos": "https://ae.trip.com/hotels/ubatuba-hotel-detail-57054868/pousada-picimbar/ ; https://ostrovok.ru/hotel/brazil/ubatuba/mid9190759/picimbar_estadias",
+ "logoBusca": "Trip.com, Ostrovok, Hotels.com, cardapio.menu: sem logo encontrada"
+}

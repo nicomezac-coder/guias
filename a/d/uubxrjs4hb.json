@@ -1,0 +1,27 @@
+{
+ "nome": "Pousada Samurai",
+ "regiao": "centro",
+ "near": [
+  "Perequê-Açu",
+  "Centro",
+  "Itaguá"
+ ],
+ "cor": "#B22A2A",
+ "acento": "#1E1E1E",
+ "fotos": [
+  "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/1647/pousada-samurai1.jpg",
+  "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/1647/pousada-samurai2.jpg",
+  "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/1647/pousada-samurai3.jpg",
+  "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/1647/pousada-samurai4.jpg",
+  "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/1647/pousada-samurai5.jpg"
+ ],
+ "catFotos": {
+  "casa": "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/1647/pousada-samurai1.jpg"
+ },
+ "placeIdPendente": true,
+ "endereco": "Av. Governador Abreu Sodré, 607, Perequê-Açu, Ubatuba/SP, 11680-000",
+ "whatsapp": "5512982365870",
+ "fonteFotos": "https://www.maispousadas.com.br/pousadas-em-ubatuba-sp/pousada-samurai.html",
+ "logoBusca": "Sem logo próprio: maispousadas (só logo do guia), WebSearch nome+Ubatuba sem site/Instagram próprio. Usar monograma.",
+ "googleNota": "10 Mais Pousadas (5)"
+}

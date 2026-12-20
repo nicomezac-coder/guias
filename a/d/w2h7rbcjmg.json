@@ -1,0 +1,27 @@
+{
+ "nome": "Pousada Areias",
+ "regiao": "centro",
+ "near": [
+  "Praia Grande",
+  "Tenório",
+  "Toninhas"
+ ],
+ "cor": "#0E6E8C",
+ "acento": "#F2B544",
+ "fotos": [
+  "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/1437/pousada-areias-12.jpg",
+  "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/1437/pousada-areias-35.jpg",
+  "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/1437/pousada-areias-36.jpg",
+  "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/1437/pousada-areias-34.jpg",
+  "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/1437/pousada-areias-33.jpg"
+ ],
+ "catFotos": {
+  "casa": "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/1437/pousada-areias-12.jpg"
+ },
+ "placeIdPendente": true,
+ "endereco": "Rua Geny Salles Nogueira Braga, 84, Praia Grande, Ubatuba/SP, 11680-000",
+ "whatsapp": "5512997137219",
+ "fonteFotos": "https://www.maispousadas.com.br/pousadas-em-ubatuba-sp/pousada-areias.html",
+ "logoBusca": "Sem logo próprio: maispousadas (só logo do guia), WebSearch nome+Ubatuba sem site/Instagram próprio. Usar monograma.",
+ "googleNota": "10 Mais Pousadas (2)"
+}

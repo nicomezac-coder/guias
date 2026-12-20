@@ -1,0 +1,27 @@
+{
+ "nome": "Pousada Carla Chalés",
+ "regiao": "centro",
+ "near": [
+  "Toninhas",
+  "Enseada",
+  "Praia Grande"
+ ],
+ "cor": "#D9664A",
+ "acento": "#2C7A7B",
+ "fotos": [
+  "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/1023/pousada-carla-chale-27.jpg",
+  "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/1023/pousada-carla-chale-28.jpg",
+  "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/1023/pousada-carla-chale-29.jpg",
+  "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/1023/pousada-carla-chale-30.jpg",
+  "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/1023/pousada-carla-chale-31.jpg"
+ ],
+ "catFotos": {
+  "casa": "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/1023/pousada-carla-chale-27.jpg"
+ },
+ "placeIdPendente": true,
+ "endereco": "Rua Badejo, 91, Toninhas, Ubatuba/SP, 11680-000",
+ "whatsapp": "5512988278013",
+ "fonteFotos": "https://www.maispousadas.com.br/pousadas-em-ubatuba-sp/pousada-carla-chale.html",
+ "logoBusca": "Sem logo próprio: maispousadas (só logo do guia), WebSearch nome+Ubatuba sem site/Instagram próprio. Usar monograma.",
+ "googleNota": "10 Mais Pousadas (4)"
+}

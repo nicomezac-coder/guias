@@ -1,0 +1,27 @@
+{
+ "nome": "Pousada Nativa",
+ "regiao": "centro",
+ "near": [
+  "Praia Grande",
+  "Itaguá",
+  "Tenório"
+ ],
+ "cor": "#2F6B3F",
+ "acento": "#E8A33D",
+ "fotos": [
+  "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/6215/pousada-conjunto-cordeiro-1.jpg",
+  "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/6215/pousada-conjunto-cordeiro-2.jpg",
+  "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/6215/pousada-conjunto-cordeiro-3.jpg",
+  "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/6215/pousada-conjunto-cordeiro-4.jpg",
+  "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/6215/pousada-conjunto-cordeiro-5.jpg"
+ ],
+ "catFotos": {
+  "casa": "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/6215/pousada-conjunto-cordeiro-1.jpg"
+ },
+ "placeIdPendente": true,
+ "endereco": "Rua Monsenhor Lino dos Passos, 87, Praia Grande, Ubatuba/SP, 11680-000",
+ "whatsapp": "5512997985281",
+ "fonteFotos": "https://www.maispousadas.com.br/pousadas-em-ubatuba-sp/pousada-nativa-1.html",
+ "logoBusca": "Sem logo próprio: maispousadas (só logo do guia), WebSearch nome+Ubatuba sem site/Instagram próprio. Usar monograma.",
+ "googleNota": "9,8 Mais Pousadas (2)"
+}

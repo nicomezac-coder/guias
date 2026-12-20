@@ -7,18 +7,22 @@
   "Toninhas"
  ],
  "fotos": [
-  "https://img.cnt.traveloka.com/tvlk/apr-asset/TzEv3ZUmG4-4Dz22hvmO9NUDzw1DGCIdWl4oPtKumOg=/lodging/122000000/121940000/121939100/121939025/a1944066_z.jpg?tr=q-80,c-at_max,w-1280,h-720&_src=imagekit",
-  "https://img.cnt.traveloka.com/tvlk/apr-asset/TzEv3ZUmG4-4Dz22hvmO9NUDzw1DGCIdWl4oPtKumOg=/lodging/122000000/121940000/121939100/121939025/c6dac7fb_z.jpg",
-  "https://img.cnt.traveloka.com/tvlk/apr-asset/TzEv3ZUmG4-4Dz22hvmO9NUDzw1DGCIdWl4oPtKumOg=/lodging/122000000/121940000/121939100/121939025/7be01f81_z.jpg",
-  "https://img.cnt.traveloka.com/tvlk/apr-asset/TzEv3ZUmG4-4Dz22hvmO9NUDzw1DGCIdWl4oPtKumOg=/lodging/122000000/121940000/121939100/121939025/468094b3_z.jpg"
+  "https://images.trvl-media.com/lodging/122000000/121940000/121939100/121939025/v2/b5935d4d.jpg?impolicy=fcrop&w=1200&h=800",
+  "https://images.trvl-media.com/lodging/122000000/121940000/121939100/121939025/v2/eec96254.jpg?impolicy=fcrop&w=1200&h=800",
+  "https://images.trvl-media.com/lodging/122000000/121940000/121939100/121939025/851b089c.jpg?impolicy=fcrop&w=1200&h=800",
+  "https://images.trvl-media.com/lodging/122000000/121940000/121939100/121939025/v2/92eea4ff.jpg?impolicy=fcrop&w=1200&h=800",
+  "https://images.trvl-media.com/lodging/122000000/121940000/121939100/121939025/b6c3b0b3.jpg?impolicy=fcrop&w=1200&h=800",
+  "https://img.cnt.traveloka.com/tvlk/apr-asset/TzEv3ZUmG4-4Dz22hvmO9NUDzw1DGCIdWl4oPtKumOg=/lodging/122000000/121940000/121939100/121939025/a1944066_z.jpg?tr=q-80,c-at_max,w-1280,h-720&_src=imagekit"
  ],
  "catFotos": {
-  "casa": "https://i.travelapi.com/lodging/122000000/121940000/121939100/121939025/a1944066_b.jpg"
+  "casa": "https://images.trvl-media.com/lodging/122000000/121940000/121939100/121939025/v2/b5935d4d.jpg?impolicy=fcrop&w=1200&h=800"
  },
  "endereco": "Av. Leovigildo Dias Vieira, 760, Ubatuba/SP, 11688-600",
  "whatsapp": "5512988831001",
- "fonteFotos": "https://www.traveloka.com/en-ph/hotel/brazil/pousada-do-itagu-9000008070498",
+ "fonteFotos": "https://www.traveloka.com/en-ph/hotel/brazil/pousada-do-itagu-9000008070498 ; https://id.hotels.com/ho3903048800",
  "review": "https://search.google.com/local/writereview?placeid=ChIJM0II1EFTzZQRBh0gOFcc-ls",
  "lat": -23.4527337,
- "lng": -45.0639145
+ "lng": -45.0639145,
+ "logoBusca": "20/12: id.hotels.com (sem logo), busca \"pousadadoitagua.ubatuba instagram\" (perfil não indexado; só OTAs e homônimas Pousada Ubatuba Itaguá / Porto do Itaguá), Antes: Hotels.com, Expedia, Traveloka, Kayak, LateRooms. Pedir logo ao anfitrião.",
+ "googleNota": "8,4 Hotels.com (18)"
 }

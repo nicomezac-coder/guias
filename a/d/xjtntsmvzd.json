@@ -22,5 +22,6 @@
  "lng": -45.055499,
  "googleNota": "4,8 (494 avaliações)",
  "fonteFotos": "https://www.kayak.com/Ubatuba-Hotels-Pousada-do-Tenorio.715413.ksp",
- "review": "https://search.google.com/local/writereview?placeid=ChIJ49SV2pRTzZQR8LJoQxSYBnc"
+ "review": "https://search.google.com/local/writereview?placeid=ChIJ49SV2pRTzZQR8LJoQxSYBnc",
+ "logoBusca": "20/12: pousadadotenorio.com.br/pre-checkin (og:image vazio), busca Omnibees (sem ficha), Cloudbeds/HFP/Letsbook (sem ficha), busca \"logo\" em pousadadotenorio.com.br/tripadvisor.com.br/casamentos.com.br (nada). Antes: site /conteudo/* e /vendas/*, Trip.com, Expedia, hotels.com, Naturam. Próximo passo: abrir o site no navegador e copiar a URL do logo do cabeçalho, ou pedir a Jorge."
 }

@@ -1,0 +1,27 @@
+{
+ "nome": "Pousada da Tina",
+ "regiao": "centro",
+ "near": [
+  "Centro",
+  "Itaguá",
+  "Perequê-Açu"
+ ],
+ "cor": "#1F6F8B",
+ "acento": "#E8A33D",
+ "fotos": [
+  "https://ak-d.tripcdn.com/images/0224312000kxy3x7n47A8_R_960_660_R5_D.jpg",
+  "https://ak-d.tripcdn.com/images/02X4012000bb0kgl6D21D_R_960_660_R5_D.jpg",
+  "https://ak-d.tripcdn.com/images/0225112000kywb98b44F6_R_960_660_R5_D.jpg",
+  "https://ak-d.tripcdn.com/images/0226t12000kywbgt40FC0_R_960_660_R5_D.jpg",
+  "https://ak-d.tripcdn.com/images/0222h12000kxy359n03EA_R_960_660_R5_D.jpg"
+ ],
+ "catFotos": {
+  "casa": "https://ak-d.tripcdn.com/images/0224312000kxy3x7n47A8_R_960_660_R5_D.jpg"
+ },
+ "placeIdPendente": true,
+ "googleNota": "9,4 Hotels.com (68)",
+ "endereco": "R. Jordão Homem da Costa, 717, Centro, Ubatuba - SP",
+ "whatsapp": "5512982645774",
+ "fonteFotos": "https://ae.trip.com/hotels/ubatuba-hotel-detail-85154662/ousada-da-ina/",
+ "logoBusca": "Trip.com (sem logo), Hotels.com, Expedia, WebSearch instagram.com/facebook.com 'pousadadatina ubatuba' (nada), WebSearch geral (só OTAs, sem site oficial)"
+}

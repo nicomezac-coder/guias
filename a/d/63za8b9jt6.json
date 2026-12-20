@@ -21,8 +21,9 @@
  "googleNota": "Kayak 8,5 com 281 avaliações (não é Google)",
  "endereco": "Vereda Sete, 153, Prumirim, Ubatuba - SP, 11697-428",
  "whatsapp": "5512997621822",
- "fonteFotos": "https://www.kayak.com/Ubatuba-Hotels-Refugio-Prumirim.2934607.ksp",
+ "fonteFotos": "https://www.kayak.com/Ubatuba-Hotels-Refugio-Prumirim.2934607.ksp ; https://ae.trip.com/hotels/ubatuba-hotel-detail-120068370/pousada-refugio-prumirim (alternativa de capa)",
  "review": "https://search.google.com/local/writereview?placeid=ChIJKXIrprVZnQARV0o6b35qEIY",
  "lat": -23.3770902,
- "lng": -44.9602932
+ "lng": -44.9602932,
+ "logoBusca": "20/12: campingprumirim.com.br (home e /quem-somos: redirect http/https, não lido), Trip.com 120068370 (sem logo), de.hotels.com/ho3668177760 (sem logo; só toalha com nome nas fotos de quarto), Skyscanner Prumirim Camping & Chalés (só JS). Antes: Kayak, Expedia, LateRooms, ZoomInfo, Tripadvisor. Pedir logo ao anfitrião."
 }

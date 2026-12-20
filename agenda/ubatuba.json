@@ -1,17 +1,6 @@
 {
- "updated": "20/12/2026 17:30",
+ "updated": "20/12/2026 19:40",
  "items": [
-  {
-   "data": "2026-12-20",
-   "hora": "17h",
-   "titulo": "Ras Ital B e Nyabinghi Ises",
-   "local": "Mucunã (R. Cuaquira, 503, Prainha do Matarazzo)",
-   "bairro": "Perequê-Açu",
-   "tipo": "reggae",
-   "preco": "consultar",
-   "fonte": "https://tocaonde.com.br/events/427316-ras-ital-b-mucuna-ubatuba",
-   "status": "confirmado"
-  },
   {
    "data": "2026-12-20",
    "hora": "19h",
@@ -197,6 +186,17 @@
    "tipo": "festival",
    "preco": "Grátis",
    "fonte": "https://www.cbnvale.com.br/ubafest-tem-shows-gratis-e-gastronomia-variada-em-ubatuba/",
+   "status": "confirmado"
+  },
+  {
+   "data": "2026-12-27",
+   "hora": "21h",
+   "titulo": "MC JVila",
+   "local": "Varanda Praia (Av. Armando Barros Pereira, 349/361)",
+   "bairro": "Praia Grande",
+   "tipo": "show",
+   "preco": "consultar",
+   "fonte": "https://tocaonde.com.br/events/323074-mc-jvila-varanda-praia-ubatuba",
    "status": "confirmado"
   }
  ]

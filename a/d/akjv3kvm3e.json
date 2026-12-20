@@ -1,0 +1,30 @@
+{
+ "nome": "Bali House Itamambuca",
+ "regiao": "norte",
+ "near": [
+  "Itamambuca",
+  "Félix",
+  "Vermelha do Norte"
+ ],
+ "cor": "#6B4F2A",
+ "acento": "#2F8F83",
+ "logoBadge": "BH",
+ "fotos": [
+  "https://images.trvl-media.com/lodging/100000000/99300000/99293400/99293308/90db8915.jpg",
+  "https://images.trvl-media.com/lodging/100000000/99300000/99293400/99293308/571c4fa8.jpg",
+  "https://images.trvl-media.com/lodging/100000000/99300000/99293400/99293308/6cd5e989.jpg",
+  "https://images.trvl-media.com/lodging/100000000/99300000/99293400/99293308/55b73c7f.jpg",
+  "https://images.trvl-media.com/lodging/100000000/99300000/99293400/99293308/dcea8861.jpg"
+ ],
+ "catFotos": {
+  "casa": "https://images.trvl-media.com/lodging/100000000/99300000/99293400/99293308/90db8915.jpg"
+ },
+ "placeIdPendente": true,
+ "lat": -23.39507,
+ "lng": -45.00053,
+ "googleNota": "9,6 Trip.com/Hotels.com (7)",
+ "endereco": "Rua 16, 490, Condomínio Itamambuca, Ubatuba/SP",
+ "whatsapp": "5512991275242",
+ "fonteFotos": "https://sg.hotels.com/ho3178385856/praia-de-itamambuca-bali-house-ubatuba-brazil (alternativa: Trip.com ak-d.tripcdn.com 0584y12000tb416f5A969_R_960_660_R5_D.jpg e outras 6)",
+ "logoBusca": "Trip.com, Hotels.com, busca 'Casas da Cil': sem logo nem Instagram"
+}

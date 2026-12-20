@@ -1,0 +1,29 @@
+{
+ "nome": "Recanto Ubaduba",
+ "regiao": "sul",
+ "near": [
+  "Maranduba",
+  "Sapê",
+  "Lagoinha"
+ ],
+ "cor": "#1F5E8C",
+ "acento": "#F2B544",
+ "fotos": [
+  "https://images.trvl-media.com/lodging/124000000/123180000/123172300/123172284/v2/a703cdf2.jpg?impolicy=resizecrop&rw=1200&ra=fit",
+  "https://images.trvl-media.com/lodging/124000000/123180000/123172300/123172284/v2/ae808266.jpg?impolicy=resizecrop&rw=1200&ra=fit",
+  "https://images.trvl-media.com/lodging/124000000/123180000/123172300/123172284/v2/4d1d60dd.jpg?impolicy=resizecrop&rw=1200&ra=fit",
+  "https://images.trvl-media.com/lodging/124000000/123180000/123172300/123172284/v2/1091646f.jpg?impolicy=fcrop&w=1200&h=800",
+  "https://ak-d.tripcdn.com/images/0225h12000qcgbqqy1BB6_R_960_660_R5_D.jpg"
+ ],
+ "catFotos": {
+  "casa": "https://images.trvl-media.com/lodging/124000000/123180000/123172300/123172284/v2/a703cdf2.jpg?impolicy=resizecrop&rw=1200&ra=fit"
+ },
+ "placeIdPendente": true,
+ "lat": -23.54552,
+ "lng": -45.23928,
+ "googleNota": "10 Hotels.com (22)",
+ "endereco": "Avenida do Engenho, 1500, Maranduba, Ubatuba/SP, 11681-220",
+ "whatsapp": "5519997363282",
+ "fonteFotos": "https://uk.hotels.com/ho3942513088\nhttps://www.trip.com/hotels/ubatuba-hotel-detail-132963186/recanto-ubaduba/",
+ "logoBusca": "Trip.com, Hotels.com, busca geral 'Recanto Ubaduba' (só OTAs): sem logo próprio"
+}
