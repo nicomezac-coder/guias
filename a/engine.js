@@ -32,7 +32,7 @@ const T={
  printFail:["Nesta visualização a impressão é bloqueada: use a imagem gerada.","Aquí la impresión está bloqueada: usa la imagen.","Printing is blocked here: use the image."],
  obT:["Como você está viajando?","¿Cómo estás viajando?","How are you travelling?"],
  obP:["Escolha e a gente mostra só o que faz sentido para você.","Elige y te mostramos solo lo que te sirve.","Pick one and we'll show only what fits you."],
- forYou:["Para você","Para ti","For you"],live:["AO VIVO","EN VIVO","LIVE"]
+ forYou:["Para você","Para ti","For you"],live:["ATUALIZADO","ACTUALIZADO","UPDATED"]
 };
 const t=k=>T[k]?L(T[k]):k;
 const ic={
@@ -68,9 +68,9 @@ const PROFILES=[
 /*v11*/if(C.profFirst){const ix=PROFILES.findIndex(x=>x.k===C.profFirst);if(ix>0)PROFILES.unshift(PROFILES.splice(ix,1)[0])}
 const BEACHES=C.beaches||[];
 const CATS=[
- {k:"casa",t:["A Casa","La Casa","The House"],s:["Check-in, regras, check-out","Check-in y reglas","Check-in, rules"]},
+ {k:"casa",t:["Sua Hospedagem","Tu Hospedaje","Your Stay"],s:["Check-in, regras, check-out","Check-in y reglas","Check-in, rules"]},
  {k:"praias",t:["Praias","Playas","Beaches"],s:["Do seu jeito, canto a canto","A tu manera","Your way"]},
- {k:"agenda",t:["Agenda Viva","Agenda en Vivo","Live Agenda"],s:["Samba, música ao vivo, festas","Samba y música en vivo","Samba, live music"],live:1},
+ {k:"agenda",t:["Eventos da Semana","Eventos de la Semana","This Week's Events"],s:["Samba, música e festas","Samba, música y fiestas","Samba, music, parties"],live:1},
  {k:"transito",t:["Trânsito","Tráfico","Traffic"],s:["Tempo real, câmeras, TPA","Tiempo real, cámaras, TPA","Live times, cams, TPA"]},
  {k:"bemestar",t:["Bem-estar","Bienestar","Wellbeing"],s:["Yoga, massagem, terapias","Yoga, masajes, terapias","Yoga, massage, therapies"],need:"wellness"},
  {k:"experiencias",t:["Experiências","Experiencias","Experiences"],s:["Comunidades, trilhas, guias locais","Comunidades, senderos, guías","Communities, trails, guides"],need:"experiences"},
@@ -135,7 +135,7 @@ const V={
   return `<div class="chips" style="--d:${di++}" role="group" aria-label="Perfil">${PROFILES.map(x=>`<button data-prof="${x.k}" aria-pressed="${x.k===p.k}">${esc(L(x.t))}</button>`).join("")}</div>
   <a class="alert rain" style="--d:${di++}" href="https://www.climatempo.com.br/previsao-do-tempo/15-dias/cidade/570/ubatuba-sp" target="_blank" rel="noopener">${I("ext")}<span><b>${L(["Vai chover?","¿Va a llover?","Will it rain?"])}</b> ${L(["Previsão de 15 dias para Ubatuba, com chance de chuva","Pronóstico de 15 días con probabilidad de lluvia","15-day forecast with rain chance"])}</span></a>
   <a class="alert" style="--d:${di++}" href="https://cetesb.sp.gov.br/praias/boletim-semanal/" target="_blank" rel="noopener">${I("ext")}<span>${L(["Antes do banho: balneabilidade da semana (CETESB)","Antes de bañarte: calidad del agua","Before swimming: water quality"])}</span></a>
-  ${p.k==="surf"?surf:""}<div class="bl">${list.map(beachRow).join("")}</div>${p.all?surf:""}${(C.falls&&C.falls.length)?fallsBlock():""}
+  ${p.k==="surf"?surf:""}${(()=>{const nn=C.nearCount||0;if(!nn)return `<div class="bl">${list.map(beachRow).join("")}</div>`;const nearN=BEACHES.slice(0,nn).map(b=>b.n);const a=list.filter(b=>nearN.includes(b.n)),o=list.filter(b=>!nearN.includes(b.n));return `<p class="note" style="--d:${di++};margin:4px 2px 6px;font-weight:600">📍 ${L(["Pertinho de você","Cerca de ti","Near you"])}</p><div class="bl">${a.length?a.map(beachRow).join(""):`<p class="note">${L(["Nenhuma praia próxima com esse perfil. Veja as outras abaixo.","Ninguna cercana con ese perfil.","None nearby for this profile."])}</p>`}</div>${o.length?`<details class="more" style="--d:${di++};margin-top:10px"><summary style="cursor:pointer;padding:12px 14px;border-radius:14px;background:rgba(255,255,255,.7);font-weight:600">${L(["Ver outras praias de Ubatuba","Ver otras playas de Ubatuba","See other Ubatuba beaches"])} (${o.length})</summary><div class="bl" style="margin-top:8px">${o.map(beachRow).join("")}</div></details>`:""}`})()}${p.all?surf:""}${(C.falls&&C.falls.length)?fallsBlock():""}
   ${g(`<h3>${L(["Câmeras das praias ao vivo","Cámaras en vivo","Live beach cams"])}</h3><div class="links">${link("https://www.cxtv.com.br/camera-ao-vivo/ubatuba","CXTV",["Enseada, Toninhas, Praia Grande, Tenório","Varias playas","Several beaches"],"cam")}${link("https://ubacam.com.br/praias/","Ubacam",["Itamambuca, Perequê-Açu e mais","Varias playas","Several beaches"],"cam")}</div>`)}
   <p class="note" style="--d:${di++}"><span style="color:#2ea06e">●</span> ${L(["crianças","niños","kids"])} &nbsp;<span style="color:#f2a541">●</span> ${L(["protegida do vento sul","protegida del viento sur","sheltered from south wind"])} &nbsp;<span style="color:#2868c8">●</span> surf</p>`},
 
