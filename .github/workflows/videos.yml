@@ -2,7 +2,7 @@ name: Gravar vídeos das amostras
 on:
   push:
     branches: [main]
-    paths: ["a/d/*.json", "a/engine.js", "a/index.html", "tools/gravar_videos.py"]
+    paths: ["a/d/*.json"]
   workflow_dispatch:
     inputs:
       codigos:
@@ -33,4 +33,8 @@ jobs:
           git config user.name "Oficina dos Agentes"
           git config user.email "agentes@almasperegrinas.com"
           git add v
-          git diff --cached --quiet || (git commit -m "Vídeos das amostras" && git pull --rebase -q origin main && git push)
+          mkdir -p /tmp/vnew && cp -r v/. /tmp/vnew/
+          git fetch -q origin main && git reset -q --hard origin/main
+          mkdir -p v && cp -r /tmp/vnew/. v/
+          git add v
+          git diff --cached --quiet || (git commit -q -m "Vídeos das amostras" && git push -q origin HEAD:main)

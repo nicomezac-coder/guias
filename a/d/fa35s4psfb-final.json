@@ -1,6 +1,6 @@
 {
  "wifi": {
-  "ssid": "Wi-Fi da pousada",
+  "ssid": "Morada da Praia Hospedes",
   "pass": "praiagrande2020"
  },
  "checkin": [
@@ -14,9 +14,9 @@
   "By noon"
  ],
  "access": [
-  "Recepção 24h: é só chegar e se apresentar. Estacionamento monitorado por câmeras 24h, com 1 vaga por suíte (entre duas árvores ficam sempre 2 vagas).",
-  "Recepción 24 h. Estacionamiento monitoreado 24 h, 1 plaza por suite.",
-  "24h front desk. CCTV-monitored parking, 1 space per suite."
+  "Recepção 24h: é só chegar e se apresentar. Estacionamento monitorado por câmeras 24h, com 1 vaga por suíte (entre duas árvores ficam sempre 2 vagas). Fale com a recepção pelo WhatsApp (12) 99685-5955 ou pelo telefone (12) 3835-3315.",
+  "Recepción 24 h. WhatsApp (12) 99685-5955 o teléfono (12) 3835-3315.",
+  "24h front desk. WhatsApp +55 12 99685-5955 or phone +55 12 3835-3315."
  ],
  "food": {
   "mode": "open",

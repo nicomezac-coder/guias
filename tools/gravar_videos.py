@@ -12,7 +12,7 @@ def pendentes():
         c = os.path.basename(f)[:-5]
         if ONLY and c not in ONLY: continue
         raw = open(f, "rb").read()
-        h = hashlib.sha1(raw + open("a/engine.js", "rb").read()).hexdigest()
+        h = hashlib.sha1(raw).hexdigest()  # só o JSON da amostra: mudar o motor não regrava tudo
         hf = f"v/{c}.hash"
         if not ONLY and os.path.exists(f"v/{c}.mp4") and os.path.exists(hf) and open(hf).read().strip() == h: continue
         try: d = json.loads(raw)
