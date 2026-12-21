@@ -1,39 +1,6 @@
 {
- "updated": "20/12/2026 19:40",
+ "updated": "21/12/2026 05:40",
  "items": [
-  {
-   "data": "2026-12-20",
-   "hora": "19h",
-   "titulo": "Ubafest: Sampa Crew",
-   "local": "Praça de Eventos João Terra, Av. Iperoig",
-   "bairro": "Centro",
-   "tipo": "festival",
-   "preco": "Grátis",
-   "fonte": "https://www.netcampos.com/noticias/2026/12/ubafest-tem-shows-gratuitos-em-ubatuba-ate-janeiro-com-sampa-crew-e-festa-da-virada.html",
-   "status": "confirmado"
-  },
-  {
-   "data": "2026-12-20",
-   "hora": "20h",
-   "titulo": "Banda Lira Padre Anchieta: concerto de encerramento",
-   "local": "Secretaria de Turismo (Setur)",
-   "bairro": "Centro",
-   "tipo": "show",
-   "preco": "consultar",
-   "fonte": "https://litoralempauta.com.br/programacao-de-natal-roberto-carlos-20-12-em-caragua-forro-encantado-11-a-13-12-em-sao-seba-a-voz-da-ilha-13-12-e-sampa-crew-20-12-em-ubatuba-agitam-dezembro/",
-   "status": "confirmado"
-  },
-  {
-   "data": "2026-12-20",
-   "hora": "20h",
-   "titulo": "Gabi Phavanello (sertanejo)",
-   "local": "Arts Buteko Gastronomia",
-   "bairro": "",
-   "tipo": "show",
-   "preco": "consultar",
-   "fonte": "https://tocaonde.com.br/events/425531-gabi-phavanello-arts-buteko-gastronomia-ubatuba",
-   "status": "confirmado"
-  },
   {
    "data": "2026-12-21",
    "hora": "19h",
@@ -52,7 +19,7 @@
    "local": "Velho Gordon",
    "bairro": "",
    "tipo": "samba",
-   "preco": "consultar",
+   "preco": "a confirmar",
    "fonte": "https://tocaonde.com.br/events/420495-elayne-moreira-velho-gordon-ubatuba",
    "status": "confirmado"
   },
@@ -96,7 +63,7 @@
    "local": "Mucunã (R. Cuaquira, 503, Prainha do Matarazzo)",
    "bairro": "Perequê-Açu",
    "tipo": "show",
-   "preco": "consultar",
+   "preco": "a confirmar",
    "fonte": "https://tocaonde.com.br/events/427317-balanceiro-mucuna-ubatuba",
    "status": "confirmado"
   },
@@ -118,7 +85,7 @@
    "local": "Coronel Cachaça (Costelaria & Cachaçaria)",
    "bairro": "",
    "tipo": "show",
-   "preco": "consultar",
+   "preco": "a confirmar",
    "fonte": "https://tocaonde.com.br/events/406953-will-nery-coronel-cachaca-ubatuba",
    "status": "confirmado"
   },
@@ -140,7 +107,7 @@
    "local": "Mucunã (R. Cuaquira, 503, Prainha do Matarazzo)",
    "bairro": "Perequê-Açu",
    "tipo": "forró",
-   "preco": "consultar",
+   "preco": "a confirmar",
    "fonte": "https://tocaonde.com.br/events/427319-trio-praiano-mucuna-ubatuba",
    "status": "confirmado"
   },
@@ -162,7 +129,7 @@
    "local": "Mucunã (R. Cuaquira, 503, Prainha do Matarazzo)",
    "bairro": "Perequê-Açu",
    "tipo": "forró",
-   "preco": "consultar",
+   "preco": "a confirmar",
    "fonte": "https://tocaonde.com.br/events/427320-tairini-mucuna-ubatuba",
    "status": "confirmado"
   },
@@ -173,7 +140,7 @@
    "local": "Mucunã (R. Cuaquira, 503, Prainha do Matarazzo)",
    "bairro": "Perequê-Açu",
    "tipo": "reggae",
-   "preco": "consultar",
+   "preco": "a confirmar",
    "fonte": "https://tocaonde.com.br/events/437739-fishermans-sound-system-mucuna-ubatuba",
    "status": "confirmado"
   },
@@ -195,8 +162,30 @@
    "local": "Varanda Praia (Av. Armando Barros Pereira, 349/361)",
    "bairro": "Praia Grande",
    "tipo": "show",
-   "preco": "consultar",
+   "preco": "a confirmar",
    "fonte": "https://tocaonde.com.br/events/323074-mc-jvila-varanda-praia-ubatuba",
+   "status": "confirmado"
+  },
+  {
+   "data": "2026-12-28",
+   "hora": "19h",
+   "titulo": "Ubafest: DJ Koch e Sebah Vieira",
+   "local": "Praça de Eventos João Terra, Av. Iperoig",
+   "bairro": "Centro",
+   "tipo": "DJ",
+   "preco": "Grátis",
+   "fonte": "https://www.cbnvale.com.br/ubafest-tem-shows-gratis-e-gastronomia-variada-em-ubatuba/",
+   "status": "confirmado"
+  },
+  {
+   "data": "2026-12-28",
+   "hora": "a confirmar",
+   "titulo": "DJ Blakes",
+   "local": "Varanda Praia (Av. Armando Barros Pereira, 349/361)",
+   "bairro": "Praia Grande",
+   "tipo": "DJ",
+   "preco": "a confirmar (convite antecipado)",
+   "fonte": "https://tocaonde.com.br/events/330130-dj-blakes-varanda-praia-ubatuba",
    "status": "confirmado"
   }
  ]

@@ -1,0 +1,22 @@
+{
+ "nome": "Hotel Coquille",
+ "regiao": "centro",
+ "near": [
+  "Praia Grande",
+  "Tenório"
+ ],
+ "fotos": [
+  "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/5496/hotel-coquile-25.jpg",
+  "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/5496/hotel-coquile-45.jpg",
+  "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/5496/hotel-coquile-44.jpg",
+  "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/5496/hotel-coquile-43.jpg",
+  "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/5496/hotel-coquile-42.jpg"
+ ],
+ "endereco": "Rua Guarapirá, 405, Praia Grande, Ubatuba - SP, 11687-530",
+ "whatsapp": "5512991852839",
+ "fonteFotos": "https://www.maispousadas.com.br/pousadas-em-ubatuba-sp/hotel-coquille.html",
+ "placeIdPendente": true,
+ "catFotos": {
+  "casa": "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/5496/hotel-coquile-25.jpg"
+ }
+}

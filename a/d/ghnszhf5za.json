@@ -1,0 +1,26 @@
+{
+ "nome": "Pousada Beija Flor",
+ "regiao": "centro",
+ "near": [
+  "Praia Grande",
+  "Tenório",
+  "Toninhas"
+ ],
+ "fotos": [
+  "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/1664/pousada-beija-flor-ubatuba-11.jpg",
+  "https://q-xx.bstatic.com/xdata/images/hotel/max1280x900/861649879.jpg?k=976c5cab048c05d5c07ee3a0c30b70be8d12eca0d518dc75f67ce5175850e292&o=&a=2237691",
+  "https://q-xx.bstatic.com/xdata/images/hotel/max1280x900/861649884.jpg?k=70862a047cbe33683f7b26b1d099520bc0d8d83332d2835b8869caf6c19779c9&o=&a=2237691",
+  "https://q-xx.bstatic.com/xdata/images/hotel/max1280x900/310070361.jpg?k=5812a4165bf6bf14d63439774f8edd640bd6c52f38a691f556d55b94ac1417fb&o=&a=2237691",
+  "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/1664/pousada-beija-flor-ubatuba-10.jpg"
+ ],
+ "catFotos": {
+  "casa": "https://q-xx.bstatic.com/xdata/images/hotel/max1280x900/458886573.jpg?k=2ca389900617490321675722e7a7a7a7514b9ec586db03974cf27360d4a6fcad&o=&a=2237691"
+ },
+ "googleNota": "9,2 (47 avaliações externas, hotels.com; não é Google)",
+ "endereco": "Av. Wilson Abirachedi, 423, Praia Grande, Ubatuba - SP, 11687-548",
+ "whatsapp": "5512996160146",
+ "fonteFotos": "https://www.bedandbreakfast.eu/en/a/GlaNhC5MIPCO/beija-flor-pousada",
+ "lat": -23.46784,
+ "lng": -45.06892,
+ "placeIdPendente": true
+}

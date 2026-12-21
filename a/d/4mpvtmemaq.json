@@ -1,0 +1,25 @@
+{
+ "nome": "Deck da Villa Pousada",
+ "regiao": "norte",
+ "near": [
+  "Picinguaba",
+  "Fazenda",
+  "Estaleiro do Padre"
+ ],
+ "fotos": [
+  "https://images.trvl-media.com/lodging/37000000/36030000/36022100/36022079/w2880h1620x0y150-fd7b361a.jpg?impolicy=resizecrop&rw=1200&ra=fit",
+  "https://ak-d.tripcdn.com/images/0223f12000bu82kneC638_R_960_660_R5_D.jpg",
+  "https://images.trvl-media.com/lodging/37000000/36030000/36022100/36022079/w2880h1429x0y252-7f591cd2.jpg?impolicy=resizecrop&rw=1200&ra=fit",
+  "https://images.trvl-media.com/lodging/37000000/36030000/36022100/36022079/a178d6bb.jpg?impolicy=fcrop&w=1200&h=800",
+  "https://images.trvl-media.com/lodging/37000000/36030000/36022100/36022079/e5d1dbc6.jpg?impolicy=resizecrop&rw=1200&ra=fit"
+ ],
+ "catFotos": {
+  "casa": "https://images.trvl-media.com/lodging/37000000/36030000/36022100/36022079/w2880h1620x0y150-fd7b361a.jpg?impolicy=resizecrop&rw=1200&ra=fit"
+ },
+ "endereco": "Av. Beira Mar, 151, Picinguaba, Ubatuba - SP, 11680-000",
+ "whatsapp": "5511999644501",
+ "fonteFotos": "https://www.hoteles.com/ho1153706528/deck-da-villa-pousada-ubatuba-brasil/",
+ "lat": -23.37764,
+ "lng": -44.83786,
+ "placeIdPendente": true
+}

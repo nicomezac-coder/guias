@@ -1,0 +1,23 @@
+{
+ "nome": "Ubatuba Prumirim",
+ "regiao": "norte",
+ "near": [
+  "Prumirim",
+  "Félix",
+  "Itamambuca"
+ ],
+ "fotos": [
+  "https://ak-d.tripcdn.com/images/0223u1200097gjopl0692_R_960_660_R5_D.jpg",
+  "https://ak-d.tripcdn.com/images/022321200097gjqfpAAE9_R_960_660_R5_D.jpg",
+  "https://ak-d.tripcdn.com/images/0224i1200097gjokeDC3C_R_960_660_R5_D.jpg",
+  "https://ak-d.tripcdn.com/images/022721200097gjmqd4766_R_960_660_R5_D.jpg",
+  "https://ak-d.tripcdn.com/images/0221m1200097gjpnrA951_R_960_660_R5_D.jpg"
+ ],
+ "catFotos": {
+  "casa": "https://ak-d.tripcdn.com/images/0223u1200097gjopl0692_R_960_660_R5_D.jpg"
+ },
+ "endereco": "BR-101 km 30, Prumirim, Ubatuba/SP",
+ "whatsapp": "5512996067109",
+ "fonteFotos": "https://www.trip.com/hotels/ubatuba-hotel-detail-9463280/ubatuba-prumirim/",
+ "placeIdPendente": true
+}

@@ -1,0 +1,25 @@
+{
+ "nome": "Pousada Villa Tupi",
+ "regiao": "sul",
+ "near": [
+  "Lagoinha",
+  "Maranduba",
+  "Sapê"
+ ],
+ "logoBadge": "VT",
+ "fotos": [
+  "https://images.trvl-media.com/lodging/113000000/112970000/112966500/112966498/v2/5130ee72.jpg?impolicy=resizecrop&rw=1200&ra=fit",
+  "https://images.trvl-media.com/lodging/113000000/112970000/112966500/112966498/e2f88830.jpg?impolicy=resizecrop&rw=1200&ra=fit",
+  "https://images.trvl-media.com/lodging/113000000/112970000/112966500/112966498/v2/95112385.jpg?impolicy=resizecrop&rw=1200&ra=fit",
+  "https://images.trvl-media.com/lodging/113000000/112970000/112966500/112966498/v2/5c30cb2d.jpg?impolicy=resizecrop&rw=1200&ra=fit"
+ ],
+ "catFotos": {
+  "casa": "https://images.trvl-media.com/lodging/113000000/112970000/112966500/112966498/v2/95112385.jpg?impolicy=resizecrop&rw=1200&ra=fit"
+ },
+ "endereco": "R. Colonial, 722, Lagoinha, Ubatuba/SP, 11682-478",
+ "whatsapp": "5512997645816",
+ "fonteFotos": "https://sg.hotels.com/ho3615927936/pousada-villa-tupi-ubatuba",
+ "lat": -23.51757,
+ "lng": -45.1998,
+ "placeIdPendente": true
+}

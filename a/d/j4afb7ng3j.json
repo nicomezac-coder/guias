@@ -1,0 +1,24 @@
+{
+ "nome": "Reserve Maranduba",
+ "regiao": "sul",
+ "near": [
+  "Maranduba",
+  "Lagoinha",
+  "Sapê"
+ ],
+ "logoBadge": "RM",
+ "fotos": [
+  "https://ak-d.tripcdn.com/images/0223k12000us57jat485E_R_960_660_R5_D.jpg",
+  "https://ak-d.tripcdn.com/images/0224x12000us57hw530F9_R_960_660_R5_D.jpg",
+  "https://ak-d.tripcdn.com/images/0220712000us57i2wD854_R_960_660_R5_D.jpg",
+  "https://ak-d.tripcdn.com/images/0226c12000us57iaj7258_R_960_660_R5_D.jpg",
+  "https://ak-d.tripcdn.com/images/0221x12000us57i2iD843_R_960_660_R5_D.jpg"
+ ],
+ "endereco": "R. Doze, 77, Maranduba, Ubatuba/SP",
+ "whatsapp": "5537991530516",
+ "fonteFotos": "https://www.trip.com/hotels/ubatuba-hotel-detail-135014741/reserve-maranduba/",
+ "placeIdPendente": true,
+ "catFotos": {
+  "casa": "https://ak-d.tripcdn.com/images/0223k12000us57jat485E_R_960_660_R5_D.jpg"
+ }
+}

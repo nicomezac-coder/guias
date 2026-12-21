@@ -1,0 +1,24 @@
+{
+ "nome": "Pousada Conjunto Cordeiro",
+ "regiao": "centro",
+ "near": [
+  "Praia Grande",
+  "Toninhas",
+  "Tenório"
+ ],
+ "fotos": [
+  "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/7913/pousada-conjunto-cordeiro-01.jpg",
+  "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/7913/pousada-conjunto-cordeiro-02.jpg",
+  "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/7913/pousada-conjunto-cordeiro-03.jpg",
+  "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/7913/pousada-conjunto-cordeiro-04.jpg",
+  "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/7913/pousada-conjunto-cordeiro-05.jpg",
+  "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/7913/pousada-conjunto-cordeiro-06.jpg"
+ ],
+ "catFotos": {
+  "casa": "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/7913/pousada-conjunto-cordeiro-01.jpg"
+ },
+ "endereco": "Rua José de Barros Morgado, 100, Praia Grande, Ubatuba - SP, 11680-000",
+ "whatsapp": "5512997881628",
+ "fonteFotos": "https://www.maispousadas.com.br/pousadas-em-ubatuba-sp/pousada-conjunto-cordeiro.html",
+ "placeIdPendente": true
+}
