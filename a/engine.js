@@ -250,7 +250,7 @@ $("#gmaps").href=C.mapsUrl||`https://www.google.com/maps/dir/?api=1&destination=
 $("#wa").onclick=()=>{const msg=encodeURIComponent(L(["Olá! Estou hospedado(a) na "+C.name+" e preciso de ajuda.","¡Hola! Estoy en "+C.name+" y necesito ayuda.","Hi! I'm staying at "+C.name+" and need help."]));if(C.whatsapp&&!sample)window.open(`https://wa.me/${C.whatsapp}?text=${msg}`,"_blank");else toast(t("demoWa"))};
 
 function drawQR(){const u=$("#plUrl").value||location.href;$("#qr").innerHTML="";try{new QRCode($("#qr"),{text:u,width:360,height:360,colorDark:"#1a120c",colorLight:"#ffffff",correctLevel:QRCode.CorrectLevel.M})}catch(err){$("#qr").textContent="QR"}}
-$("#openPlate").onclick=()=>{$("#plName").textContent=C.name;$("#plLogo").src=C.logo||"";if(!$("#plUrl").value)$("#plUrl").value=C.guideUrl||location.href.split("#")[0];drawQR();$("#pngOut").innerHTML="";$("#plateModal").classList.add("on")};
+$("#openPlate").onclick=()=>{$("#plName").textContent=C.name;$("#plLogo").src=C.logo||"";if(!$("#plUrl").value)$("#plUrl").value=C.guideUrl||(location.origin+location.pathname);drawQR();$("#pngOut").innerHTML="";$("#plateModal").classList.add("on")};
 $("#plUrl").addEventListener("change",drawQR);
 $("#closePlate").onclick=()=>$("#plateModal").classList.remove("on");
 $("#doPrint").onclick=()=>{let f=true;try{f=window.self!==window.top}catch(e){}try{window.print()}catch(e){f=true}if(f)setTimeout(()=>toast(t("printFail")),400)};

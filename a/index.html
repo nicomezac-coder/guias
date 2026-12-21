@@ -325,7 +325,7 @@ svg.i{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2;stroke
  if(FINAL){const ord=F.beachOrder;delete F.beachOrder;if(F.catPhotos){C.catPhotos={...(C.catPhotos||{}),...F.catPhotos};delete F.catPhotos}Object.assign(C,F);C.note=F.note||["Guia do hóspede · "+name,"Guía del huésped · "+name,"Guest guide · "+name];
   if(ord){const san=x=>({...x,d:(x.d||[]).map(t=>t.split(" · ").filter(q=>!/\d|trilha|sendero|trail|a pé|a pie|on foot|carro|auto|drive|vizinh|vecin|next door|ao norte|ao sul|al norte|al sur|north|south|caminho|camino|way to/i.test(q)).join(" · "))});const all=[...window.BEACHES_ITAGUA,...window.BEACHES_NORTE].map(san).filter((b,i,a)=>a.findIndex(x=>x.n===b.n)===i);const nearL=ord.map(n=>all.find(b=>b.n===n)).filter(Boolean);C.beaches=[...nearL,...all.filter(b=>!ord.includes(b.n))];C.nearCount=nearL.length}}
  window.GUIDE_CONFIG=C;document.title=name+" · Guia do hóspede";
- const s=document.createElement("script");s.src="engine.js?v=15";document.body.appendChild(s);
+ const s=document.createElement("script");s.src="engine.js?v=16";document.body.appendChild(s);
 })();
 </script>
 </body>
