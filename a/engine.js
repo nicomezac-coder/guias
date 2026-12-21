@@ -89,12 +89,12 @@ const profObj=()=>PROFILES.find(p=>p.k===prof)||PROFILES[5];
 const G=(h,d)=>`<div class="card glass" style="--d:${d||0}">${h}</div>`;
 let di=0;const g=h=>G(h,di++);
 
-const bookMsg=x=>encodeURIComponent(L(["Olá! Estou hospedado(a) na "+C.name+" e quero reservar: "+x.n,"¡Hola! Estoy en "+C.name+" y quiero reservar: "+x.n,"Hi! I'm staying at "+C.name+" and would like to book: "+x.n]));
+const bookMsg=x=>x.msg?encodeURIComponent(L(x.msg).replace("{casa}",C.name)):encodeURIComponent(L(["Olá! Estou hospedado(a) na "+C.name+" e quero reservar: "+x.n,"¡Hola! Estoy en "+C.name+" y quiero reservar: "+x.n,"Hi! I'm staying at "+C.name+" and would like to book: "+x.n]));
 function offer(x){
   const who=x.by==="casa"?`<span class="tag official">${L(["Da casa","De la casa","In-house"])}</span>`:x.by==="almas"?`<span class="tag official">${L(["Parceiro recomendado","Socio recomendado","Recommended partner"])}</span>`:x.by==="tbc"?`<span class="tag tbc">${L(["Base comunitária","Base comunitaria","Community-based"])}</span>`:"";
   const meta=[x.dur,x.price].filter(Boolean).map(esc).join(" · ");
   const wa=x.wa||C.whatsapp;
-  return g(`${x.img?`<img src="${esc(x.img)}" alt="" loading="lazy" style="width:100%;aspect-ratio:${x.ar||"4/3"};object-fit:cover;object-position:${x.pos||"center"};border-radius:14px;margin:0 0 12px;display:block">`:""}${who}<h3>${esc(x.n)}</h3><p>${esc(L(x.d))}</p>${meta?`<p class="note" style="margin:0 0 10px">${meta}</p>`:""}<div class="bact"><a href="#" data-book="${esc(wa||"")}" data-msg="${bookMsg(x)}">${L(["Reservar pelo WhatsApp","Reservar por WhatsApp","Book on WhatsApp"])}</a>${x.map?`<a class="alt" href="${esc(maps(x.map))}" target="_blank" rel="noopener">${L(["Mapa","Mapa","Map"])}</a>`:""}${x.u?`<a class="alt" href="${esc(x.u)}" target="_blank" rel="noopener">${L(["Saiba mais","Más info","More"])}</a>`:""}</div>`);
+  return g(`${x.img?`<img src="${esc(x.img)}" alt="" loading="lazy" style="width:100%;aspect-ratio:${x.ar||"4/3"};object-fit:cover;object-position:${x.pos||"center"};border-radius:14px;margin:0 0 12px;display:block">`:""}${who}<h3>${esc(x.n)}</h3>${x.ind?`<p class="note" style="margin:-2px 0 8px">✦ ${esc(L(x.ind))}</p>`:""}<p>${esc(L(x.d))}</p>${meta?`<p class="note" style="margin:0 0 10px">${meta}</p>`:""}<div class="bact"><a href="#" data-book="${esc(wa||"")}" data-msg="${bookMsg(x)}">${L(["Reservar pelo WhatsApp","Reservar por WhatsApp","Book on WhatsApp"])}</a>${x.map?`<a class="alt" href="${esc(maps(x.map))}" target="_blank" rel="noopener">${L(["Mapa","Mapa","Map"])}</a>`:""}${x.u?`<a class="alt" href="${esc(x.u)}" target="_blank" rel="noopener">${L(["Saiba mais","Más info","More"])}</a>`:""}</div>`);
 }
 function beachRow(b,i){
   const dots=[b.tags.includes("familia")?"#2ea06e":"",b.sul?"#f2a541":"",b.tags.includes("surf")?"#2868c8":""].filter(Boolean).map(c=>`<i style="background:${c}"></i>`).join("");
