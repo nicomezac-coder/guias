@@ -25,5 +25,6 @@
  "fonteFotos": "https://naturam.com.br/chales-crismar/",
  "review": "https://search.google.com/local/writereview?placeid=ChIJb5fXRahezZQRpnowUs12CMw",
  "logoUrl": "https://chalescrismar.com.br/assets/images/logo-site-412x191.png",
- "logoBadge": true
+ "logoBadge": false,
+ "logoH": 96
 }

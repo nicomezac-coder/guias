@@ -23,7 +23,8 @@ svg.i{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2;stroke
 .glass{background:var(--glass);-webkit-backdrop-filter:blur(18px) saturate(1.4);backdrop-filter:blur(18px) saturate(1.4);border:1px solid rgba(255,255,255,.55);box-shadow:0 18px 40px -18px rgba(30,15,5,.35),inset 0 1px 0 rgba(255,255,255,.7)}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
-<style>.logobadge .hlogo{background:rgba(255,255,255,.94);padding:10px 14px;border-radius:18px;height:auto!important;max-height:84px;max-width:210px;object-fit:contain;box-shadow:0 10px 30px -10px rgba(0,0,0,.5)}</style>
+<style>.logofrost .hlogo{background:rgba(255,255,255,.16);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);padding:10px 14px;border-radius:18px;height:auto!important;max-height:84px;max-width:210px;object-fit:contain}
+.logobadge .hlogo{background:rgba(255,255,255,.94);padding:10px 14px;border-radius:18px;height:auto!important;max-height:84px;max-width:210px;object-fit:contain;box-shadow:0 10px 30px -10px rgba(0,0,0,.5)}</style>
 <style>.cat>video{position:absolute!important;inset:0;width:100%;height:100%;object-fit:cover;z-index:0}</style>
 </head>
 <body class="sample">
@@ -291,7 +292,15 @@ svg.i{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2;stroke
  const name=d.nome||q.get("n")||"Sua hospedagem";
  let lg=d.logoClaro||d.logoUrl||"";
  if(lg){lg=await new Promise(ok=>{const im=new Image();const t=setTimeout(()=>ok(""),3500);im.onload=()=>{clearTimeout(t);ok(lg)};im.onerror=()=>{clearTimeout(t);ok("")};im.src=lg})}
- if(lg&&d.logoBadge!==false&&!d.logoClaro&&!/white|branc/i.test(lg))document.body.classList.add("logobadge");
+ if(lg&&d.logoBadge!==false&&!d.logoClaro&&!/white|branc/i.test(lg)){
+  const info=await new Promise(ok=>{const im=new Image();im.crossOrigin="anonymous";const t=setTimeout(()=>ok(null),2500);im.onload=()=>{clearTimeout(t);try{const w=Math.min(240,im.naturalWidth),h=Math.max(1,Math.round(im.naturalHeight*w/im.naturalWidth));const cv=document.createElement("canvas");cv.width=w;cv.height=h;const g=cv.getContext("2d");g.drawImage(im,0,0,w,h);const D=g.getImageData(0,0,w,h),P=D.data;let sl=0,n=0,tr=0;for(let i=0;i<P.length;i+=4){if(P[i+3]<40){tr++;continue}sl+=.299*P[i]+.587*P[i+1]+.114*P[i+2];n++}
+   const transp=tr/(P.length/4)>.08,light=n?sl/n>165:true;let white=null;
+   if(transp&&!light){for(let i=0;i<P.length;i+=4){if(P[i+3]<40)continue;const mx=Math.max(P[i],P[i+1],P[i+2]),mn=Math.min(P[i],P[i+1],P[i+2]);if(mx-mn<90||mx<120){P[i]=P[i+1]=P[i+2]=255}}g.putImageData(D,0,0);white=cv.toDataURL("image/png")}
+   ok({transp,light,white})}catch(e){ok(null)}};im.onerror=()=>{clearTimeout(t);ok(null)};im.src=lg});
+  if(!info)document.body.classList.add("logofrost");
+  else if(!info.transp)document.body.classList.add("logobadge");
+  else if(info.white)lg=info.white;
+ }
  const reg=d.regiao||q.get("r")||"centro";
  const T=JSON.parse(JSON.stringify(reg==="norte"?window.TPL_NORTE:window.TPL_CENTRO,(k,v)=>v));
  const C=Object.assign(T,{
