@@ -9,21 +9,23 @@
  "cor": "#1F5E6E",
  "acento": "#E0A84F",
  "fotos": [
-  "https://naturam.com.br/wp-content/uploads/2017/10/pousada-enseada-dos-buzios-praia-da-enseada-ubatuba-destacada.jpg",
-  "https://naturam.com.br/wp-content/uploads/2017/10/pousada-enseada-dos-buzios-praia-da-enseada-ubatuba-1.jpg",
-  "https://naturam.com.br/wp-content/uploads/2017/10/pousada-enseada-dos-buzios-praia-da-enseada-ubatuba-2.jpg",
-  "https://naturam.com.br/wp-content/uploads/2017/10/pousada-enseada-dos-buzios-praia-da-enseada-ubatuba-3.jpg",
-  "https://naturam.com.br/wp-content/uploads/2017/10/pousada-enseada-dos-buzios-praia-da-enseada-ubatuba-4.jpg"
+  "https://enseadadosbuzios.com.br/wp-content/uploads/2019/12/pousada-enseada-dos-buzios-ubatuba-fachada.jpg",
+  "https://enseadadosbuzios.com.br/wp-content/uploads/2017/12/Pousada-Enseada-dos-Buzios-Praia-da-Enseada-Ubatuba-Area-comum-7.jpg",
+  "https://enseadadosbuzios.com.br/wp-content/uploads/2025/12/quarto-pousada-enseada-dos-buzios-ubatuba-1-1.jpg",
+  "https://enseadadosbuzios.com.br/wp-content/uploads/2025/12/07.jpg",
+  "https://enseadadosbuzios.com.br/wp-content/uploads/2025/12/cafe-1.jpg"
  ],
  "catFotos": {
-  "casa": "https://naturam.com.br/wp-content/uploads/2017/10/pousada-enseada-dos-buzios-praia-da-enseada-ubatuba-destacada.jpg"
+  "casa": "https://enseadadosbuzios.com.br/wp-content/uploads/2019/12/pousada-enseada-dos-buzios-ubatuba-fachada.jpg"
  },
  "googleNota": "9,7 com 130 avaliações (Kayak, não Google)",
- "endereco": "Rua Manoel Elias, 159, Praia da Enseada, Ubatuba/SP, 11680-000",
+ "endereco": "Rua Manoel Elias, 159, Praia da Enseada, Ubatuba/SP",
  "whatsapp": "5512996121089",
- "fonteFotos": "https://naturam.com.br/pousada-enseada-dos-buzios/",
+ "fonteFotos": "https://enseadadosbuzios.com.br/galeria/",
  "review": "https://search.google.com/local/writereview?placeid=ChIJM2chZDRRzZQRav4qbYDNdwo",
  "lat": -23.4903985,
  "lng": -45.0972147,
- "logoBusca": "Rodadas anteriores: naturam, Kayak, Hotels.com, Expedia, Tripadvisor, Facebook/Instagram (robots). 19/12: achada página antiga própria http://www.ubatuba.com.br/buzios/galeria.htm (título '*** Pousada Enseada dos Búzios ***', site antigo hospedado no portal ubatuba.com.br), mas WebFetch falhou (client_error) e curl não testado/bloqueado; home ubatuba.com.br não linka mais. Buscas em trip.com, wanderlog, maispousadas, benditoguia: nada da pousada. Pedir logo ao anfitrião na negociação (o mais rápido). | 19/12 19h40 (agentes): ubatuba.com.br/buzios/galeria.htm reaparece na busca (allowed_domains ubatuba.com.br), mas WebFetch dá client_error de novo e curl é barrado pelo proxy; busca em instagram/facebook só devolve os perfis já conhecidos. Única saída: pedir logo no WhatsApp ou abrir a galeria antiga num navegador real."
+ "logoBusca": "Rodadas anteriores: naturam, Kayak, Hotels.com, Expedia, Tripadvisor, Facebook/Instagram (robots). 19/12: achada página antiga própria http://www.ubatuba.com.br/buzios/galeria.htm (título '*** Pousada Enseada dos Búzios ***', site antigo hospedado no portal ubatuba.com.br), mas WebFetch falhou (client_error) e curl não testado/bloqueado; home ubatuba.com.br não linka mais. Buscas em trip.com, wanderlog, maispousadas, benditoguia: nada da pousada. Pedir logo ao anfitrião na negociação (o mais rápido). | 19/12 19h40 (agentes): ubatuba.com.br/buzios/galeria.htm reaparece na busca (allowed_domains ubatuba.com.br), mas WebFetch dá client_error de novo e curl é barrado pelo proxy; busca em instagram/facebook só devolve os perfis já conhecidos. Única saída: pedir logo no WhatsApp ou abrir a galeria antiga num navegador real.",
+ "logoUrl": "https://enseadadosbuzios.com.br/wp-content/uploads/2017/12/Logo-Enseada-dos-Buzios-130.png",
+ "logoClaro": "https://enseadadosbuzios.com.br/wp-content/uploads/2017/12/Logo-Enseada-dos-Buzios-branco-130.png"
 }

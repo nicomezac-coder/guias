@@ -8,6 +8,19 @@
  ],
  "whatsapp": "5512988764891",
  "review": "https://search.google.com/local/writereview?placeid=ChIJi_P6AQBRzZQRi3JLPoTdjME",
- "lat": -23.4907188,
- "lng": -45.0896842
+ "lat": -23.4903965,
+ "lng": -45.08946609,
+ "logoUrl": "https://h-img3.cloudbeds.com/uploads/307801/logo_pousada_nev_enseada_gallery~~6aa4166f7a0f9.png",
+ "fotos": [
+  "https://h-img2.cloudbeds.com/uploads/307801/whatsapp_image_2023-10-31_at_11.54.47~~65414fb3145c7.jpeg",
+  "https://h-img3.cloudbeds.com/uploads/307801/lateral~~6578b21a30f47.jpg",
+  "https://h-img2.cloudbeds.com/uploads/307801/01_restaurante~~6ad289ac77dc3.jpg",
+  "https://h-img1.cloudbeds.com/uploads/307801/mquarto~~67e6b27ad5be3.jpeg",
+  "https://h-img2.cloudbeds.com/uploads/307801/praia~~6578b21a61724.jpg"
+ ],
+ "catFotos": {
+  "casa": "https://h-img2.cloudbeds.com/uploads/307801/whatsapp_image_2023-10-31_at_11.54.47~~65414fb3145c7.jpeg"
+ },
+ "endereco": "R. João Vitório, 199, Enseada, Ubatuba/SP",
+ "fonteFotos": "https://hotels.cloudbeds.com/en/reservation/VpMgqS"
 }

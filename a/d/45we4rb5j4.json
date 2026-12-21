@@ -1,0 +1,24 @@
+{
+ "nome": "Pousada Mar Suites",
+ "regiao": "centro",
+ "near": [
+  "Praia Grande",
+  "Itaguá",
+  "Tenório"
+ ],
+ "fotos": [
+  "https://images.trvl-media.com/lodging/105000000/104030000/104023500/104023414/w1290h903x0y0-b2e46328.jpg?impolicy=resizecrop&rw=1200&ra=fit",
+  "https://images.trvl-media.com/lodging/105000000/104030000/104023500/104023414/174a8576.jpg?impolicy=resizecrop&rw=1200&ra=fit",
+  "https://images.trvl-media.com/lodging/105000000/104030000/104023500/104023414/46847445.jpg?impolicy=resizecrop&rw=1200&ra=fit",
+  "https://images.trvl-media.com/lodging/105000000/104030000/104023500/104023414/0faedeee.jpg?impolicy=resizecrop&rw=1200&ra=fit",
+  "https://images.trvl-media.com/lodging/105000000/104030000/104023500/104023414/a61c007d.jpg?impolicy=resizecrop&rw=1200&ra=fit"
+ ],
+ "catFotos": {
+  "casa": "https://images.trvl-media.com/lodging/105000000/104030000/104023500/104023414/w1290h903x0y0-b2e46328.jpg?impolicy=resizecrop&rw=1200&ra=fit"
+ },
+ "lat": -23.46351,
+ "lng": -45.06508,
+ "endereco": "R. Tomás Câncer, 124, Ubatuba/SP, 11680-000 (600 m da Praia Grande)",
+ "whatsapp": "5512982070456",
+ "fonteFotos": "https://sg.hotels.com/ho3329749248/pousada-mar-suites-ubatuba-brazil"
+}

@@ -9,17 +9,19 @@
  "cor": "#1B4F8A",
  "acento": "#F4C26B",
  "fotos": [
-  "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/7509/hotel-village-enseada-7.jpg",
-  "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/7509/hotel-village-enseada-1.jpg",
-  "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/7509/hotel-village-enseada-2.jpg",
-  "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/7509/hotel-village-enseada-3.jpg",
-  "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/7509/hotel-village-enseada-4.jpg"
+  "https://irp.cdn-website.com/84b2f281/dms3rep/multi/opt/seo-1920w.jpg",
+  "https://irp.cdn-website.com/84b2f281/dms3rep/multi/opt/card1-1920w.jpg",
+  "https://irp.cdn-website.com/84b2f281/dms3rep/multi/opt/card2-1920w.webp",
+  "https://irp.cdn-website.com/84b2f281/dms3rep/multi/opt/card3-1920w.webp"
  ],
- "googleNota": "9,1 (Momondo, 954 avaliações)",
- "endereco": "Rua Silvino Moreira, 53, Enseada, Ubatuba/SP",
+ "googleNota": "4,4 (1218)",
+ "endereco": "R. Silvino Moreira, 53, Enseada, Ubatuba/SP, 11686-790",
  "whatsapp": "5512997647764",
- "fonteFotos": "https://www.maispousadas.com.br/pousadas-em-ubatuba-sp/hotel-village-enseada.html",
+ "fonteFotos": "https://www.villageenseada.com.br/",
  "catFotos": {
   "casa": "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/7509/hotel-village-enseada-7.jpg"
- }
+ },
+ "logoUrl": "https://irp.cdn-website.com/84b2f281/dms3rep/multi/opt/logo-564w.png",
+ "lat": -23.491675,
+ "lng": -45.090834
 }

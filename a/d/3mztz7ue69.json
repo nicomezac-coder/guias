@@ -1,0 +1,22 @@
+{
+ "nome": "Pousada Pescador",
+ "regiao": "centro",
+ "near": [
+  "Enseada",
+  "Perequê-Mirim"
+ ],
+ "fotos": [
+  "https://www.kayak.com.br/rimg/kimg/b5/60/6e77cf34c0963125.jpg",
+  "https://www.kayak.com.br/rimg/kimg/b5/60/63ce6b761896c1de.jpg",
+  "https://www.kayak.com.br/rimg/kimg/b5/60/5d70f14a81309aa4.jpg",
+  "https://www.kayak.com.br/rimg/kimg/b5/60/f239f6179df30270.jpg",
+  "https://www.kayak.com.br/rimg/kimg/b5/60/6742b3fda25d3630.jpg"
+ ],
+ "catFotos": {
+  "casa": "https://www.kayak.com.br/rimg/kimg/b5/60/e00af0ae72a4aa70.jpg"
+ },
+ "googleNota": "Kayak 7,6 (1.685 avaliações, quase todas Booking)",
+ "endereco": "Rua Judith Cabral dos Santos, 25, Praia da Enseada, Ubatuba/SP, 11686-754 (Kayak: Rua Cruzeiro, 25)",
+ "whatsapp": "5512997189533",
+ "fonteFotos": "https://www.kayak.com.br/Hoteis-Pousada-Pescador-Ubatuba.515831.ksp"
+}

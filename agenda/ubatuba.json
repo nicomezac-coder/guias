@@ -1,17 +1,6 @@
 {
- "updated": "21/12/2026 14:40",
+ "updated": "21/12/2026 19:40",
  "items": [
-  {
-   "data": "2026-12-21",
-   "hora": "19h",
-   "titulo": "Ubafest: Kafé",
-   "local": "Praça de Eventos João Terra, Av. Iperoig",
-   "bairro": "Centro",
-   "tipo": "festival",
-   "preco": "Grátis",
-   "fonte": "https://www.cbnvale.com.br/ubafest-tem-shows-gratis-e-gastronomia-variada-em-ubatuba/",
-   "status": "confirmado"
-  },
   {
    "data": "2026-12-21",
    "hora": "a confirmar",
@@ -64,7 +53,7 @@
    "bairro": "Centro",
    "tipo": "festival",
    "preco": "Grátis",
-   "fonte": "https://www.netcampos.com/noticias/2026/12/ubafest-tem-shows-gratuitos-em-ubatuba-ate-janeiro-com-sampa-crew-e-festa-da-virada.html",
+   "fonte": "https://www.cbnvale.com.br/ubafest-tem-shows-gratis-e-gastronomia-variada-em-ubatuba/",
    "status": "atração a confirmar"
   },
   {
@@ -190,7 +179,7 @@
   },
   {
    "data": "2026-12-28",
-   "hora": "a confirmar",
+   "hora": "22h",
    "titulo": "DJ Blakes",
    "local": "Varanda Praia (Av. Armando Barros Pereira, 349/361)",
    "bairro": "Praia Grande",
