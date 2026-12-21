@@ -117,7 +117,7 @@ const fallsBlock=()=>g(`<span class="tag" style="background:rgba(200,60,40,.12);
 const fmtDay=s=>{const m=/^(\d{4})-(\d{2})-(\d{2})$/.exec(s||"");if(!m)return null;const d=new Date(+m[1],+m[2]-1,+m[3]);return{d:+m[3],w:d.toLocaleDateString({pt:"pt-BR",es:"es",en:"en"}[lang],{weekday:"short"}).replace(".",""),date:d}};
 
 const V={
- casa:()=>g(`<h3>${L(["Horários","Horarios","Times"])}</h3><div class="time"><b>Check-in</b><span>${esc(L(C.checkin))}</span></div><div class="time"><b>Check-out</b><span>${esc(L(C.checkout))}</span></div>${C.breakfast?`<div class="time"><b>${L(["Café","Desayuno","Breakfast"])}</b><span>${esc(L(C.breakfast))}</span></div>`:""}`)
+ casa:()=>(C.gallery&&C.gallery.length?`<div class="gal" style="display:flex;gap:8px;overflow-x:auto;scroll-snap-type:x mandatory;margin:0 0 12px;padding-bottom:4px">${C.gallery.map(p=>`<img src="${esc(p)}" alt="" loading="lazy" style="flex:0 0 78%;height:210px;object-fit:cover;border-radius:16px;scroll-snap-align:start">`).join("")}</div>`:"")+g(`<h3>${L(["Horários","Horarios","Times"])}</h3><div class="time"><b>Check-in</b><span>${esc(L(C.checkin))}</span></div><div class="time"><b>Check-out</b><span>${esc(L(C.checkout))}</span></div>${C.breakfast?`<div class="time"><b>${L(["Café","Desayuno","Breakfast"])}</b><span>${esc(L(C.breakfast))}</span></div>`:""}`)
   +g(`<h3>${L(["Chegada e acesso","Llegada y acceso","Arrival"])}</h3>${lockWrap(`<p>${esc(L(C.access))}</p>`)}`)
   +g(`<h3>${L(["Combinados da casa","Acuerdos de la casa","House agreements"])}</h3><ul>${(C.rules||[]).map(r=>`<li>${esc(L(r))}</li>`).join("")}</ul>`)
   +(C.type==="casa"&&C.trash?g(`<h3>${L(["Coleta de lixo","Basura","Trash"])}</h3><p>${esc(L(C.trash))}</p>`):"")

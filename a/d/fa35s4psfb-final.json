@@ -281,5 +281,44 @@
     }
    ]
   }
+ ],
+ "heroVideo": "d/fa35s4psfb-f/hero.mp4",
+ "heroPoster": "d/fa35s4psfb-f/hero-poster.jpg",
+ "gallery": [
+  "d/fa35s4psfb-f/recepcao.jpg",
+  "d/fa35s4psfb-f/quarto.jpg",
+  "d/fa35s4psfb-f/cama.jpg",
+  "d/fa35s4psfb-f/quarto2.jpg",
+  "d/fa35s4psfb-f/banheiro.jpg",
+  "d/fa35s4psfb-f/piscina2.jpg",
+  "d/fa35s4psfb-f/area-piscina.jpg",
+  "d/fa35s4psfb-f/espreguicadeiras.jpg",
+  "d/fa35s4psfb-f/varanda-noite.jpg",
+  "d/fa35s4psfb-f/pergolado.jpg",
+  "d/fa35s4psfb-f/jardim.jpg",
+  "d/fa35s4psfb-f/cafe.jpg",
+  "d/fa35s4psfb-f/cafe-mesa.jpg",
+  "d/fa35s4psfb-f/cafe2.jpg",
+  "d/fa35s4psfb-f/fachada.jpg",
+  "d/fa35s4psfb-f/estacionamento.jpg",
+  "d/fa35s4psfb-f/praia.jpg",
+  "d/fa35s4psfb-f/recepcao2.jpg",
+  "d/fa35s4psfb-f/quarto3.jpg",
+  "d/fa35s4psfb-f/piscina3.jpg"
+ ],
+ "catPhotos": {
+  "casa": "d/fa35s4psfb-f/recepcao.jpg"
+ },
+ "breakfast": [
+  "7h30 às 10h, self-service",
+  "7:30 a 10:00, autoservicio",
+  "7:30 to 10:00 am, self-service"
+ ],
+ "photos": [
+  "d/fa35s4psfb-f/piscina.jpg",
+  "d/fa35s4psfb-f/piscina2.jpg",
+  "d/fa35s4psfb-f/varanda-noite.jpg",
+  "d/fa35s4psfb-f/cafe-mesa.jpg",
+  "d/fa35s4psfb-f/praia.jpg"
  ]
 }
