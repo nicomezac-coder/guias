@@ -1,0 +1,21 @@
+{
+ "nome": "Maranduba Ville II",
+ "regiao": "sul",
+ "near": [
+  "Sapê",
+  "Lagoinha",
+  "Caçandoca"
+ ],
+ "fotos": [
+  "https://ak-d.tripcdn.com/images/0586s12000mjqm9ts7860_R_960_660_R5_D.jpg",
+  "https://ak-d.tripcdn.com/images/02X63120008vgfh4x8262_R_339_206_R5_D.jpg",
+  "https://ak-d.tripcdn.com/images/02X4u120008vgcwft0E8F_R_339_206_R5_D.jpg",
+  "https://ak-d.tripcdn.com/images/02X69120008vgcvcz3054_R_339_206_R5_D.jpg"
+ ],
+ "endereco": "Rua Treze, Apto E24, Maranduba, Ubatuba/SP, 11680-000",
+ "whatsapp": "5531993102035",
+ "fonteFotos": "https://nz.trip.com/hotels/ubatuba-hotel-detail-9933620/maranduba-ville-ii",
+ "catFotos": {
+  "casa": "https://ak-d.tripcdn.com/images/0586s12000mjqm9ts7860_R_960_660_R5_D.jpg"
+ }
+}

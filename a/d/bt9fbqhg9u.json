@@ -1,0 +1,22 @@
+{
+ "nome": "Pousada Aloha Ubatuba",
+ "regiao": "centro",
+ "near": [
+  "Enseada",
+  "Perequê-Mirim",
+  "Saco da Ribeira"
+ ],
+ "fotos": [
+  "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/7493/pousada-aloha-ubatuba-9.jpg",
+  "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/7493/pousada-aloha-ubatuba-1.jpg",
+  "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/7493/pousada-aloha-ubatuba-2.jpg",
+  "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/7493/pousada-aloha-ubatuba-3.jpg",
+  "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/7493/pousada-aloha-ubatuba-4.jpg"
+ ],
+ "endereco": "Rua Eduardo Graça, 38, Enseada, Ubatuba/SP, CEP 11686-820",
+ "whatsapp": "5512997985889",
+ "fonteFotos": "https://www.maispousadas.com.br/pousadas-em-ubatuba-sp/pousada-aloha-ubatuba.html",
+ "catFotos": {
+  "casa": "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/7493/pousada-aloha-ubatuba-9.jpg"
+ }
+}

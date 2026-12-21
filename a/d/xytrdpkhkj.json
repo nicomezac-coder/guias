@@ -1,0 +1,22 @@
+{
+ "nome": "Pousada Taiwan",
+ "regiao": "centro",
+ "near": [
+  "Centro",
+  "Itaguá",
+  "Perequê-Açu"
+ ],
+ "fotos": [
+  "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/3435/pousada-taiwan-23(1).jpg",
+  "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/3435/pousada-taiwan-32.jpg",
+  "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/3435/pousada-taiwan-30.jpg",
+  "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/3435/pousada-taiwan-31.jpg",
+  "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/3435/pousada-taiwan-29.jpg"
+ ],
+ "endereco": "R. Dr. Félix Guisard Filho, 60, Centro, Ubatuba/SP, CEP 11690-141",
+ "whatsapp": "5512996040572",
+ "fonteFotos": "https://www.maispousadas.com.br/pousadas-em-ubatuba-sp/pousada-taiwan.html",
+ "catFotos": {
+  "casa": "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/3435/pousada-taiwan-23(1).jpg"
+ }
+}
