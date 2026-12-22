@@ -1,0 +1,25 @@
+{
+ "nome": "Hotel Saveiros",
+ "regiao": "centro",
+ "near": [
+  "Lázaro",
+  "Domingas Dias",
+  "Saco da Ribeira"
+ ],
+ "fotos": [
+  "https://ak-d.tripcdn.com/images/0226v12000l1v54laC276_R_960_660_R5_D.jpg",
+  "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/7490/hotel-saveiros-9.jpg",
+  "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/7490/hotel-saveiros-14.jpg",
+  "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/7490/hotel-saveiros-15.jpg",
+  "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/7490/hotel-saveiros-16.jpg",
+  "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/7490/hotel-saveiros-17.jpg",
+  "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/7490/hotel-saveiros-22.jpg"
+ ],
+ "googleNota": "Trip.com 8,4/10 (41)",
+ "endereco": "Rua Jabuticabeira, 65, Praia do Lázaro, Ubatuba/SP (Trip.com grafa Rua Lucian Strass, 65)",
+ "whatsapp": "5512988400888",
+ "fonteFotos": "https://www.maispousadas.com.br/pousadas-em-ubatuba-sp/hotel-saveiros.html (+ capa Trip.com)",
+ "catFotos": {
+  "casa": "https://ak-d.tripcdn.com/images/0226v12000l1v54laC276_R_960_660_R5_D.jpg"
+ }
+}

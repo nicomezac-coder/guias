@@ -1,17 +1,6 @@
 {
- "updated": "22/12/2026 14:40",
+ "updated": "22/12/2026 19:40",
  "items": [
-  {
-   "data": "2026-12-22",
-   "hora": "19h",
-   "titulo": "Ubafest: Kauan Brogio",
-   "local": "Praça de Eventos João Terra, Av. Iperoig",
-   "bairro": "Centro",
-   "tipo": "festival",
-   "preco": "Grátis",
-   "fonte": "https://www.cbnvale.com.br/ubafest-tem-shows-gratis-e-gastronomia-variada-em-ubatuba/",
-   "status": "confirmado"
-  },
   {
    "data": "2026-12-22",
    "hora": "a confirmar",
@@ -31,7 +20,7 @@
    "bairro": "Centro",
    "tipo": "festival",
    "preco": "Grátis",
-   "fonte": "https://www.cbnvale.com.br/ubafest-tem-shows-gratis-e-gastronomia-variada-em-ubatuba/",
+   "fonte": "https://www.netcampos.com/noticias/2026/12/ubafest-tem-shows-gratuitos-em-ubatuba-ate-janeiro-com-sampa-crew-e-festa-da-virada.html",
    "status": "atração a confirmar"
   },
   {
@@ -53,7 +42,7 @@
    "bairro": "Centro",
    "tipo": "festival",
    "preco": "Grátis",
-   "fonte": "https://www.cbnvale.com.br/ubafest-tem-shows-gratis-e-gastronomia-variada-em-ubatuba/",
+   "fonte": "https://www.netcampos.com/noticias/2026/12/ubafest-tem-shows-gratuitos-em-ubatuba-ate-janeiro-com-sampa-crew-e-festa-da-virada.html",
    "status": "confirmado"
   },
   {
@@ -75,7 +64,7 @@
    "bairro": "Centro",
    "tipo": "festival",
    "preco": "Grátis",
-   "fonte": "https://www.cbnvale.com.br/ubafest-tem-shows-gratis-e-gastronomia-variada-em-ubatuba/",
+   "fonte": "https://www.netcampos.com/noticias/2026/12/ubafest-tem-shows-gratuitos-em-ubatuba-ate-janeiro-com-sampa-crew-e-festa-da-virada.html",
    "status": "confirmado"
   },
   {
@@ -97,7 +86,7 @@
    "bairro": "Centro",
    "tipo": "festival",
    "preco": "Grátis",
-   "fonte": "https://www.cbnvale.com.br/ubafest-tem-shows-gratis-e-gastronomia-variada-em-ubatuba/",
+   "fonte": "https://www.netcampos.com/noticias/2026/12/ubafest-tem-shows-gratuitos-em-ubatuba-ate-janeiro-com-sampa-crew-e-festa-da-virada.html",
    "status": "confirmado"
   },
   {
@@ -130,7 +119,7 @@
    "bairro": "Centro",
    "tipo": "festival",
    "preco": "Grátis",
-   "fonte": "https://www.cbnvale.com.br/ubafest-tem-shows-gratis-e-gastronomia-variada-em-ubatuba/",
+   "fonte": "https://www.netcampos.com/noticias/2026/12/ubafest-tem-shows-gratuitos-em-ubatuba-ate-janeiro-com-sampa-crew-e-festa-da-virada.html",
    "status": "confirmado"
   },
   {
@@ -152,7 +141,7 @@
    "bairro": "Centro",
    "tipo": "DJ",
    "preco": "Grátis",
-   "fonte": "https://www.cbnvale.com.br/ubafest-tem-shows-gratis-e-gastronomia-variada-em-ubatuba/",
+   "fonte": "https://www.netcampos.com/noticias/2026/12/ubafest-tem-shows-gratuitos-em-ubatuba-ate-janeiro-com-sampa-crew-e-festa-da-virada.html",
    "status": "confirmado"
   },
   {
@@ -190,13 +179,24 @@
   },
   {
    "data": "2026-12-29",
-   "hora": "a confirmar",
-   "titulo": "Forró dos Ratos",
-   "local": "Mucunã (R. Cuaquira, 503, Prainha do Matarazzo)",
-   "bairro": "Perequê-Açu",
-   "tipo": "forró",
+   "hora": "22h",
+   "titulo": "DJ Gbro",
+   "local": "180 Ubatuba",
+   "bairro": "",
+   "tipo": "DJ",
    "preco": "a confirmar",
-   "fonte": "https://tocaonde.com.br/events/427322-forro-dos-ratos-mucuna-ubatuba",
+   "fonte": "https://tocaonde.com.br/events/127179-dj-gbro-180-ubatuba-ubatuba",
+   "status": "confirmado"
+  },
+  {
+   "data": "2026-12-29",
+   "hora": "23h",
+   "titulo": "Carol Seubert, ISHIMARU e Pedro Eustaquio",
+   "local": "Red Beach Club",
+   "bairro": "",
+   "tipo": "DJ",
+   "preco": "a confirmar",
+   "fonte": "https://tocaonde.com.br/events/434152-carol-seubert-red-beach-club-ubatuba",
    "status": "confirmado"
   }
  ]

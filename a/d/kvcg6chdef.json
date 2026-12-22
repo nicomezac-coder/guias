@@ -1,0 +1,23 @@
+{
+ "nome": "Pousada Abnara",
+ "regiao": "centro",
+ "near": [
+  "Itaguá",
+  "Barra da Lagoa",
+  "Centro"
+ ],
+ "fotos": [
+  "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/6425/pousada-abnara-08.jpg",
+  "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/6425/pousada-abnara-20.jpg",
+  "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/6425/pousada-abnara-12.jpg",
+  "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/6425/pousada-abnara-13.jpg",
+  "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/6425/pousada-abnara-14.jpg",
+  "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/6425/pousada-abnara-15.jpg"
+ ],
+ "endereco": "Rua Mar Adriático, 132, Parque Vivamar, Ubatuba/SP",
+ "whatsapp": "5512987026350",
+ "fonteFotos": "https://www.maispousadas.com.br/pousadas-em-ubatuba-sp/pousada-abnara.html",
+ "catFotos": {
+  "casa": "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/6425/pousada-abnara-08.jpg"
+ }
+}
