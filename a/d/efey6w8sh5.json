@@ -1,0 +1,24 @@
+{
+ "nome": "Camping e Pousada Usina Velha",
+ "regiao": "centro",
+ "near": [
+  "Perequê-Açu",
+  "Centro",
+  "Itaguá"
+ ],
+ "cor": "#3A6B35",
+ "acento": "#E0A458",
+ "fotos": [
+  "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/4331/camping-e-pousada-usina-velha-37.jpg",
+  "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/4331/camping-e-pousada-usina-velha-40.jpg",
+  "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/4331/camping-e-pousada-usina-velha-39.jpg",
+  "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/4331/camping-e-pousada-usina-velha-38.jpg",
+  "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/4331/camping-e-pousada-usina-velha-36.jpg"
+ ],
+ "catFotos": {
+  "casa": "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/4331/camping-e-pousada-usina-velha-37.jpg"
+ },
+ "endereco": "Rua da Usina Velha, 612, Perequê-Açu, Ubatuba/SP",
+ "whatsapp": "5512997709742",
+ "fonteFotos": "https://www.maispousadas.com.br/pousadas-em-ubatuba-sp/camping-e-pousada-usina-velha.html"
+}

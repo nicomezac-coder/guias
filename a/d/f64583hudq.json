@@ -1,0 +1,24 @@
+{
+ "nome": "Pousada Tribo Hostel",
+ "regiao": "centro",
+ "near": [
+  "Lázaro",
+  "Domingas Dias",
+  "Saco da Ribeira"
+ ],
+ "cor": "#7A4E2D",
+ "acento": "#E9C46A",
+ "fotos": [
+  "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/3428/pousada-tribo-39.jpg",
+  "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/3428/pousada-tribo-34.jpg",
+  "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/3428/pousada-tribo-33.jpg",
+  "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/3428/pousada-tribo-29.jpg",
+  "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/3428/pousada-tribo-28.jpg"
+ ],
+ "catFotos": {
+  "casa": "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/3428/pousada-tribo-39.jpg"
+ },
+ "endereco": "Rua Amoreira, 71, Praia do Lázaro (Domingos Dias), Ubatuba/SP",
+ "whatsapp": "5512992381102",
+ "fonteFotos": "https://www.maispousadas.com.br/pousadas-em-ubatuba-sp/pousada-tribo.html"
+}

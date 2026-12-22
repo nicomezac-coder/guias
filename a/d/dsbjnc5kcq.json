@@ -1,0 +1,24 @@
+{
+ "nome": "Golfinho Tropical Hostel e Pousada",
+ "regiao": "centro",
+ "near": [
+  "Perequê-Açu",
+  "Itaguá",
+  "Centro"
+ ],
+ "cor": "#0E8C7A",
+ "acento": "#F5A623",
+ "fotos": [
+  "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/7059/pousada-golfinho-tropical-1.jpg",
+  "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/7059/pousada-golfinho-tropical-2.jpg",
+  "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/7059/pousada-golfinho-tropical-3.jpg",
+  "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/7059/pousada-golfinho-tropical-4.jpg",
+  "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/7059/pousada-golfinho-tropical-5.jpg"
+ ],
+ "catFotos": {
+  "casa": "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/7059/pousada-golfinho-tropical-1.jpg"
+ },
+ "endereco": "Av. Governador Abreu Sodré, 461, Perequê-Açu, Ubatuba/SP",
+ "whatsapp": "5512997493450",
+ "fonteFotos": "https://www.maispousadas.com.br/pousadas-em-ubatuba-sp/pousada-golfinho-tropical.html"
+}

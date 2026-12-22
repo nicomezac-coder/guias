@@ -21,9 +21,11 @@
  "placeIdPendente": true,
  "lat": -23.50297,
  "lng": -45.13258,
- "googleNota": "8,5 Trip.com (649)",
+ "googleNota": "4,4 Google (217)",
  "endereco": "Rua Bananeira, 205, Lázaro, Ubatuba - SP",
  "whatsapp": "5512991663839",
  "fonteFotos": "https://sg.hotels.com/ho2992445952/de-bem-k-vida-ubatuba-brazil\nhttps://in.trip.com/hotels/ubatuba-hotel-detail-102749207/de-bem-k-vida/",
- "logoBusca": "Trip.com (sem logo), Hotels.com, WebSearch facebook.com/instagram.com 'debemkvida ubatuba' (só Facebook, sem imagem acessível), WebSearch geral (só OTAs)"
+ "logoBusca": "Trip.com (sem logo), Hotels.com, WebSearch facebook.com/instagram.com 'debemkvida ubatuba' (só Facebook, sem imagem acessível), WebSearch geral (só OTAs)",
+ "logoUrl": "https://pousadadebemkvida.com.br/images/logo_certo.png",
+ "logoH": 56
 }

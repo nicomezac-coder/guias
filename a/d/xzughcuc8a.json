@@ -1,0 +1,24 @@
+{
+ "nome": "Pousada La Praia",
+ "regiao": "centro",
+ "near": [
+  "Centro",
+  "Itaguá",
+  "Perequê-Açu"
+ ],
+ "cor": "#C8553D",
+ "acento": "#2A6F97",
+ "fotos": [
+  "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/7053/pousada-la-praia-8.jpg",
+  "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/7053/pousada-la-praia-1.jpg",
+  "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/7053/pousada-la-praia-2.jpg",
+  "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/7053/pousada-la-praia-3.jpg",
+  "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/7053/pousada-la-praia-4.jpg"
+ ],
+ "catFotos": {
+  "casa": "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/7053/pousada-la-praia-8.jpg"
+ },
+ "endereco": "Av. Engenheiro Fonseca, 104, Ubatuba/SP, CEP 11687-178",
+ "whatsapp": "5512991484668",
+ "fonteFotos": "https://www.maispousadas.com.br/pousadas-em-ubatuba-sp/pousada-la-praia.html"
+}

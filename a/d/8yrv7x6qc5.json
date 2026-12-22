@@ -1,0 +1,27 @@
+{
+ "nome": "Pousada Marazul",
+ "regiao": "centro",
+ "near": [
+  "Itaguá",
+  "Centro",
+  "Perequê-Açu"
+ ],
+ "cor": "#1F5E8C",
+ "acento": "#F2B84B",
+ "fotos": [
+  "https://images.trvl-media.com/lodging/110000000/109540000/109536200/109536163/d94f21fd.jpg",
+  "https://images.trvl-media.com/lodging/110000000/109540000/109536200/109536163/16baf0f6.jpg",
+  "https://images.trvl-media.com/lodging/110000000/109540000/109536200/109536163/7bece7b4.jpg",
+  "https://images.trvl-media.com/lodging/110000000/109540000/109536200/109536163/968d536e.jpg",
+  "https://images.trvl-media.com/lodging/110000000/109540000/109536200/109536163/a66985a2.jpg"
+ ],
+ "catFotos": {
+  "casa": "https://images.trvl-media.com/lodging/110000000/109540000/109536200/109536163/d94f21fd.jpg"
+ },
+ "endereco": "Rua José de Alencar, 160, Praia do Itaguá, Ubatuba/SP",
+ "whatsapp": "5512996765088",
+ "fonteFotos": "https://hotels.com/ho3506157216/pousada-marazul",
+ "logoUrl": "https://media.omnibees.com/BEImages/29248.png",
+ "logoBadge": true,
+ "logoH": 56
+}
