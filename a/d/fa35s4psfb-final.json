@@ -99,6 +99,73 @@
  ],
  "partners": [
   {
+   "n": "Sal.sa Beach Lounge",
+   "img": "d/fa35s4psfb-f/rest/salsa.jpg",
+   "pos": "center 70%",
+   "ig": "https://www.instagram.com/sal.sabeachlounge/",
+   "q": "Sal.sa Beach Lounge Praia Grande Ubatuba",
+   "onde": [
+    "Na Praia Grande · Av. Armando de Barros Pereira, 53",
+    "En Praia Grande · Av. Armando de Barros Pereira, 53",
+    "On Praia Grande · Av. Armando de Barros Pereira, 53"
+   ],
+   "d": [
+    "Quiosque pé na areia com petiscos, pratos de praia e drinks. Tem música ao vivo. Funciona das 9h às 22h.",
+    "Quiosco en la arena con picoteo, platos y tragos. Música en vivo. De 9 a 22 h.",
+    "Beach kiosk with snacks, dishes and drinks. Live music. Open 9 am to 10 pm."
+   ]
+  },
+  {
+   "n": "Pantai Restaurante & Quiosque",
+   "img": "d/fa35s4psfb-f/rest/pantai.jpg",
+   "ig": "https://www.instagram.com/pantai.restaurante/",
+   "q": "Pantai Restaurante Praia Grande Ubatuba",
+   "onde": [
+    "Canto esquerdo da Praia Grande",
+    "Rincón izquierdo de Praia Grande",
+    "Left corner of Praia Grande"
+   ],
+   "d": [
+    "Pratos e drinks autorais com mesa na sombra. Abre de quarta a segunda, das 9h às 17h.",
+    "Platos y tragos de autor, mesas a la sombra. Miércoles a lunes, 9 a 17 h.",
+    "Signature dishes and drinks in the shade. Wed to Mon, 9 am to 5 pm."
+   ]
+  },
+  {
+   "n": "P9 Beach Club",
+   "img": "d/fa35s4psfb-f/rest/p9.jpg",
+   "ig": "https://www.instagram.com/p9beachclub.ubatuba/",
+   "q": "P9 Beach Club Praia das Toninhas Ubatuba",
+   "c": "WhatsApp (12) 99193-6446",
+   "onde": [
+    "Praia das Toninhas, a praia vizinha",
+    "Praia das Toninhas, la playa vecina",
+    "Praia das Toninhas, the next beach"
+   ],
+   "d": [
+    "Day use entre a piscina e o mar, com gastronomia, drinks e pôr do sol. Bom para passar o dia todo.",
+    "Day use entre piscina y mar, con comida, tragos y atardecer.",
+    "Day use between pool and sea, with food, drinks and sunset."
+   ]
+  },
+  {
+   "n": "Jundu Praia Bar",
+   "img": "d/fa35s4psfb-f/rest/jundu.jpg",
+   "pos": "center 60%",
+   "ig": "https://www.instagram.com/jundupraiabar/",
+   "q": "Jundu Praia Bar Prumirim Ubatuba",
+   "onde": [
+    "Praia do Prumirim, no norte de Ubatuba",
+    "Praia do Prumirim, norte de Ubatuba",
+    "Prumirim beach, north Ubatuba"
+   ],
+   "d": [
+    "Pé na areia, guarda-sol e cadeira, peixe e paella numa das praias mais bonitas do norte. Abre todo dia a partir das 9h. Vale o passeio de carro.",
+    "Pies en la arena, pescado y paella en una de las playas más lindas del norte. Abre todos los días desde las 9 h.",
+    "Feet in the sand, fish and paella on one of the prettiest northern beaches. Open daily from 9 am."
+   ]
+  },
+  {
    "n": "Aluguel de praia na recepção",
    "d": [
     "Cadeiras, guarda-sol e caixa térmica. Valores na recepção.",
@@ -320,5 +387,51 @@
   "d/fa35s4psfb-f/varanda-noite.jpg",
   "d/fa35s4psfb-f/cafe-mesa.jpg",
   "d/fa35s4psfb-f/praia.jpg"
- ]
+ ],
+ "homeBeach": {
+  "n": "Praia Grande",
+  "img": "d/fa35s4psfb-f/praia.jpg",
+  "t": [
+   "A sua praia: Praia Grande",
+   "Tu playa: Praia Grande",
+   "Your beach: Praia Grande"
+  ],
+  "items": [
+   [
+    "Dá para ir a pé da pousada. São cerca de 1,8 km de areia, ótimos para caminhar cedo ou no fim da tarde.",
+    "Se llega caminando desde la posada. Son unos 1,8 km de arena, ideales para caminar temprano o al atardecer.",
+    "Walkable from the inn. About 1.8 km of sand, great for an early or late walk."
+   ],
+   [
+    "Canto esquerdo (Baguari): é onde quebram as ondas e ficam as escolinhas de surf. Bom lugar para a primeira aula.",
+    "Rincón izquierdo (Baguari): ahí rompen las olas y están las escuelas de surf.",
+    "Left corner (Baguari): the surf break, with surf schools for a first lesson."
+   ],
+   [
+    "Canto direito, junto às pedras: o mar costuma ficar mais calmo. Com crianças, prefira esse lado, sempre de olho.",
+    "Rincón derecho, junto a las rocas: el mar suele estar más calmo. Con niños, mejor ese lado.",
+    "Right corner by the rocks: usually calmer. Best side with kids, always watching them."
+   ],
+   [
+    "A orla tem quiosques, cadeiras e guarda-sol. Cadeiras, guarda-sol e caixa térmica também podem ser alugados na recepção.",
+    "La orilla tiene quioscos, sillas y sombrillas. También se alquilan en recepción.",
+    "Kiosks, chairs and umbrellas along the beach. You can also rent them at the front desk."
+   ],
+   [
+    "Na alta temporada, chegue cedo: o meio da praia enche rápido. Se lotar, a Toninhas e o Tenório ficam pertinho.",
+    "En temporada alta, llega temprano. Si se llena, Toninhas y Tenório están cerca.",
+    "In high season, arrive early. If it's packed, Toninhas and Tenório are close by."
+   ],
+   [
+    "Respeite as bandeiras dos guarda-vidas. Com ressaca, o mar fica forte e é melhor só curtir a areia.",
+    "Respeta las banderas de los salvavidas. Con marejada, mejor quedarse en la arena.",
+    "Follow the lifeguard flags. In big swell, enjoy the sand instead."
+   ],
+   [
+    "Para comer na areia, a casa indica o Sal.sa e o Pantai (veja em Onde Comer).",
+    "Para comer en la arena, la casa recomienda Sal.sa y Pantai.",
+    "To eat on the sand, the house recommends Sal.sa and Pantai."
+   ]
+  ]
+ }
 }
