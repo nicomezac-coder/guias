@@ -1,0 +1,24 @@
+{
+ "nome": "Pousada Recanto El Shadday",
+ "regiao": "centro",
+ "near": [
+  "Toninhas",
+  "Enseada",
+  "Praia Grande"
+ ],
+ "fotos": [
+  "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/4018/pousada-el-shadday-48.jpg",
+  "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/4018/pousada-el-shadday-58.jpg",
+  "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/4018/pousada-el-shadday-57.jpg",
+  "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/4018/pousada-el-shadday-56.jpg",
+  "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/4018/pousada-el-shadday-55.jpg"
+ ],
+ "lat": -23.48925,
+ "lng": -45.0803,
+ "endereco": "Rua do Acesso, 263, Toninhas, Ubatuba/SP, 11680-000",
+ "whatsapp": "5511949315766",
+ "fonteFotos": "https://www.maispousadas.com.br/pousadas-em-ubatuba-sp/pousada-recanto-el-shadday.html",
+ "catFotos": {
+  "casa": "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/4018/pousada-el-shadday-58.jpg"
+ }
+}

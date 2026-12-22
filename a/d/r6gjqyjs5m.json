@@ -1,0 +1,25 @@
+{
+ "nome": "Felix Jungle House",
+ "regiao": "norte",
+ "near": [
+  "Prumirim",
+  "Itamambuca",
+  "Praia do Lúcio"
+ ],
+ "cor": "#2F5D3A",
+ "acento": "#D9A441",
+ "fotos": [
+  "https://images.trvl-media.com/lodging/49000000/48410000/48401300/48401216/570b8baf.jpg?impolicy=resizecrop&rw=1200&ra=fit",
+  "https://media.vrbo.com/lodging/49000000/48410000/48401300/48401216/9e489a95.jpg?impolicy=resizecrop&rw=1200&ra=fit",
+  "https://media.vrbo.com/lodging/49000000/48410000/48401300/48401216/b337d099.jpg?impolicy=resizecrop&rw=1200&ra=fit",
+  "https://media.vrbo.com/lodging/49000000/48410000/48401300/48401216/w1276h960x0y0-8aab4eff.jpg?impolicy=resizecrop&rw=1200&ra=fit",
+  "https://media.vrbo.com/lodging/49000000/48410000/48401300/48401216/w1275h952x5y0-74e5572c.jpg?impolicy=resizecrop&rw=1200&ra=fit"
+ ],
+ "googleNota": "Stayz/Vrbo 9,8/10 (116 avaliações); Trip.com 9,4/10 (81 avaliações)",
+ "endereco": "Rua B, 80, Praia do Félix, Ubatuba/SP, 11680-000",
+ "whatsapp": "5511996278961",
+ "fonteFotos": "https://stayz.com.au/holiday-rental/p9393644",
+ "catFotos": {
+  "casa": "https://media.vrbo.com/lodging/49000000/48410000/48401300/48401216/9e489a95.jpg?impolicy=resizecrop&rw=1200&ra=fit"
+ }
+}

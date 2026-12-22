@@ -1,0 +1,22 @@
+{
+ "nome": "Pousada Chili Brasil",
+ "regiao": "centro",
+ "near": [
+  "Itaguá",
+  "Centro",
+  "Perequê-Açu"
+ ],
+ "fotos": [
+  "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/3087/pousada-chili-brasil-17.jpg",
+  "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/3087/pousada-chili-brasil-32.jpg",
+  "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/3087/pousada-chili-brasil-34.jpg",
+  "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/3087/pousada-chili-brasil-30.jpg",
+  "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/3087/pousada-chili-brasil-29.jpg"
+ ],
+ "endereco": "Rua Euclides da Cunha, 450, Itaguá, Ubatuba/SP, 11680-000",
+ "whatsapp": "5512997461039",
+ "fonteFotos": "https://www.maispousadas.com.br/pousadas-em-ubatuba-sp/pousada-chili-brasil.html",
+ "catFotos": {
+  "casa": "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/3087/pousada-chili-brasil-32.jpg"
+ }
+}
