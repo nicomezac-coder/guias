@@ -1,0 +1,26 @@
+{
+ "nome": "Chalé da Te",
+ "regiao": "centro",
+ "near": [
+  "Perequê-Açu",
+  "Itaguá",
+  "Centro"
+ ],
+ "cor": "#2f6f5e",
+ "acento": "#e0a33a",
+ "fotos": [
+  "https://ubatubaon.com.br/sites/default/files/styles/capa_tamanho/public/hospedagem/IMG-20191004-WA0014.jpg?itok=UEUyGc0g",
+  "https://ubatubaon.com.br/sites/default/files/styles/imagem_galeria_de_fotos/public/hospedagem/IMG-20191004-WA0017.jpg?itok=NniBd79f",
+  "https://ubatubaon.com.br/sites/default/files/styles/imagem_galeria_de_fotos/public/hospedagem/IMG-20191004-WA0018.jpg?itok=kQw4GH1q",
+  "https://ubatubaon.com.br/sites/default/files/styles/imagem_galeria_de_fotos/public/hospedagem/IMG-20191004-WA0000.jpg?itok=0v3BlTnd",
+  "https://ubatubaon.com.br/sites/default/files/styles/imagem_galeria_de_fotos/public/hospedagem/IMG-20191004-WA0005.jpg?itok=pvULI6Uf"
+ ],
+ "catFotos": {
+  "casa": "https://ubatubaon.com.br/sites/default/files/styles/imagem_galeria_de_fotos/public/hospedagem/IMG-20191004-WA0002.jpg?itok=-p3c-9Z1"
+ },
+ "lat": -23.416283470217966,
+ "lng": -45.05909036804712,
+ "endereco": "Rua A, Perequê-Açu, Ubatuba/SP",
+ "whatsapp": "5519993365307",
+ "fonteFotos": "https://ubatubaon.com.br/hospedagem/chal%C3%A9-da-te"
+}

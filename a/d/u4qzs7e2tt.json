@@ -1,0 +1,26 @@
+{
+ "nome": "Kitnet Harmonia",
+ "regiao": "centro",
+ "near": [
+  "Perequê-Açu",
+  "Itaguá",
+  "Centro"
+ ],
+ "cor": "#3d7a8c",
+ "acento": "#f2b84b",
+ "fotos": [
+  "https://ubatubaon.com.br/sites/default/files/hospedagem/WhatsApp%20Image%202022-04-07%20at%2015.50.47_1.jpeg",
+  "https://ubatubaon.com.br/sites/default/files/styles/imagem_galeria_de_fotos/public/hospedagem/WhatsApp%20Image%202022-04-07%20at%2015.50.34.jpeg?itok=BHIvZrNC",
+  "https://ubatubaon.com.br/sites/default/files/styles/imagem_galeria_de_fotos/public/hospedagem/WhatsApp%20Image%202022-04-07%20at%2015.50.09.jpeg?itok=deDH5KCJ",
+  "https://ubatubaon.com.br/sites/default/files/styles/imagem_galeria_de_fotos/public/hospedagem/WhatsApp%20Image%202022-04-08%20at%2011.17.14.jpeg?itok=9x0jdndn",
+  "https://ubatubaon.com.br/sites/default/files/styles/imagem_galeria_de_fotos/public/hospedagem/WhatsApp%20Image%202022-04-08%20at%2011.17.29.jpeg?itok=ErSDKjG1"
+ ],
+ "catFotos": {
+  "casa": "https://ubatubaon.com.br/sites/default/files/styles/imagem_galeria_de_fotos/public/hospedagem/WhatsApp%20Image%202022-04-07%20at%2015.50.21.jpeg?itok=pd9Cg61O"
+ },
+ "lat": -23.42616549205917,
+ "lng": -45.071650159545705,
+ "endereco": "R. Cesar Frank, Perequê-Açu, Ubatuba/SP",
+ "whatsapp": "5512992087780",
+ "fonteFotos": "https://ubatubaon.com.br/hospedagem/kitnet-harmonia"
+}

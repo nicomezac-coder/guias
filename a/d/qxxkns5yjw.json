@@ -1,0 +1,25 @@
+{
+ "nome": "Pousada Mirante do Pirata",
+ "regiao": "sul",
+ "near": [
+  "Fortaleza",
+  "Praia Brava da Fortaleza",
+  "Vermelha do Sul",
+  "Lagoinha"
+ ],
+ "cor": "#0f3b57",
+ "acento": "#d9a441",
+ "fotos": [
+  "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/2d/fd/35/52/caption.jpg?w=1100&h=1100&s=1",
+  "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/2d/fd/35/53/caption.jpg?w=1100&h=1100&s=1",
+  "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/2d/fd/35/51/caption.jpg?w=1100&h=1100&s=1",
+  "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/2d/fd/35/4d/caption.jpg?w=1100&h=1100&s=1",
+  "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/2d/fd/35/4b/caption.jpg?w=1100&h=1100&s=1"
+ ],
+ "lat": -23.521962,
+ "lng": -45.16722,
+ "googleNota": "4,6 (353 avaliações)",
+ "endereco": "Estr. Ver. José Alves Barreto (Estrada Municipal da Fortaleza), 5956, Praia da Fortaleza, Ubatuba/SP, 11683-000",
+ "whatsapp": "5512996550101",
+ "fonteFotos": "https://www.tripadvisor.com/Hotel_Review-g303633-d27311853-Reviews-Mirante_Do_Pirata-Ubatuba_State_of_Sao_Paulo.html"
+}

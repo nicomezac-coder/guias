@@ -1,0 +1,22 @@
+{
+ "nome": "Casa do Mantega",
+ "regiao": "centro",
+ "near": [
+  "Perequê-Açu",
+  "Itaguá",
+  "Centro"
+ ],
+ "cor": "#c8553d",
+ "acento": "#2b6f77",
+ "fotos": [
+  "https://ubatubaon.com.br/sites/default/files/styles/capa_tamanho/public/hospedagem/IMG-20260727-WA0002.jpg?itok=mFuc_J42",
+  "https://ubatubaon.com.br/sites/default/files/styles/medium/public/IMG-20260727-WA0002_0.jpg?itok=3Lrr2gts",
+  "https://ubatubaon.com.br/sites/default/files/styles/medium/public/IMG-20260727-WA0002_1.jpg?itok=JLvteQ-k",
+  "https://ubatubaon.com.br/sites/default/files/styles/medium/public/IMG-20260727-WA0002_2.jpg?itok=R9Pqm70x"
+ ],
+ "lat": -23.416005369326694,
+ "lng": -45.05857786405409,
+ "endereco": "Perequê-Açu, a duas quadras da praia, Ubatuba/SP (sem número na fonte)",
+ "whatsapp": "5519991231067",
+ "fonteFotos": "https://ubatubaon.com.br/hospedagem/casa-do-mantega"
+}

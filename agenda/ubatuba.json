@@ -1,5 +1,5 @@
 {
- "updated": "23/12/2026 05:40",
+ "updated": "23/12/2026 14:40",
  "items": [
   {
    "data": "2026-12-23",
@@ -134,17 +134,6 @@
    "status": "confirmado"
   },
   {
-   "data": "2026-12-28",
-   "hora": "22h",
-   "titulo": "DJ Blakes",
-   "local": "Varanda Praia (Av. Armando Barros Pereira, 349/361)",
-   "bairro": "Praia Grande",
-   "tipo": "DJ",
-   "preco": "a confirmar (convite antecipado)",
-   "fonte": "https://tocaonde.com.br/events/330130-dj-blakes-varanda-praia-ubatuba",
-   "status": "confirmado"
-  },
-  {
    "data": "2026-12-29",
    "hora": "19h",
    "titulo": "Ubafest: Leandro César",
@@ -168,13 +157,24 @@
   },
   {
    "data": "2026-12-29",
+   "hora": "23h",
+   "titulo": "Carol Seubert, ISHIMARU e Pedro Eustaquio",
+   "local": "Red Beach Club (BR-101, 40)",
+   "bairro": "Praia Vermelha do Norte",
+   "tipo": "DJ",
+   "preco": "a confirmar",
+   "fonte": "https://tocaonde.com.br/events/434152-carol-seubert-red-beach-club-ubatuba",
+   "status": "confirmado"
+  },
+  {
+   "data": "2026-12-29",
    "hora": "a confirmar",
    "titulo": "Forró dos Ratos",
    "local": "Mucunã (R. Cuaquira, 503, Prainha do Matarazzo)",
    "bairro": "Perequê-Açu",
    "tipo": "forró",
    "preco": "a confirmar",
-   "fonte": "https://tocaonde.com.br/shows/ubatuba",
+   "fonte": "https://tocaonde.com.br/events/427322-forro-dos-ratos-mucuna-ubatuba",
    "status": "confirmado"
   },
   {
@@ -196,7 +196,7 @@
    "bairro": "Praia Grande",
    "tipo": "show",
    "preco": "a confirmar",
-   "fonte": "https://tocaonde.com.br/shows/ubatuba",
+   "fonte": "https://tocaonde.com.br/events/342245-mc-paiva-varanda-praia-ubatuba",
    "status": "confirmado"
   }
  ]

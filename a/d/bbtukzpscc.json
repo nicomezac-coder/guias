@@ -1,0 +1,24 @@
+{
+ "nome": "Hostel 7 Praias (ex-Hostel Lagoon)",
+ "regiao": "sul",
+ "near": [
+  "Lagoinha",
+  "Sete Praias",
+  "Bonete",
+  "Fortaleza"
+ ],
+ "cor": "#1f6f78",
+ "acento": "#f2a541",
+ "fotos": [
+  "https://www.hostelz.com/pics/imported/listings/big/84/5383484.jpg",
+  "https://itin-dev.wanderlogstatic.com/freeImage/NUvyUysM3jJbDWUAelbT5zKgBmLjLlwt",
+  "https://itin-dev.wanderlogstatic.com/freeImage/kLulI3bfoF4PlYKk1Dv3AwYrepbVUbP3",
+  "https://itin-dev.wanderlogstatic.com/freeImage/zdRxEG6FCR1tyhh4MpS8FQWIJcu5gdjm"
+ ],
+ "lat": -23.516452,
+ "lng": -45.197726,
+ "googleNota": "4,7 (59 avaliações)",
+ "endereco": "R. Rio Grande do Norte, 46, Lagoinha, Ubatuba/SP, 11680-000",
+ "whatsapp": "5511932140354",
+ "fonteFotos": "https://hostelz.com/hostel/435516-Hostel-7-praias ; https://wanderlog.com/place/details/10098994/7-praias-hostel"
+}
