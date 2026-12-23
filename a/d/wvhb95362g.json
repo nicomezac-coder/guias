@@ -1,0 +1,23 @@
+{
+ "nome": "Hotel Parque Atlântico",
+ "regiao": "centro",
+ "near": [
+  "Centro",
+  "Itaguá",
+  "Perequê-Açu"
+ ],
+ "fotos": [
+  "https://ak-d.tripcdn.com/images/0581o12000sy0qyct8430_R_960_660_R5_D.jpg",
+  "https://ak-d.tripcdn.com/images/0583412000t1u5jjj63AD_R_960_660_R5_D.jpg",
+  "https://ak-d.tripcdn.com/images/0581c12000sxxppe1CF00_R_960_660_R5_D.jpg",
+  "https://ak-d.tripcdn.com/images/0580x12000kh9a0dc0DD3_R_960_660_R5_D.jpg",
+  "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/7482/hotel-parque-atlantico-19.jpg"
+ ],
+ "catFotos": {
+  "casa": "https://ak-d.tripcdn.com/images/0581o12000sy0qyct8430_R_960_660_R5_D.jpg"
+ },
+ "googleNota": "9,3/10 Trip.com (41 avaliações)",
+ "endereco": "Rua Conceição, 185, Centro, Ubatuba/SP, CEP 11680-000",
+ "whatsapp": "5512997000027",
+ "fonteFotos": "https://ae.trip.com/hotels/ubatuba-hotel-detail-9903791/hotel-parque-atlntico (1ª = 'hotel overview picture') + https://www.maispousadas.com.br/pousadas-em-ubatuba-sp/hotel-parque-atlantico.html"
+}

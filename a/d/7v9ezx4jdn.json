@@ -1,0 +1,24 @@
+{
+ "nome": "Ka'a Hostel e Pousada",
+ "regiao": "centro",
+ "near": [
+  "Tenório",
+  "Itaguá",
+  "Toninhas"
+ ],
+ "fotos": [
+  "https://ubatubaon.com.br/sites/default/files/styles/capa_tamanho/public/hospedagem/75424531_10223632161696206_3275333371216937587_o.jpg?itok=30imtB1-",
+  "https://ubatubaon.com.br/sites/default/files/styles/imagem_galeria_de_fotos/public/hospedagem/IMG_1132.JPG?itok=8a-gN6O9",
+  "https://ubatubaon.com.br/sites/default/files/styles/imagem_galeria_de_fotos/public/hospedagem/IMG_1136.JPG?itok=zy1XVjgD",
+  "https://ubatubaon.com.br/sites/default/files/styles/imagem_galeria_de_fotos/public/hospedagem/IMG_1130.JPG?itok=MJMhGtRm",
+  "https://ubatubaon.com.br/sites/default/files/styles/imagem_galeria_de_fotos/public/hospedagem/q7.jpeg?itok=j7wIZcFg"
+ ],
+ "catFotos": {
+  "casa": "https://ubatubaon.com.br/sites/default/files/styles/capa_tamanho/public/hospedagem/75424531_10223632161696206_3275333371216937587_o.jpg?itok=30imtB1-"
+ },
+ "lat": -23.46316204267354,
+ "lng": -45.06258599790978,
+ "endereco": "Rua Luiz Vieira Mendes, 79 - Acaraú, Ubatuba/SP",
+ "whatsapp": "5521983921995",
+ "fonteFotos": "https://ubatubaon.com.br/hospedagem/kaa-hostel-e-pousada"
+}

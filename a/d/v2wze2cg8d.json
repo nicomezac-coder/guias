@@ -1,0 +1,26 @@
+{
+ "nome": "Casa do Maravilha",
+ "regiao": "norte",
+ "near": [
+  "Félix",
+  "Itamambuca",
+  "Puruba"
+ ],
+ "logoUrl": "https://ubatubaon.com.br/sites/default/files/styles/medium/public/Logo.jpg?itok=nD65OWic",
+ "logoBadge": true,
+ "fotos": [
+  "https://ubatubaon.com.br/sites/default/files/styles/capa_tamanho/public/hospedagem/caparecortada3.jpg?itok=-VD-8l9T",
+  "https://ubatubaon.com.br/sites/default/files/styles/imagem_galeria_de_fotos/public/hospedagem/6vistapiscina.jpg?itok=f90oQ5qd",
+  "https://ubatubaon.com.br/sites/default/files/styles/imagem_galeria_de_fotos/public/hospedagem/8casa.jpg?itok=_X3pxjrd",
+  "https://ubatubaon.com.br/sites/default/files/styles/imagem_galeria_de_fotos/public/hospedagem/1suite_mata_atlantica.jpg?itok=MZO_i_H0",
+  "https://ubatubaon.com.br/sites/default/files/styles/imagem_galeria_de_fotos/public/hospedagem/9por_do_sol.jpg?itok=k_NmlxMG"
+ ],
+ "catFotos": {
+  "casa": "https://ubatubaon.com.br/sites/default/files/styles/capa_tamanho/public/hospedagem/caparecortada3.jpg?itok=-VD-8l9T"
+ },
+ "lat": -23.378592816879276,
+ "lng": -44.965205981796316,
+ "endereco": "R. Boa Vista, 51, Prumirim (entrada BR-101 km 29/30), Ubatuba/SP",
+ "whatsapp": "5512997395838",
+ "fonteFotos": "https://ubatubaon.com.br/hospedagem/casa-do-maravilha"
+}

@@ -1,0 +1,24 @@
+{
+ "nome": "Pousada Pedra Porosa",
+ "regiao": "norte",
+ "near": [
+  "Félix",
+  "Vermelha do Norte",
+  "Prumirim"
+ ],
+ "fotos": [
+  "https://ubatubaon.com.br/sites/default/files/styles/capa_tamanho/public/hospedagem/pedra-porosa-capa-crop.jpg?itok=fQGbk8n1",
+  "https://ubatubaon.com.br/sites/default/files/styles/imagem_galeria_de_fotos/public/hospedagem/pedra-porosa-foto-1.jpg?itok=FXwq0deX",
+  "https://ubatubaon.com.br/sites/default/files/styles/imagem_galeria_de_fotos/public/hospedagem/pedra-porosa-foto-2.jpg?itok=UeB-867s",
+  "https://ubatubaon.com.br/sites/default/files/styles/imagem_galeria_de_fotos/public/hospedagem/pedra-porosa-foto-3.jpg?itok=SrCQxmQf",
+  "https://ubatubaon.com.br/sites/default/files/styles/imagem_galeria_de_fotos/public/hospedagem/pedra-porosa-foto-4.jpg?itok=nG_VWtwP"
+ ],
+ "catFotos": {
+  "casa": "https://ubatubaon.com.br/sites/default/files/styles/capa_tamanho/public/hospedagem/pedra-porosa-capa-crop.jpg?itok=fQGbk8n1"
+ },
+ "lat": -23.399867668904506,
+ "lng": -45.013803196627066,
+ "endereco": "Rua Manoel Soares da Silva, 389, Praia do Itamambuca, Ubatuba/SP",
+ "whatsapp": "5512988309642",
+ "fonteFotos": "https://ubatubaon.com.br/hospedagem/pousada-pedra-porosa"
+}

@@ -1,0 +1,26 @@
+{
+ "nome": "Pousada Rancho do Onofre",
+ "regiao": "norte",
+ "near": [
+  "Ubatumirim",
+  "Picinguaba",
+  "Puruba"
+ ],
+ "logoUrl": "https://ubatubaon.com.br/sites/default/files/styles/medium/public/logo_3.jpg?itok=Eh1DrAE2",
+ "logoBadge": true,
+ "fotos": [
+  "https://ubatubaon.com.br/sites/default/files/hospedagem/capa%20recortada%203.jpg",
+  "https://ubatubaon.com.br/sites/default/files/styles/imagem_galeria_de_fotos/public/hospedagem/vista%20aerea.jpg?itok=e_MoL6ik",
+  "https://ubatubaon.com.br/sites/default/files/styles/imagem_galeria_de_fotos/public/hospedagem/deck.jpg?itok=hVQuQ2aY",
+  "https://ubatubaon.com.br/sites/default/files/styles/imagem_galeria_de_fotos/public/hospedagem/quarto.jpg?itok=IOm-F-ga",
+  "https://ubatubaon.com.br/sites/default/files/styles/imagem_galeria_de_fotos/public/hospedagem/vista%20praia.jpg?itok=8Ga2JluT"
+ ],
+ "catFotos": {
+  "casa": "https://ubatubaon.com.br/sites/default/files/hospedagem/capa%20recortada%203.jpg"
+ },
+ "lat": -23.36018319639149,
+ "lng": -44.88873191903167,
+ "endereco": "BR-101 km 13, Praia da Almada, Ubatuba/SP (Booking/Laterooms: Avenida Almada, 11)",
+ "whatsapp": "5512996174232",
+ "fonteFotos": "https://ubatubaon.com.br/hospedagem/pousada-rancho-do-onofre"
+}

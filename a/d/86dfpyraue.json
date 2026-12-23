@@ -1,0 +1,26 @@
+{
+ "nome": "Pousada Aquária",
+ "regiao": "sul",
+ "near": [
+  "Lagoinha",
+  "Sapê",
+  "Praia Dura"
+ ],
+ "logoUrl": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/12/a9/14/52/logotipo.jpg",
+ "logoBadge": true,
+ "fotos": [
+  "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/12/a9/11/ea/pousada-aquaria.jpg",
+  "https://cdn.ostrovok.ru/t/640x400/content/d4/7f/d47f5ea91f85b2ef56fcd67733260eeb5a2739a1.JPEG",
+  "https://cdn.ostrovok.ru/t/640x400/content/2c/78/2c783e38703d230253d9339c673f80711fbfdbc8.JPEG",
+  "https://cdn.ostrovok.ru/t/640x400/content/60/b3/60b3240ea5ec8e037010f96884914757e40a481f.JPEG",
+  "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/12/a9/14/50/cafe-da-manha.jpg"
+ ],
+ "catFotos": {
+  "casa": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/12/a9/11/ea/pousada-aquaria.jpg"
+ },
+ "lat": -23.53626,
+ "lng": -45.23124,
+ "endereco": "Rua Sargento Geraldo Berti, 288 - Praia da Maranduba, Ubatuba/SP, 11680-000",
+ "whatsapp": "5511999090436",
+ "fonteFotos": "https://ostrovok.ru/hotel/brazil/ubatuba/mid7716539/pousada_aquaria ; https://www.tripadvisor.com/Hotel_Review-g303633-d5031442-Reviews-Pousada_Aquaria-Ubatuba_State_of_Sao_Paulo.html"
+}

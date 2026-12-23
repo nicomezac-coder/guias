@@ -1,0 +1,25 @@
+{
+ "nome": "Pousada do Beto",
+ "regiao": "centro",
+ "near": [
+  "Perequê-Açu",
+  "Itaguá",
+  "Centro"
+ ],
+ "fotos": [
+  "https://images.trvl-media.com/lodging/20000000/19770000/19761900/19761830/af952c52.jpg?impolicy=fcrop&w=1200&h=800",
+  "https://images.trvl-media.com/lodging/20000000/19770000/19761900/19761830/d62647a4.jpg?impolicy=fcrop&w=1200&h=800",
+  "https://images.trvl-media.com/lodging/20000000/19770000/19761900/19761830/16c707f3.jpg?impolicy=fcrop&w=1200&h=800",
+  "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/7054/pousada-do-beto-5.jpg",
+  "https://www.maispousadas.com.br/imagens/pousadas/sp/ubatuba/7054/pousada-do-beto-1.jpg"
+ ],
+ "catFotos": {
+  "casa": "https://images.trvl-media.com/lodging/20000000/19770000/19761900/19761830/af952c52.jpg?impolicy=fcrop&w=1200&h=800"
+ },
+ "lat": -23.42158,
+ "lng": -45.06815,
+ "googleNota": "9,8/10 hotels.com (125 avaliações externas)",
+ "endereco": "Rua dos Franciscos, 71, Perequê-Açu, Ubatuba/SP, CEP 11695-214",
+ "whatsapp": "5512991897121",
+ "fonteFotos": "https://id.hotels.com/ho633378560/pousada-do-beto-ubatuba-brazil (2 primeiras = fachada/exterior) + https://www.maispousadas.com.br/pousadas-em-ubatuba-sp/pousada-do-beto.html"
+}

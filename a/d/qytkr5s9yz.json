@@ -1,0 +1,24 @@
+{
+ "nome": "Papito Hospedagem",
+ "regiao": "centro",
+ "near": [
+  "Centro",
+  "Barra Seca",
+  "Itaguá"
+ ],
+ "fotos": [
+  "https://ubatubaon.com.br/sites/default/files/styles/capa_tamanho/public/hospedagem/185100482.jpg?itok=1H-FXjt5",
+  "https://ubatubaon.com.br/sites/default/files/styles/imagem_galeria_de_fotos/public/hospedagem/185237981.jpg?itok=uBPgz9zT",
+  "https://ubatubaon.com.br/sites/default/files/styles/imagem_galeria_de_fotos/public/hospedagem/185237984.jpg?itok=DRg4yETi",
+  "https://ubatubaon.com.br/sites/default/files/styles/imagem_galeria_de_fotos/public/hospedagem/191672264.jpg?itok=YmoP3YDq",
+  "https://ubatubaon.com.br/sites/default/files/styles/imagem_galeria_de_fotos/public/hospedagem/216451302.jpg?itok=lDvPUaY-"
+ ],
+ "catFotos": {
+  "casa": "https://ubatubaon.com.br/sites/default/files/styles/capa_tamanho/public/hospedagem/185100482.jpg?itok=1H-FXjt5"
+ },
+ "lat": -23.41558706036091,
+ "lng": -45.06005335851114,
+ "endereco": "Av. Josias Ramos Nogueira, Perequê-Açu, Ubatuba/SP",
+ "whatsapp": "5512981864535",
+ "fonteFotos": "https://ubatubaon.com.br/hospedagem/papito-hospedagem"
+}

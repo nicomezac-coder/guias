@@ -1,0 +1,26 @@
+{
+ "nome": "Casa Sol Sanchez Maranduba",
+ "regiao": "sul",
+ "near": [
+  "Lagoinha",
+  "Sapê",
+  "Praia Dura"
+ ],
+ "logoUrl": "https://ubatubaon.com.br/sites/default/files/styles/medium/public/logo2022.png?itok=s3Oy7Ndb",
+ "logoBadge": true,
+ "fotos": [
+  "https://ubatubaon.com.br/sites/default/files/styles/capa_tamanho/public/hospedagem/2%20fachada.jpg?itok=fyLYkIfE",
+  "https://ubatubaon.com.br/sites/default/files/styles/imagem_galeria_de_fotos/public/hospedagem/frente%20da%20casa.jpeg?itok=vkBLKVb0",
+  "https://ubatubaon.com.br/sites/default/files/styles/imagem_galeria_de_fotos/public/hospedagem/%C3%A1rea%20de%20churras_0.jpeg?itok=KU0JZ2uV",
+  "https://ubatubaon.com.br/sites/default/files/styles/imagem_galeria_de_fotos/public/hospedagem/copa%20e%20cozinha.jpeg?itok=6IiPtgw8",
+  "https://ubatubaon.com.br/sites/default/files/styles/imagem_galeria_de_fotos/public/hospedagem/quarto%201.jpeg?itok=9X-b6KXH"
+ ],
+ "catFotos": {
+  "casa": "https://ubatubaon.com.br/sites/default/files/styles/capa_tamanho/public/hospedagem/2%20fachada.jpg?itok=fyLYkIfE"
+ },
+ "lat": -23.541219103709196,
+ "lng": -45.23352679350127,
+ "endereco": "Rua Cabo Norberto Henrique Weber, Maranduba, Ubatuba/SP",
+ "whatsapp": "5519996017633",
+ "fonteFotos": "https://ubatubaon.com.br/hospedagem/casa-p-8-pessoas-consulte-valores-para-fds-e-feriados"
+}

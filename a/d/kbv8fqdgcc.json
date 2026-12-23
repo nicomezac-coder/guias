@@ -7,12 +7,15 @@
   "Barra Seca"
  ],
  "fotos": [
-  "https://ak-d.tripcdn.com/images/220q0k000000bdyun5249_R_960_660_R5_D.jpg"
+  "https://ak-d.tripcdn.com/images/220q0k000000bdyun5249_R_960_660_R5_D.jpg",
+  "https://dynamic-media-cdn.tripadvisor.com/media/partner/bookingcom/photo-o/2e/19/d4/5d/property-building.jpg?w=1200&h=-1&s=1",
+  "https://dynamic-media-cdn.tripadvisor.com/media/partner/bookingcom/photo-o/2d/f9/35/3f/property-building.jpg?w=1200&h=-1&s=1",
+  "https://dynamic-media-cdn.tripadvisor.com/media/partner/bookingcom/photo-o/32/26/a6/39/pousada-recanto-da-tr.jpg?w=1200&h=-1&s=1"
  ],
  "catFotos": {
   "casa": "https://ak-d.tripcdn.com/images/220q0k000000bdyun5249_R_960_660_R5_D.jpg"
  },
  "endereco": "Rua Carlos Augusto do Amaral, 81 - Perequê-Açu, Ubatuba/SP",
  "whatsapp": "5512996556080",
- "fonteFotos": "https://www.trip.com/hotels/ubatuba-hotel-detail-10836740/pousada-recanto-da-traineira/"
+ "fonteFotos": "https://www.trip.com/hotels/ubatuba-hotel-detail-10836740/pousada-recanto-da-traineira/ (capa, alt 'hotel overview picture') + https://www.tripadvisor.com/Hotel_Review-g303633-d12638362-Reviews-Pousada_Recanto_da_Traineira-Ubatuba_State_of_Sao_Paulo.html (3 fotos de parceiro Booking, 2 rotuladas 'property-building')"
 }

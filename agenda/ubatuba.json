@@ -1,17 +1,6 @@
 {
- "updated": "22/12/2026 19:40",
+ "updated": "23/12/2026 05:40",
  "items": [
-  {
-   "data": "2026-12-22",
-   "hora": "a confirmar",
-   "titulo": "DJ Orisun e Step Patriz",
-   "local": "Som Bar & Love (Praça Exaltação da Santa Cruz / R. Condessa de Vimieiro, 28, ao lado do Teatro Municipal)",
-   "bairro": "Centro",
-   "tipo": "DJ",
-   "preco": "a confirmar",
-   "fonte": "https://tocaonde.com.br/events/438647-dj-orisun-som-bar-love-ubatuba",
-   "status": "confirmado"
-  },
   {
    "data": "2026-12-23",
    "hora": "19h",
@@ -179,24 +168,35 @@
   },
   {
    "data": "2026-12-29",
-   "hora": "22h",
-   "titulo": "DJ Gbro",
-   "local": "180 Ubatuba",
-   "bairro": "",
-   "tipo": "DJ",
+   "hora": "a confirmar",
+   "titulo": "Forró dos Ratos",
+   "local": "Mucunã (R. Cuaquira, 503, Prainha do Matarazzo)",
+   "bairro": "Perequê-Açu",
+   "tipo": "forró",
    "preco": "a confirmar",
-   "fonte": "https://tocaonde.com.br/events/127179-dj-gbro-180-ubatuba-ubatuba",
+   "fonte": "https://tocaonde.com.br/shows/ubatuba",
    "status": "confirmado"
   },
   {
-   "data": "2026-12-29",
-   "hora": "23h",
-   "titulo": "Carol Seubert, ISHIMARU e Pedro Eustaquio",
-   "local": "Red Beach Club",
-   "bairro": "",
-   "tipo": "DJ",
+   "data": "2026-12-30",
+   "hora": "19h",
+   "titulo": "Ubafest: Especial Pagode",
+   "local": "Praça de Eventos João Terra, Av. Iperoig",
+   "bairro": "Centro",
+   "tipo": "pagode",
+   "preco": "Grátis",
+   "fonte": "https://www.cbnvale.com.br/ubafest-tem-shows-gratis-e-gastronomia-variada-em-ubatuba/",
+   "status": "atração a confirmar"
+  },
+  {
+   "data": "2026-12-30",
+   "hora": "a confirmar",
+   "titulo": "MC Paiva",
+   "local": "Varanda Praia (Av. Armando Barros Pereira, 349/361)",
+   "bairro": "Praia Grande",
+   "tipo": "show",
    "preco": "a confirmar",
-   "fonte": "https://tocaonde.com.br/events/434152-carol-seubert-red-beach-club-ubatuba",
+   "fonte": "https://tocaonde.com.br/shows/ubatuba",
    "status": "confirmado"
   }
  ]

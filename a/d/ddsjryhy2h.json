@@ -1,0 +1,26 @@
+{
+ "nome": "Pousada Maanaim",
+ "regiao": "centro",
+ "near": [
+  "Toninhas",
+  "Santa Rita",
+  "Lázaro"
+ ],
+ "logoUrl": "https://ubatubaon.com.br/sites/default/files/styles/medium/public/maanaim_logo_crop.jpg?itok=Z0JemqwA",
+ "logoBadge": true,
+ "fotos": [
+  "https://ubatubaon.com.br/sites/default/files/styles/capa_tamanho/public/hospedagem/maanaim_capa_crop.jpg?itok=WEoOqbZX",
+  "https://ubatubaon.com.br/sites/default/files/styles/imagem_galeria_de_fotos/public/hospedagem/maanaim_foto_1.jpg?itok=YxMAfvYw",
+  "https://ubatubaon.com.br/sites/default/files/styles/imagem_galeria_de_fotos/public/hospedagem/maanaim_foto_2.jpg?itok=stlVHUnA",
+  "https://ubatubaon.com.br/sites/default/files/styles/imagem_galeria_de_fotos/public/hospedagem/maanaim_foto_3.jpg?itok=M-Z5y98Z",
+  "https://ubatubaon.com.br/sites/default/files/styles/imagem_galeria_de_fotos/public/hospedagem/maanaim_foto_4.jpg?itok=7IJTMFyf"
+ ],
+ "catFotos": {
+  "casa": "https://ubatubaon.com.br/sites/default/files/styles/capa_tamanho/public/hospedagem/maanaim_capa_crop.jpg?itok=WEoOqbZX"
+ },
+ "lat": -23.492748673033642,
+ "lng": -45.08862759173354,
+ "endereco": "Av. Beira Mar, 552 - Praia da Enseada, Ubatuba/SP",
+ "whatsapp": "5512997000556",
+ "fonteFotos": "https://ubatubaon.com.br/hospedagem/pousada-maanaim"
+}
