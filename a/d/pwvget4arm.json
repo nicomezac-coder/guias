@@ -1,0 +1,24 @@
+{
+ "nome": "Ubatuba Surf Hostel",
+ "regiao": "sul",
+ "near": [
+  "Lagoinha",
+  "Sapé",
+  "Maranduba"
+ ],
+ "fotos": [
+  "https://www.hostelz.com/pics/imported/listings/big/10/5362010.jpg",
+  "https://q-xx.bstatic.com/xdata/images/hotel/max500/504191390.jpg",
+  "https://q-xx.bstatic.com/xdata/images/hotel/max500/790962106.jpg",
+  "https://q-xx.bstatic.com/xdata/images/hotel/max500/284461195.jpg"
+ ],
+ "catFotos": {
+  "casa": "https://www.hostelz.com/pics/imported/listings/big/10/5362010.jpg"
+ },
+ "lat": -23.524666,
+ "lng": -45.214857,
+ "googleNota": "4,4 (64 avaliações)",
+ "endereco": "Av. Marginal B, 156, Jardim Marisol, Lagoinha, Ubatuba/SP, 11682-400",
+ "whatsapp": "5511976257720",
+ "fonteFotos": "https://www.hostelz.com/hostel/300027-Ubatuba-Surf-Hostel-Apenas-A-60-Metros-Da-Praia-Da-Lagoinha"
+}

@@ -1,0 +1,22 @@
+{
+ "nome": "Casa Praia da Lagoinha",
+ "regiao": "sul",
+ "near": [
+  "Lagoinha",
+  "Sapé"
+ ],
+ "fotos": [
+  "https://itin-dev.wanderlogstatic.com/freeImage/lXFxiyt6LSlvDcgy1isus9mQMrgBal4u",
+  "https://itin-dev.wanderlogstatic.com/freeImage/U5A3dMRD2oxi3CXfdELFZWJeHSor2LRL",
+  "https://itin-dev.wanderlogstatic.com/freeImage/RSQohvv3u4HFd84yiG4G9n2pdWlVYFVU"
+ ],
+ "catFotos": {
+  "casa": "https://itin-dev.wanderlogstatic.com/freeImage/lXFxiyt6LSlvDcgy1isus9mQMrgBal4u"
+ },
+ "lat": -23.510863,
+ "lng": -45.197266,
+ "googleNota": "4,6 (75 avaliações)",
+ "endereco": "R. Corcovado, 803, Praia da Lagoinha, Ubatuba/SP, 11680-000",
+ "whatsapp": "5512996477773",
+ "fonteFotos": "https://wanderlog.com/place/details/1759817/casa-praia-da-lagoinha"
+}

@@ -1,0 +1,24 @@
+{
+ "nome": "Urbano Suítes",
+ "regiao": "centro",
+ "near": [
+  "Centro",
+  "Iperoig",
+  "Itaguá"
+ ],
+ "fotos": [
+  "https://www.urbanosuites.com.br/images/fachada-2017/01-fachada.jpg",
+  "https://www.urbanosuites.com.br/images/yootheme/demo/slideshow/fachada-interna.jpg",
+  "https://images.trvl-media.com/lodging/28000000/27240000/27235700/27235656/e98ed7df.jpg?impolicy=fcrop&w=1200&h=800",
+  "https://images.trvl-media.com/lodging/28000000/27240000/27235700/27235656/d8c5b53b.jpg?impolicy=fcrop&w=1200&h=800"
+ ],
+ "catFotos": {
+  "casa": "https://www.urbanosuites.com.br/images/fachada-2017/01-fachada.jpg"
+ },
+ "lat": -23.434722,
+ "lng": -45.08028,
+ "googleNota": "4,6 (339 avaliações)",
+ "endereco": "R. Conceição, 1061, Centro, Ubatuba/SP, 11680-000",
+ "whatsapp": "5512991360500",
+ "fonteFotos": "https://www.urbanosuites.com.br/ (alt 'Pousada Urbano Suites' e '01-fachada') + https://ca.hotels.com/es/ho872540992/urbano-suites-ubatuba-brasil (cozinha azul, quarto)"
+}

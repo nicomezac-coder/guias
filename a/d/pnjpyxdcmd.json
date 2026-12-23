@@ -1,0 +1,25 @@
+{
+ "nome": "Terra das Tribos Ecoturismo",
+ "regiao": "sul",
+ "near": [
+  "Perequê-Mirim",
+  "Enseada",
+  "Santa Rita"
+ ],
+ "logoUrl": "https://www.terradastribos.com.br/img/tribos_logo_18.png",
+ "logoBadge": true,
+ "fotos": [
+  "https://www.terradastribos.com.br/fotos/hostel/b678043ca8993ac6a270855fb1b8f840.jpg",
+  "https://www.terradastribos.com.br/fotos/hostel/6b39778ff8d01762cc7ae9394757ff7e.jpg",
+  "https://www.terradastribos.com.br/fotos/hostel/287b08963d093f3a46dcb063d57ce5f5.jpg"
+ ],
+ "catFotos": {
+  "casa": "https://www.terradastribos.com.br/fotos/hostel/b678043ca8993ac6a270855fb1b8f840.jpg"
+ },
+ "lat": -23.488426,
+ "lng": -45.1026,
+ "googleNota": "4,9 (338 avaliações)",
+ "endereco": "Av. Marginal, 2 - 213 A, Perequê-Mirim, Ubatuba/SP, 11680-000",
+ "whatsapp": "5512996534595",
+ "fonteFotos": "https://www.terradastribos.com.br/hostel.php"
+}

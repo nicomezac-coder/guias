@@ -1,5 +1,5 @@
 {
- "updated": "23/12/2026 14:40",
+ "updated": "23/12/2026 19:40",
  "items": [
   {
    "data": "2026-12-23",
@@ -9,8 +9,8 @@
    "bairro": "Centro",
    "tipo": "festival",
    "preco": "Grátis",
-   "fonte": "https://www.netcampos.com/noticias/2026/12/ubafest-tem-shows-gratuitos-em-ubatuba-ate-janeiro-com-sampa-crew-e-festa-da-virada.html",
-   "status": "atração a confirmar"
+   "fonte": "https://tocaonde.com.br/events/436395-giovana-golcalves-e-banda-ubafesta-2026-ubatuba",
+   "status": "a confirmar"
   },
   {
    "data": "2026-12-23",
@@ -31,7 +31,7 @@
    "bairro": "Centro",
    "tipo": "festival",
    "preco": "Grátis",
-   "fonte": "https://www.netcampos.com/noticias/2026/12/ubafest-tem-shows-gratuitos-em-ubatuba-ate-janeiro-com-sampa-crew-e-festa-da-virada.html",
+   "fonte": "https://www.cbnvale.com.br/ubafest-tem-shows-gratis-e-gastronomia-variada-em-ubatuba/",
    "status": "confirmado"
   },
   {
@@ -53,18 +53,7 @@
    "bairro": "Centro",
    "tipo": "festival",
    "preco": "Grátis",
-   "fonte": "https://www.netcampos.com/noticias/2026/12/ubafest-tem-shows-gratuitos-em-ubatuba-ate-janeiro-com-sampa-crew-e-festa-da-virada.html",
-   "status": "confirmado"
-  },
-  {
-   "data": "2026-12-25",
-   "hora": "noite",
-   "titulo": "Trio Praiano e Samba da Casca",
-   "local": "Mucunã (R. Cuaquira, 503, Prainha do Matarazzo)",
-   "bairro": "Perequê-Açu",
-   "tipo": "forró",
-   "preco": "a confirmar",
-   "fonte": "https://tocaonde.com.br/events/427319-trio-praiano-mucuna-ubatuba",
+   "fonte": "https://www.cbnvale.com.br/ubafest-tem-shows-gratis-e-gastronomia-variada-em-ubatuba/",
    "status": "confirmado"
   },
   {
@@ -75,18 +64,7 @@
    "bairro": "Centro",
    "tipo": "festival",
    "preco": "Grátis",
-   "fonte": "https://www.netcampos.com/noticias/2026/12/ubafest-tem-shows-gratuitos-em-ubatuba-ate-janeiro-com-sampa-crew-e-festa-da-virada.html",
-   "status": "confirmado"
-  },
-  {
-   "data": "2026-12-26",
-   "hora": "noite",
-   "titulo": "Tairini e Banda Odoyá",
-   "local": "Mucunã (R. Cuaquira, 503, Prainha do Matarazzo)",
-   "bairro": "Perequê-Açu",
-   "tipo": "forró",
-   "preco": "a confirmar",
-   "fonte": "https://tocaonde.com.br/events/427320-tairini-mucuna-ubatuba",
+   "fonte": "https://www.cbnvale.com.br/ubafest-tem-shows-gratis-e-gastronomia-variada-em-ubatuba/",
    "status": "confirmado"
   },
   {
@@ -108,7 +86,7 @@
    "bairro": "Centro",
    "tipo": "festival",
    "preco": "Grátis",
-   "fonte": "https://www.netcampos.com/noticias/2026/12/ubafest-tem-shows-gratuitos-em-ubatuba-ate-janeiro-com-sampa-crew-e-festa-da-virada.html",
+   "fonte": "https://www.cbnvale.com.br/ubafest-tem-shows-gratis-e-gastronomia-variada-em-ubatuba/",
    "status": "confirmado"
   },
   {
@@ -130,7 +108,7 @@
    "bairro": "Centro",
    "tipo": "DJ",
    "preco": "Grátis",
-   "fonte": "https://www.netcampos.com/noticias/2026/12/ubafest-tem-shows-gratuitos-em-ubatuba-ate-janeiro-com-sampa-crew-e-festa-da-virada.html",
+   "fonte": "https://www.cbnvale.com.br/ubafest-tem-shows-gratis-e-gastronomia-variada-em-ubatuba/",
    "status": "confirmado"
   },
   {
@@ -141,7 +119,29 @@
    "bairro": "Centro",
    "tipo": "festival",
    "preco": "Grátis",
-   "fonte": "https://www.netcampos.com/noticias/2026/12/ubafest-tem-shows-gratuitos-em-ubatuba-ate-janeiro-com-sampa-crew-e-festa-da-virada.html",
+   "fonte": "https://www.cbnvale.com.br/ubafest-tem-shows-gratis-e-gastronomia-variada-em-ubatuba/",
+   "status": "confirmado"
+  },
+  {
+   "data": "2026-12-29",
+   "hora": "21h",
+   "titulo": "MC Tuto",
+   "local": "Varanda Praia (Av. Armando Barros Pereira, 349/361)",
+   "bairro": "Praia Grande",
+   "tipo": "funk",
+   "preco": "a confirmar",
+   "fonte": "https://tocaonde.com.br/events/336801-mc-tuto-varanda-praia-ubatuba",
+   "status": "confirmado"
+  },
+  {
+   "data": "2026-12-29",
+   "hora": "22h",
+   "titulo": "DJ Gbro",
+   "local": "180 Ubatuba (R. Cuaquira, 535)",
+   "bairro": "Centro",
+   "tipo": "DJ",
+   "preco": "a confirmar",
+   "fonte": "https://tocaonde.com.br/events/127179-dj-gbro-180-ubatuba-ubatuba",
    "status": "confirmado"
   },
   {
@@ -167,17 +167,6 @@
    "status": "confirmado"
   },
   {
-   "data": "2026-12-29",
-   "hora": "a confirmar",
-   "titulo": "Forró dos Ratos",
-   "local": "Mucunã (R. Cuaquira, 503, Prainha do Matarazzo)",
-   "bairro": "Perequê-Açu",
-   "tipo": "forró",
-   "preco": "a confirmar",
-   "fonte": "https://tocaonde.com.br/events/427322-forro-dos-ratos-mucuna-ubatuba",
-   "status": "confirmado"
-  },
-  {
    "data": "2026-12-30",
    "hora": "19h",
    "titulo": "Ubafest: Especial Pagode",
@@ -186,17 +175,28 @@
    "tipo": "pagode",
    "preco": "Grátis",
    "fonte": "https://www.cbnvale.com.br/ubafest-tem-shows-gratis-e-gastronomia-variada-em-ubatuba/",
-   "status": "atração a confirmar"
+   "status": "a confirmar"
   },
   {
    "data": "2026-12-30",
-   "hora": "a confirmar",
-   "titulo": "MC Paiva",
-   "local": "Varanda Praia (Av. Armando Barros Pereira, 349/361)",
-   "bairro": "Praia Grande",
-   "tipo": "show",
+   "hora": "19h",
+   "titulo": "Luara Oliveira e as Comadres; às 20h DJ Giovanne Andrade e Meninas do Poxa",
+   "local": "Gela Guela Beach (R. Guarani, 183, 2º andar)",
+   "bairro": "Centro",
+   "tipo": "samba",
    "preco": "a confirmar",
-   "fonte": "https://tocaonde.com.br/events/342245-mc-paiva-varanda-praia-ubatuba",
+   "fonte": "https://tocaonde.com.br/events/407350-luara-oliveira-e-as-comadres-gela-guela-beach-ubatuba",
+   "status": "confirmado"
+  },
+  {
+   "data": "2026-12-30",
+   "hora": "22h",
+   "titulo": "Lele JP",
+   "local": "180 Ubatuba (R. Cuaquira, 535)",
+   "bairro": "Centro",
+   "tipo": "DJ",
+   "preco": "a confirmar",
+   "fonte": "https://tocaonde.com.br/events/203001-lele-jp-180-ubatuba-ubatuba",
    "status": "confirmado"
   }
  ]

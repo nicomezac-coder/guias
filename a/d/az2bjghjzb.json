@@ -1,0 +1,25 @@
+{
+ "nome": "Suitesubatuba",
+ "regiao": "centro",
+ "near": [
+  "Estufa",
+  "Toninhas",
+  "Centro"
+ ],
+ "fotos": [
+  "https://images.trvl-media.com/lodging/90000000/89180000/89172200/89172106/23ce0832.jpg?impolicy=fcrop&w=1200&h=800",
+  "https://images.trvl-media.com/lodging/90000000/89180000/89172200/89172106/f9da6805.jpg?impolicy=fcrop&w=1200&h=800",
+  "https://images.trvl-media.com/lodging/90000000/89180000/89172200/89172106/47aa4581.jpg?impolicy=fcrop&w=1200&h=800",
+  "https://images.trvl-media.com/lodging/90000000/89180000/89172200/89172106/becca82f.jpg?impolicy=fcrop&w=1200&h=800",
+  "https://ak-d.tripcdn.com/images/0221e12000l4mddcvFB3A_R_960_660_R5_D.jpg"
+ ],
+ "catFotos": {
+  "casa": "https://images.trvl-media.com/lodging/90000000/89180000/89172200/89172106/23ce0832.jpg?impolicy=fcrop&w=1200&h=800"
+ },
+ "lat": -23.4556,
+ "lng": -45.07795,
+ "googleNota": "Hotels.com 8,8 (23 avaliações); Trip.com 8,8 (10)",
+ "endereco": "R. Juvêncio Amaro de Oliveira, 34, Estufa II, Ubatuba/SP, 11680-000",
+ "whatsapp": "5512974044216",
+ "fonteFotos": "https://sg.hotels.com/ho2854507392/suitesubatuba-ubatuba-brazil (legenda 'Exterior' na 23ce0832)"
+}
