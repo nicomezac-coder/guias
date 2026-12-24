@@ -16,10 +16,9 @@
  "catFotos": {
   "casa": "https://imgservice.thebeachestates.com/jpg/1200x720/AzRT8xsWDLcQL9frPSuXFfBPP68gnzkfmgGPsxCmnowuVp_VK83QtIkP7Bd-6IIMwiROpxHYlmLnqfwF6G3uzF-9BYmPFJoIdAeNf08DxFmW7i42dav2GY7sMQC_O8594ZfGuedl8670EgiOL8XFZDhqk-HdLNcSSN-H9B-V2NRHVzZfl8MgLvOYvNXV9azM"
  },
- "review": "",
- "placeIdPendente": true,
- "googleNota": "9,1 com 181 avaliações (Booking, via ViaMichelin; não é Google)",
- "endereco": "Rodovia BR-101 Km 37, casa 3, Itamambuca, Ubatuba/SP, 11680-000",
+ "review": "https://search.google.com/local/writereview?placeid=ChIJXf79m1VTzZQRsEyK-MFhxgo",
+ "googleNota": "4,9 no Google (73 avaliações)",
+ "endereco": "Rua Paulo Janet, casa 4, km 37,5, Praia do Itamambuca, Ubatuba/SP",
  "whatsapp": "5512953711560",
  "fonteFotos": "https://thebeachestates.com/property/m%C5%8Dmento-itamambuca/BC-1125891",
  "logoUrl": "d/mzfcedbv-logo.png",
@@ -27,5 +26,67 @@
  "plateLogo": "d/mzfcedbv-logo.png",
  "logoBadge": false,
  "logoH": 110,
- "cor": "#3A241B"
+ "cor": "#3A241B",
+ "lat": -23.4041549,
+ "lng": -45.0172214,
+ "acento": "#B08A5B",
+ "profFirst": "casal",
+ "tourProf": "casal",
+ "wellnessIntro": [
+  "Para completar os dias de deck, sauna e mar: terapias com uma terapeuta parceira da Almas Peregrinas. É só chamar e combinar o horário.",
+  "Terapias con una terapeuta asociada de Almas Peregrinas. Escribe y agenda.",
+  "Therapies with a partner therapist of Almas Peregrinas. Message to book."
+ ],
+ "wellness": [
+  {
+   "n": "Massagem Yoga Ayurvédica",
+   "by": "almas",
+   "img": "p/atma/massagem.jpg",
+   "d": [
+    "Massagem indiana com óleos e alongamentos do yoga. Solta o corpo depois do surf ou da trilha. Com a Atma.",
+    "Masaje indio con aceites y estiramientos. Con Atma.",
+    "Indian oil massage with yoga stretches. With Atma."
+   ],
+   "dur": "1h a 1h30",
+   "u": "https://wa.me/5512988552843?text=Oi%21%20Vim%20pelo%20guia%20do%20M%C5%8Dmento%20Itamambuca%20e%20quero%20agendar%20uma%20massagem%20ayurv%C3%A9dica"
+  },
+  {
+   "n": "Massagem com pedras quentes",
+   "by": "almas",
+   "img": "p/atma/pedras.jpg",
+   "d": [
+    "Pedras vulcânicas aquecidas e óleos essenciais. Ideal no fim da tarde, depois da sauna.",
+    "Piedras volcánicas calientes y aceites.",
+    "Hot volcanic stones and essential oils."
+   ],
+   "dur": "1h30",
+   "u": "https://wa.me/5512988552843?text=Oi%21%20Vim%20pelo%20guia%20do%20M%C5%8Dmento%20Itamambuca%20e%20quero%20agendar%20pedras%20quentes"
+  },
+  {
+   "n": "Aula de yoga",
+   "by": "almas",
+   "img": "p/atma/yoga.jpg",
+   "ar": "4/5",
+   "pos": "center 35%",
+   "d": [
+    "Individual ou para o casal, no deck ou na praia. Instrutora desde 2000.",
+    "Individual o en pareja, en el deck o la playa.",
+    "Private or for two, on the deck or the beach."
+   ],
+   "dur": "1h a 1h30",
+   "u": "https://wa.me/5512988552843?text=Oi%21%20Vim%20pelo%20guia%20do%20M%C5%8Dmento%20Itamambuca%20e%20quero%20agendar%20uma%20aula%20de%20yoga"
+  },
+  {
+   "n": "Reiki, massagem thai e escalda-pés",
+   "by": "almas",
+   "img": "p/atma/escalda-pes.jpg",
+   "d": [
+    "Também Reiki, EFT e ofurô. Pergunte pelo combo de meio dia de spa.",
+    "También Reiki, EFT y ofurô.",
+    "Also Reiki, EFT and ofuro."
+   ],
+   "dur": "30 min a 1h30",
+   "u": "https://wa.me/5512988552843?text=Oi%21%20Vim%20pelo%20guia%20do%20M%C5%8Dmento%20Itamambuca%20e%20quero%20saber%20das%20terapias"
+  }
+ ]
 }

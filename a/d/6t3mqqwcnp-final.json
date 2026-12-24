@@ -1,0 +1,164 @@
+{
+ "type": "casa",
+ "wifi": {
+  "ssid": "Casa Tribus Fundo / Frente",
+  "pass": "aurora2020!"
+ },
+ "checkin": [
+  "A partir das 15h",
+  "Desde las 15 h",
+  "From 3 pm"
+ ],
+ "checkout": [
+  "Até 12h",
+  "Hasta las 12 h",
+  "By noon"
+ ],
+ "breakfast": [
+  "Não incluso. Lofts e Casinha Terral têm cozinha",
+  "No incluido. Lofts y Casinha Terral tienen cocina",
+  "Not included. Lofts and Casinha Terral have a kitchen"
+ ],
+ "access": [
+  "Cada quarto tem uma caixa com senha. A gente te passa a senha pelo WhatsApp perto do check-in. Wi-Fi: rede Casa Tribus Fundo para os lofts Águas e Tribal; rede Casa Tribus Frente para a Casinha Terral e a Suíte Maia (a senha é a mesma). Não temos estacionamento, mas a rua é sem saída e tem muitas vagas, bem tranquilo de parar.",
+  "Cada cuarto tiene una caja con clave, que enviamos por WhatsApp cerca del check-in. Wi-Fi: red Casa Tribus Fundo para los lofts Águas y Tribal; Casa Tribus Frente para Casinha Terral y Suíte Maia (misma clave). No hay estacionamiento, pero la calle es sin salida y tiene muchos lugares.",
+  "Each room has a lockbox; we send the code by WhatsApp close to check-in. Wi-Fi: Casa Tribus Fundo for the Águas and Tribal lofts; Casa Tribus Frente for Casinha Terral and Suíte Maia (same password). No parking lot, but the dead-end street has plenty of spots."
+ ],
+ "rules": [
+  [
+   "Silêncio das 21h às 9h, pra todo mundo descansar.",
+   "Silencio de 21 a 9 h.",
+   "Quiet hours 9 pm to 9 am."
+  ],
+  [
+   "Separe os recicláveis limpos: vidro, metal e plástico.",
+   "Separa los reciclables limpios: vidrio, metal y plástico.",
+   "Sort clean recyclables: glass, metal and plastic."
+  ],
+  [
+   "Lixo orgânico e de banheiro vai embalado em saco plástico na lixeira do lado de fora.",
+   "Basura orgánica y del baño en bolsa, en el basurero de afuera.",
+   "Organic and bathroom waste goes bagged in the outside bin."
+  ],
+  [
+   "Na cozinha tem pratos, talheres, chaleira elétrica e garrafa térmica. A Suíte Maia não tem cozinha, mas tem frigobar.",
+   "Hay platos, cubiertos, hervidor y termo. La Suíte Maia no tiene cocina, pero tiene frigobar.",
+   "Plates, cutlery, kettle and thermos provided. Suíte Maia has a minibar, no kitchen."
+  ]
+ ],
+ "trash": [
+  "Recicláveis limpos (vidro, metal e plástico) separados. Orgânico e lixo de banheiro embalados na lixeira do lado de fora.",
+  "Reciclables limpios separados; orgánico en bolsa en el basurero de afuera.",
+  "Clean recyclables sorted; organic waste bagged in the outside bin."
+ ],
+ "checklist": [
+  [
+   "Lixo orgânico na lixeira do lado de fora",
+   "Basura orgánica en el basurero de afuera",
+   "Organic trash in the outside bin"
+  ],
+  [
+   "Ventiladores e luzes desligados",
+   "Ventiladores y luces apagados",
+   "Fans and lights off"
+  ],
+  [
+   "Porta fechada e chave/senha conforme combinado",
+   "Puerta cerrada",
+   "Door closed"
+  ]
+ ],
+ "eat": [
+  {
+   "tag": [
+    "Perto da casa",
+    "Cerca de la casa",
+    "Near the house"
+   ],
+   "items": [
+    {
+     "n": "Restaurante Todas as Luas",
+     "d": [
+      "Cozinha contemporânea, polvo, baby beef e drinks. Todo dia das 13h às 22h.",
+      "Cocina contemporánea, todos los días 13 a 22 h.",
+      "Contemporary food, daily 1 to 10 pm."
+     ],
+     "q": "Restaurante Todas as Luas Itamambuca"
+    },
+    {
+     "n": "Quintal do Mar",
+     "d": [
+      "Frutos do mar com espaço amplo, perto da praia. Todo dia das 12h às 22h.",
+      "Mariscos, todos los días 12 a 22 h.",
+      "Seafood, daily noon to 10 pm."
+     ],
+     "q": "Quintal do Mar Itamambuca"
+    },
+    {
+     "n": "Padang Restaurante e Pizzaria",
+     "d": [
+      "Pratos grandes, sushi e pizza. Aceita pets. Das 9h à meia-noite.",
+      "Platos grandes, sushi y pizza. Pet friendly.",
+      "Big plates, sushi and pizza. Pet friendly."
+     ],
+     "q": "Padang Restaurante Itamambuca"
+    },
+    {
+     "n": "Restaurante Concha do Mar",
+     "d": [
+      "Palmito assado na brasa e pastel caprichado. Fecha aos domingos.",
+      "Palmito asado y pasteles. Cierra los domingos.",
+      "Grilled heart of palm. Closed Sundays."
+     ],
+     "q": "Restaurante Concha do Mar Itamambuca"
+    }
+   ]
+  },
+  {
+   "tag": [
+    "Mercado e farmácia",
+    "Mercado y farmacia",
+    "Groceries & pharmacy"
+   ],
+   "items": [
+    {
+     "n": "Mercadinho do Guina",
+     "d": [
+      "Dentro da Vila de Itamambuca, pertinho. Tem gelo, carvão e o básico.",
+      "En la Vila, muy cerca.",
+      "Inside the Vila, very close."
+     ],
+     "q": "Mercadinho do Guina Itamambuca"
+    },
+    {
+     "n": "Empório Itamambuca",
+     "d": [
+      "Das 7h às 23h, todo dia. Salva depois das 22h.",
+      "De 7 a 23 h todos los días.",
+      "7 am to 11 pm daily."
+     ],
+     "q": "Empório Itamambuca"
+    },
+    {
+     "n": "Supermercado Primata",
+     "d": [
+      "Boa seleção de frutas, verduras e carnes.",
+      "Buena selección de frutas y carnes.",
+      "Good produce and meat."
+     ],
+     "q": "Supermercado Primata Itamambuca"
+    },
+    {
+     "n": "Smidi Farma Itamambuca",
+     "d": [
+      "Farmácia na avenida de acesso. Das 8h às 20h (sex e sáb até 22h).",
+      "Farmacia, 8 a 20 h.",
+      "Pharmacy, 8 am to 8 pm."
+     ],
+     "q": "Smidi Farma Itamambuca"
+    }
+   ]
+  }
+ ],
+ "whatsapp": "5512991206251"
+}
