@@ -1,0 +1,22 @@
+{
+ "nome": "Altamare Residence Club",
+ "regiao": "centro",
+ "near": [
+  "Praia das Toninhas",
+  "Praia Grande",
+  "Enseada"
+ ],
+ "fotos": [
+  "https://ak-d.tripcdn.com/images/0224812000tfhbe8e35E7_R_960_660_R5_D.jpg",
+  "https://ak-d.tripcdn.com/images/0221r12000tfhd70bA71F_R_339_206_R5_D.jpg",
+  "https://ak-d.tripcdn.com/images/0225j12000tfhauzyA8E3_R_339_206_R5_D.jpg",
+  "https://ak-d.tripcdn.com/images/0220t12000tfhbef496D9_R_339_206_R5_D.jpg",
+  "https://ak-d.tripcdn.com/images/0225w12000tfhdfk545F6_R_339_206_R5_D.jpg"
+ ],
+ "endereco": "Rua Doutor Vereador Ary de Carvalho, 14, Ubatuba/SP",
+ "whatsapp": "5512996294816",
+ "fonteFotos": "Trip.com 131266381 (galeria; miniaturas 339x206, só a capa em 960x660)",
+ "catFotos": {
+  "casa": "https://ak-d.tripcdn.com/images/0224812000tfhbe8e35E7_R_960_660_R5_D.jpg"
+ }
+}

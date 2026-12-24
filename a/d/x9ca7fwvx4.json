@@ -1,0 +1,23 @@
+{
+ "nome": "Hostel Trópico de Capricórnio - Tenório",
+ "regiao": "centro",
+ "near": [
+  "Praia do Tenório",
+  "Praia Vermelha do Centro",
+  "Praia Grande"
+ ],
+ "fotos": [
+  "https://www.hostelz.com/pics/imported/listings/big/39/6805039.jpg",
+  "https://www.hostelz.com/pics/imported/listings/thumbnails/41/6805041.jpg",
+  "https://www.hostelz.com/pics/imported/listings/thumbnails/43/6805043.jpg",
+  "https://q-xx.bstatic.com/xdata/images/hotel/max500/595880143.jpg",
+  "https://q-xx.bstatic.com/xdata/images/hotel/max500/270473185.jpg",
+  "https://q-xx.bstatic.com/xdata/images/hotel/max500/270473266.jpg"
+ ],
+ "endereco": "Av. Franklin de Tolêdo Piza, 289 - Tenório (Praia Vermelha), Ubatuba/SP",
+ "whatsapp": "5511997890725",
+ "fonteFotos": "hostelz.com 477418 (fotos importadas do anúncio + bstatic do Booking); conferir capa antes de usar (legendas só nas bstatic: quarto casal, família, dorm feminino 6)",
+ "catFotos": {
+  "casa": "https://www.hostelz.com/pics/imported/listings/big/39/6805039.jpg"
+ }
+}

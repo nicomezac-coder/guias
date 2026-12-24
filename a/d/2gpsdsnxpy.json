@@ -1,0 +1,23 @@
+{
+ "nome": "Sununga Flats",
+ "regiao": "centro",
+ "near": [
+  "Praia do Lázaro",
+  "Praia da Sununga",
+  "Gruta que Chora",
+  "Saco da Ribeira"
+ ],
+ "fotos": [
+  "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/23/19/8e/51/fachada-e-estacionamento.jpg?w=800&h=800&s=1",
+  "https://images.trvl-media.com/lodging/90000000/89690000/89684500/89684438/8b4d58f9.jpg?impolicy=resizecrop&rw=598&ra=fit",
+  "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/23/19/8f/9a/area-de-churrasqueira.jpg?w=1100&h=-1&s=1",
+  "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/23/19/91/08/detalhes-da-sala-e-cozinha.jpg?w=1100&h=1100&s=1",
+  "https://ak-d.tripcdn.com/images/0223p1200087gbcfdAA8B_R_960_660_R5_D.jpg"
+ ],
+ "endereco": "Estrada do Saco da Ribeira (R. João Glorioso da Cruz), 1076, Ubatuba/SP",
+ "whatsapp": "5512997459782",
+ "fonteFotos": "Tripadvisor 'Foto da gerência' (d4510513) + hotels.com ho2870902016 + Trip.com 9260801",
+ "catFotos": {
+  "casa": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/23/19/8e/51/fachada-e-estacionamento.jpg?w=800&h=800&s=1"
+ }
+}

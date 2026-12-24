@@ -1,5 +1,5 @@
 {
- "updated": "24/12/2026 05:40",
+ "updated": "24/12/2026 14:40",
  "items": [
   {
    "data": "2026-12-24",
@@ -35,6 +35,17 @@
    "status": "confirmado"
   },
   {
+   "data": "2026-12-25",
+   "hora": "a confirmar",
+   "titulo": "Trio Praiano e Samba da Casca",
+   "local": "Mucunã (R. Cuaquira, 503, Prainha do Matarazzo)",
+   "bairro": "Perequê-Açu",
+   "tipo": "forró",
+   "preco": "a confirmar",
+   "fonte": "https://tocaonde.com.br/events/427319-trio-praiano-mucuna-ubatuba",
+   "status": "confirmado"
+  },
+  {
    "data": "2026-12-26",
    "hora": "19h",
    "titulo": "Ubafest: Sandro e Adriano",
@@ -43,6 +54,17 @@
    "tipo": "festival",
    "preco": "Grátis",
    "fonte": "https://www.cbnvale.com.br/ubafest-tem-shows-gratis-e-gastronomia-variada-em-ubatuba/",
+   "status": "confirmado"
+  },
+  {
+   "data": "2026-12-26",
+   "hora": "a confirmar",
+   "titulo": "Tairini e Banda Odoyá",
+   "local": "Mucunã (R. Cuaquira, 503, Prainha do Matarazzo)",
+   "bairro": "Perequê-Açu",
+   "tipo": "forró",
+   "preco": "a confirmar",
+   "fonte": "https://tocaonde.com.br/events/427320-tairini-mucuna-ubatuba",
    "status": "confirmado"
   },
   {
@@ -65,17 +87,6 @@
    "tipo": "festival",
    "preco": "Grátis",
    "fonte": "https://www.cbnvale.com.br/ubafest-tem-shows-gratis-e-gastronomia-variada-em-ubatuba/",
-   "status": "confirmado"
-  },
-  {
-   "data": "2026-12-27",
-   "hora": "21h",
-   "titulo": "MC JVila",
-   "local": "Varanda Praia (Av. Armando Barros Pereira, 349/361)",
-   "bairro": "Praia Grande",
-   "tipo": "show",
-   "preco": "a confirmar",
-   "fonte": "https://tocaonde.com.br/events/323074-mc-jvila-varanda-praia-ubatuba",
    "status": "confirmado"
   },
   {
@@ -130,8 +141,8 @@
    "bairro": "Centro",
    "tipo": "pagode",
    "preco": "Grátis",
-   "fonte": "https://www.netcampos.com/noticias/2026/12/ubafest-tem-shows-gratuitos-em-ubatuba-ate-janeiro-com-sampa-crew-e-festa-da-virada.html",
-   "status": "a confirmar"
+   "fonte": "https://www.cbnvale.com.br/ubafest-tem-shows-gratis-e-gastronomia-variada-em-ubatuba/",
+   "status": "confirmado"
   },
   {
    "data": "2026-12-30",
@@ -158,12 +169,12 @@
   {
    "data": "2026-12-31",
    "hora": "19h",
-   "titulo": "Ubafest Especial da Virada: Pagode Preto no Branco (festa das 17h às 2h)",
+   "titulo": "Ubafest Especial da Virada: Pagode Preto no Branco + queima de fogos para 2027 (festa das 17h às 2h)",
    "local": "Praça de Eventos João Terra, Av. Iperoig",
    "bairro": "Centro",
    "tipo": "pagode",
    "preco": "Grátis",
-   "fonte": "https://www.netcampos.com/noticias/2026/12/ubafest-tem-shows-gratuitos-em-ubatuba-ate-janeiro-com-sampa-crew-e-festa-da-virada.html",
+   "fonte": "https://www.cbnvale.com.br/ubafest-tem-shows-gratis-e-gastronomia-variada-em-ubatuba/",
    "status": "confirmado"
   },
   {
@@ -187,17 +198,6 @@
    "preco": "a confirmar",
    "fonte": "https://tocaonde.com.br/events/357691-o-pagode-do-robinho-esquina-do-djalma-ubatuba",
    "status": "confirmado"
-  },
-  {
-   "data": "2026-12-31",
-   "hora": "0h",
-   "titulo": "Queima de fogos da virada (após o show do Preto no Branco, horário exato não divulgado)",
-   "local": "Praça de Eventos João Terra, Av. Iperoig",
-   "bairro": "Centro",
-   "tipo": "réveillon",
-   "preco": "Grátis",
-   "fonte": "https://kaimaresturismo.com.br/blog/reveillon-em-ubatuba/",
-   "status": "a confirmar"
   }
  ]
 }
