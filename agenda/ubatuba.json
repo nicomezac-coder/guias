@@ -1,28 +1,6 @@
 {
- "updated": "23/12/2026 19:40",
+ "updated": "24/12/2026 05:40",
  "items": [
-  {
-   "data": "2026-12-23",
-   "hora": "19h",
-   "titulo": "Ubafest: Cauê Banda (TocaOnde lista Giovana Gonçalves e Banda)",
-   "local": "Praça de Eventos João Terra, Av. Iperoig",
-   "bairro": "Centro",
-   "tipo": "festival",
-   "preco": "Grátis",
-   "fonte": "https://tocaonde.com.br/events/436395-giovana-golcalves-e-banda-ubafesta-2026-ubatuba",
-   "status": "a confirmar"
-  },
-  {
-   "data": "2026-12-23",
-   "hora": "20h",
-   "titulo": "Balanceiro",
-   "local": "Mucunã (R. Cuaquira, 503, Prainha do Matarazzo)",
-   "bairro": "Perequê-Açu",
-   "tipo": "show",
-   "preco": "a confirmar",
-   "fonte": "https://tocaonde.com.br/events/427317-balanceiro-mucuna-ubatuba",
-   "status": "confirmado"
-  },
   {
    "data": "2026-12-24",
    "hora": "19h",
@@ -124,30 +102,8 @@
   },
   {
    "data": "2026-12-29",
-   "hora": "21h",
-   "titulo": "MC Tuto",
-   "local": "Varanda Praia (Av. Armando Barros Pereira, 349/361)",
-   "bairro": "Praia Grande",
-   "tipo": "funk",
-   "preco": "a confirmar",
-   "fonte": "https://tocaonde.com.br/events/336801-mc-tuto-varanda-praia-ubatuba",
-   "status": "confirmado"
-  },
-  {
-   "data": "2026-12-29",
    "hora": "22h",
-   "titulo": "DJ Gbro",
-   "local": "180 Ubatuba (R. Cuaquira, 535)",
-   "bairro": "Centro",
-   "tipo": "DJ",
-   "preco": "a confirmar",
-   "fonte": "https://tocaonde.com.br/events/127179-dj-gbro-180-ubatuba-ubatuba",
-   "status": "confirmado"
-  },
-  {
-   "data": "2026-12-29",
-   "hora": "22h",
-   "titulo": "Opening Summer: Dirceu Pires, Victor Lou Music, Cat Dealers e Sharam Jey",
+   "titulo": "Opening Summer (Réveillon Open Bar Premium): Dirceu Pires, Victor Lou Music, Cat Dealers e Sharam Jey",
    "local": "Café de La Musique",
    "bairro": "",
    "tipo": "DJ",
@@ -174,7 +130,7 @@
    "bairro": "Centro",
    "tipo": "pagode",
    "preco": "Grátis",
-   "fonte": "https://www.cbnvale.com.br/ubafest-tem-shows-gratis-e-gastronomia-variada-em-ubatuba/",
+   "fonte": "https://www.netcampos.com/noticias/2026/12/ubafest-tem-shows-gratuitos-em-ubatuba-ate-janeiro-com-sampa-crew-e-festa-da-virada.html",
    "status": "a confirmar"
   },
   {
@@ -189,15 +145,59 @@
    "status": "confirmado"
   },
   {
-   "data": "2026-12-30",
-   "hora": "22h",
-   "titulo": "Lele JP",
-   "local": "180 Ubatuba (R. Cuaquira, 535)",
+   "data": "2026-12-31",
+   "hora": "18h",
+   "titulo": "Réveillon Gela Guela: DJ Giovanne Andrade, Luara Oliveira e as Comadre's e Rolê do Poxa",
+   "local": "Gela Guela Beach (R. Guarani, 183, 2º andar)",
    "bairro": "Centro",
-   "tipo": "DJ",
+   "tipo": "samba",
    "preco": "a confirmar",
-   "fonte": "https://tocaonde.com.br/events/203001-lele-jp-180-ubatuba-ubatuba",
+   "fonte": "https://tocaonde.com.br/events/290138-dj-giovanne-andrade-gela-guela-beach-ubatuba",
    "status": "confirmado"
+  },
+  {
+   "data": "2026-12-31",
+   "hora": "19h",
+   "titulo": "Ubafest Especial da Virada: Pagode Preto no Branco (festa das 17h às 2h)",
+   "local": "Praça de Eventos João Terra, Av. Iperoig",
+   "bairro": "Centro",
+   "tipo": "pagode",
+   "preco": "Grátis",
+   "fonte": "https://www.netcampos.com/noticias/2026/12/ubafest-tem-shows-gratuitos-em-ubatuba-ate-janeiro-com-sampa-crew-e-festa-da-virada.html",
+   "status": "confirmado"
+  },
+  {
+   "data": "2026-12-31",
+   "hora": "20h",
+   "titulo": "Réveillon Mucunã: Peixelétrico, Balanceiro e Samba da Casca",
+   "local": "Mucunã (R. Cuaquira, 503, Prainha do Matarazzo)",
+   "bairro": "Perequê-Açu",
+   "tipo": "forró",
+   "preco": "a confirmar",
+   "fonte": "https://tocaonde.com.br/events/423982-peixeletrico-oficial-mucuna-ubatuba",
+   "status": "confirmado"
+  },
+  {
+   "data": "2026-12-31",
+   "hora": "21h30",
+   "titulo": "O Pagode do Robinho",
+   "local": "Esquina do Djalma",
+   "bairro": "",
+   "tipo": "pagode",
+   "preco": "a confirmar",
+   "fonte": "https://tocaonde.com.br/events/357691-o-pagode-do-robinho-esquina-do-djalma-ubatuba",
+   "status": "confirmado"
+  },
+  {
+   "data": "2026-12-31",
+   "hora": "0h",
+   "titulo": "Queima de fogos da virada (após o show do Preto no Branco, horário exato não divulgado)",
+   "local": "Praça de Eventos João Terra, Av. Iperoig",
+   "bairro": "Centro",
+   "tipo": "réveillon",
+   "preco": "Grátis",
+   "fonte": "https://kaimaresturismo.com.br/blog/reveillon-em-ubatuba/",
+   "status": "a confirmar"
   }
  ]
 }

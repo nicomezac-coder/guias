@@ -1,0 +1,24 @@
+{
+ "nome": "Praia Suítes Itaguá",
+ "regiao": "centro",
+ "near": [
+  "Centro",
+  "Praia Grande",
+  "Toninhas"
+ ],
+ "cor": "#1F6F8B",
+ "acento": "#F2B84B",
+ "fotos": [
+  "https://ak-d.tripcdn.com/images/220b1900000176vwn75E6_R_960_660_R5_D.jpg",
+  "https://dynamic-media-cdn.tripadvisor.com/media/partner/bookingcom/photo-o/34/46/9a/d4/property-building.jpg?w=700&h=400&s=1",
+  "https://dynamic-media-cdn.tripadvisor.com/media/partner/bookingcom/photo-o/34/46/9a/d3/property-building.jpg?w=700&h=400&s=1",
+  "https://dynamic-media-cdn.tripadvisor.com/media/partner/bookingcom/photo-o/34/46/9a/d5/property-building.jpg?w=700&h=400&s=1"
+ ],
+ "catFotos": {
+  "casa": "https://dynamic-media-cdn.tripadvisor.com/media/partner/bookingcom/photo-o/34/46/9a/d4/property-building.jpg?w=700&h=400&s=1"
+ },
+ "googleNota": "8,5 (226 Trip.com/Booking)",
+ "endereco": "Rua Tristão de Athaíde, 1122, Itaguá, Ubatuba - SP, 11680-000",
+ "whatsapp": "5512997391112",
+ "fonteFotos": "https://www.trip.com/hotels/ubatuba-hotel-detail-9857790/praia-sutes-itagua-ubatuba/ ; https://www.tripadvisor.com/Hotel_Review-g303633-d16675243-Reviews-Praia_Suites_Itagua-Ubatuba_State_of_Sao_Paulo.html"
+}
