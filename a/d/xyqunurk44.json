@@ -1,0 +1,20 @@
+{
+ "nome": "Tamam Suítes",
+ "regiao": "norte",
+ "near": [
+  "Félix",
+  "Prumirim",
+  "Vermelha do Norte"
+ ],
+ "cor": "#3a5a40",
+ "acento": "#e9c46a",
+ "fotos": [
+  "https://ak-d.tripcdn.com/images/0221u12000aby25fwDCBE_R_960_660_R5_D.jpg"
+ ],
+ "catFotos": {
+  "casa": "https://ak-d.tripcdn.com/images/0221u12000aby25fwDCBE_R_960_660_R5_D.jpg"
+ },
+ "endereco": "Rua Quaresmeira, 80, Vila de Itamambuca, Ubatuba/SP",
+ "whatsapp": "5512997670951",
+ "fonteFotos": "https://www.trip.com/hotels/ubatuba-hotel-detail-9886007/tamam-sutes/"
+}

@@ -1,0 +1,25 @@
+{
+ "nome": "Enseada Hotel",
+ "regiao": "centro",
+ "near": [
+  "Santa Rita",
+  "Perequê-Mirim",
+  "Toninhas"
+ ],
+ "cor": "#0b4f6c",
+ "acento": "#f2a541",
+ "fotos": [
+  "https://cdn.ostrovok.ru/t/640x400/content/e9/24/e924312066da330fc5f00ba4ef91b9d9647a2753.jpeg",
+  "https://cdn.ostrovok.ru/t/640x400/carsolize/b8/8e/b88ed8b15146097c2846df5117b57a3c2b8b7b6d.jpeg",
+  "https://cdn.ostrovok.ru/t/640x400/carsolize/e1/38/e13864605ae7b81e1fd84839517961758b8f5fca.jpeg",
+  "https://cdn.ostrovok.ru/t/640x400/carsolize/b6/88/b6881381dd8b1a7465ca6a3e4273bd0deae5bc51.jpeg",
+  "https://cdn.ostrovok.ru/t/640x400/carsolize/bc/ca/bcca66ab0ac67206906756baccf12edbcfe68300.jpeg"
+ ],
+ "catFotos": {
+  "casa": "https://cdn.ostrovok.ru/t/640x400/content/e9/24/e924312066da330fc5f00ba4ef91b9d9647a2753.jpeg"
+ },
+ "endereco": "Rua Silvino Moreira, 126, Praia da Enseada, Ubatuba/SP, 11680-000",
+ "whatsapp": "5511977544699",
+ "fonteFotos": "https://ostrovok.ru/hotel/brazil/ubatuba/mid8418702/enseada_hotel",
+ "googleNota": "Kayak 9,0 (807) · Momondo 8,9 (868)"
+}

@@ -1,0 +1,25 @@
+{
+ "nome": "Chalés Bem Brasil Ubatuba",
+ "regiao": "centro",
+ "near": [
+  "Perequê-Mirim",
+  "Toninhas",
+  "Santa Rita"
+ ],
+ "cor": "#2e7d32",
+ "acento": "#f9a825",
+ "fotos": [
+  "https://ak-d.tripcdn.com/images/0221012000l3o07z90B6D_R_960_660_R5_D.jpg",
+  "https://dynamic-media-cdn.tripadvisor.com/media/partner/bookingcom/photo-o/30/1e/01/5f/chale-bem-brasil.jpg?w=700&h=400&s=1",
+  "https://dynamic-media-cdn.tripadvisor.com/media/partner/bookingcom/photo-o/30/1e/01/60/chale-bem-brasil.jpg?w=700&h=400&s=1",
+  "https://dynamic-media-cdn.tripadvisor.com/media/partner/bookingcom/photo-o/30/1e/01/62/chale-bem-brasil.jpg?w=700&h=400&s=1"
+ ],
+ "catFotos": {
+  "casa": "https://ak-d.tripcdn.com/images/0221012000l3o07z90B6D_R_960_660_R5_D.jpg"
+ },
+ "endereco": "Av. Marginal / R. Chico Alves, 730, Praia da Enseada, Ubatuba/SP, 11680-000 (fontes divergem)",
+ "whatsapp": "5535999582688",
+ "fonteFotos": "https://www.tripadvisor.com/Hotel_Review-g21410788-d25575967-Reviews-Chales_Bem_Brasil-Enseada_Ubatuba_State_of_Sao_Paulo.html",
+ "lat": -23.49021,
+ "lng": -45.08744
+}

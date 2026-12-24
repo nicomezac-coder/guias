@@ -1,0 +1,25 @@
+{
+ "nome": "Chalés Blue House",
+ "regiao": "sul",
+ "near": [
+  "Sapê",
+  "Lagoinha",
+  "Praia Dura"
+ ],
+ "cor": "#1f4e8c",
+ "acento": "#f2a541",
+ "fotos": [
+  "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/0c/8e/5e/61/foto-da-piscina.jpg?w=1200&h=1200&s=1",
+  "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/0c/8e/5e/70/vista-para-o-jardim.jpg?w=1100&h=1100&s=1",
+  "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/0c/8e/5e/6a/churrasqueira.jpg?w=1100&h=1100&s=1",
+  "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/0c/8e/5e/6f/sala-de-estar.jpg?w=1200&h=1200&s=1",
+  "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/0c/8e/5e/6d/sinuca-e-sala-de-estar.jpg?w=1100&h=1100&s=1"
+ ],
+ "catFotos": {
+  "casa": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/0c/8e/5e/69/vista-para-piscina.jpg?w=1100&h=1100&s=1"
+ },
+ "endereco": "Antiga Rua Três, 170, Maranduba, Ubatuba/SP, 11680-000",
+ "whatsapp": "5512996740623",
+ "fonteFotos": "https://www.tripadvisor.com/Hotel_Review-g303633-d10537320-Reviews-Chales_Blue_House-Ubatuba_State_of_Sao_Paulo.html",
+ "googleNota": "Tripadvisor 4,8 (6)"
+}
