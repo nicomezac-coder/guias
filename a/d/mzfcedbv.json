@@ -21,5 +21,11 @@
  "googleNota": "9,1 com 181 avaliações (Booking, via ViaMichelin; não é Google)",
  "endereco": "Rodovia BR-101 Km 37, casa 3, Itamambuca, Ubatuba/SP, 11680-000",
  "whatsapp": "5512953711560",
- "fonteFotos": "https://thebeachestates.com/property/m%C5%8Dmento-itamambuca/BC-1125891"
+ "fonteFotos": "https://thebeachestates.com/property/m%C5%8Dmento-itamambuca/BC-1125891",
+ "logoUrl": "d/mzfcedbv-logo.png",
+ "logoClaro": "d/mzfcedbv-logo-branco.png",
+ "plateLogo": "d/mzfcedbv-logo.png",
+ "logoBadge": false,
+ "logoH": 110,
+ "cor": "#3A241B"
 }
