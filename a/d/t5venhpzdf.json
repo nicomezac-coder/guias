@@ -1,0 +1,23 @@
+{
+ "nome": "Villa 353 Boutique Beachfront Lofts",
+ "regiao": "norte",
+ "near": [
+  "Prumirim",
+  "Félix",
+  "Itamambuca"
+ ],
+ "cor": "#14506B",
+ "acento": "#E9C46A",
+ "fotos": [
+  "https://dynamic-media-cdn.tripadvisor.com/media/partner/bookingcom/photo-o/19/ab/9f/c9/propertybuilding.jpg?w=700&h=-1&s=1",
+  "https://dynamic-media-cdn.tripadvisor.com/media/partner/bookingcom/photo-o/19/ab/9f/ac/2106838.jpg?w=700&h=-1&s=1",
+  "https://dynamic-media-cdn.tripadvisor.com/media/partner/bookingcom/photo-o/19/ab/9f/c1/2106838.jpg?w=700&h=-1&s=1"
+ ],
+ "googleNota": "4,7 Google (via benditoguia); Tripadvisor 5,0 (1 avaliação)",
+ "endereco": "Alameda Quatro, 353, Prumirim, Ubatuba/SP, 11680-000",
+ "whatsapp": "5512997862104",
+ "fonteFotos": "https://www.tripadvisor.com/Hotel_Review-g303633-d16744252-Reviews-Villa_353_Boutique_Beachfront_Lofts-Ubatuba_State_of_Sao_Paulo.html",
+ "catFotos": {
+  "casa": "https://dynamic-media-cdn.tripadvisor.com/media/partner/bookingcom/photo-o/19/ab/9f/c9/propertybuilding.jpg?w=700&h=-1&s=1"
+ }
+}

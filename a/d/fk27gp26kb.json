@@ -1,0 +1,21 @@
+{
+ "nome": "Chalés Canoas Ubatuba",
+ "regiao": "centro",
+ "near": [
+  "Itaguá",
+  "Centro",
+  "Perequê-Açu"
+ ],
+ "cor": "#2F5D50",
+ "acento": "#D9A441",
+ "fotos": [
+  "https://ak-d.tripcdn.com/images/220c0o000000f9a9429EC_R_960_660_R5_D.jpg"
+ ],
+ "googleNota": "Trip.com 9,6 (30 avaliações)",
+ "endereco": "Rua Euclides da Cunha, 247, Itaguá, Ubatuba/SP",
+ "whatsapp": "5512997108743",
+ "fonteFotos": "https://ae.trip.com/hotels/ubatuba-hotel-detail-15312205/apartamentos-itagu-ubatuba/",
+ "catFotos": {
+  "casa": "https://ak-d.tripcdn.com/images/220c0o000000f9a9429EC_R_960_660_R5_D.jpg"
+ }
+}

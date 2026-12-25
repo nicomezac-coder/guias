@@ -1,5 +1,5 @@
 {
- "updated": "24/12/2026 19:40",
+ "updated": "25/12/2026 05:40",
  "items": [
   {
    "data": "2026-12-25",
@@ -13,6 +13,17 @@
    "status": "confirmado"
   },
   {
+   "data": "2026-12-25",
+   "hora": "a confirmar",
+   "titulo": "Trio Praiano e Samba da Casca",
+   "local": "Mucunã (R. Cuaquira, 503, Prainha do Matarazzo)",
+   "bairro": "Perequê-Açu",
+   "tipo": "forró",
+   "preco": "a confirmar",
+   "fonte": "https://tocaonde.com.br/events/427319-trio-praiano-mucuna-ubatuba",
+   "status": "confirmado (horário a confirmar)"
+  },
+  {
    "data": "2026-12-26",
    "hora": "19h",
    "titulo": "Ubafest: Sandro e Adriano",
@@ -22,6 +33,17 @@
    "preco": "Grátis",
    "fonte": "https://www.cbnvale.com.br/ubafest-tem-shows-gratis-e-gastronomia-variada-em-ubatuba/",
    "status": "confirmado"
+  },
+  {
+   "data": "2026-12-26",
+   "hora": "a confirmar",
+   "titulo": "Tairini e Banda Odoyá (axé, samba-reggae, pagodão e DJ)",
+   "local": "Mucunã (R. Cuaquira, 503, Prainha do Matarazzo)",
+   "bairro": "Perequê-Açu",
+   "tipo": "forró",
+   "preco": "a confirmar",
+   "fonte": "https://tocaonde.com.br/events/427320-tairini-mucuna-ubatuba",
+   "status": "confirmado (horário a confirmar)"
   },
   {
    "data": "2026-12-27",
@@ -81,18 +103,7 @@
   {
    "data": "2026-12-29",
    "hora": "22h",
-   "titulo": "DJ Gbro",
-   "local": "180 Ubatuba",
-   "bairro": "",
-   "tipo": "DJ",
-   "preco": "a confirmar",
-   "fonte": "https://tocaonde.com.br/events/127179-dj-gbro-180-ubatuba-ubatuba",
-   "status": "confirmado"
-  },
-  {
-   "data": "2026-12-29",
-   "hora": "22h",
-   "titulo": "Opening Summer (Pré-Réveillon Open Bar Premium): Dirceu Pires, Victor Lou Music, Cat Dealers e Sharam Jey",
+   "titulo": "Opening Summer (Pré-Réveillon Open Bar Premium): Dirceu Pires e convidados",
    "local": "Café de La Musique",
    "bairro": "",
    "tipo": "DJ",
@@ -124,30 +135,19 @@
   },
   {
    "data": "2026-12-30",
-   "hora": "19h",
-   "titulo": "Luara Oliveira e as Comadres; às 20h DJ Giovanne Andrade e Meninas do Poxa",
+   "hora": "20h",
+   "titulo": "DJ Giovanne Andrade, Luara e as Comadre's e Meninas do Poxa",
    "local": "Gela Guela Beach (R. Guarani, 183, 2º andar)",
    "bairro": "Centro",
    "tipo": "samba",
    "preco": "a confirmar",
-   "fonte": "https://tocaonde.com.br/events/407350-luara-oliveira-e-as-comadres-gela-guela-beach-ubatuba",
-   "status": "confirmado"
-  },
-  {
-   "data": "2026-12-30",
-   "hora": "22h",
-   "titulo": "Lele JP",
-   "local": "180 Ubatuba",
-   "bairro": "",
-   "tipo": "DJ",
-   "preco": "a confirmar",
-   "fonte": "https://tocaonde.com.br/events/203001-lele-jp-180-ubatuba-ubatuba",
+   "fonte": "https://tocaonde.com.br/events/294670-dj-giovanne-andrade-gela-guela-beach-ubatuba",
    "status": "confirmado"
   },
   {
    "data": "2026-12-31",
    "hora": "18h",
-   "titulo": "Réveillon Gela Guela: DJ Giovanne Andrade, Luara Oliveira e as Comadre's e Rolê do Poxa",
+   "titulo": "Réveillon Gela Guela: DJ Giovanne Andrade, Luara Oliveira e as Comadres e Rolê do Poxa",
    "local": "Gela Guela Beach (R. Guarani, 183, 2º andar)",
    "bairro": "Centro",
    "tipo": "samba",
@@ -179,17 +179,6 @@
   },
   {
    "data": "2026-12-31",
-   "hora": "20h30",
-   "titulo": "Réveillon Pikorua: Gustavo e Matteo e DJ Claudinho Brasil",
-   "local": "Pikorua Gastrobar",
-   "bairro": "",
-   "tipo": "sertanejo",
-   "preco": "a confirmar",
-   "fonte": "https://tocaonde.com.br/events/403326-gustavo-e-matteo-pikorua-gastrobar-ubatuba",
-   "status": "confirmado"
-  },
-  {
-   "data": "2026-12-31",
    "hora": "21h30",
    "titulo": "O Pagode do Robinho",
    "local": "Esquina do Djalma",
@@ -197,6 +186,17 @@
    "tipo": "pagode",
    "preco": "a confirmar",
    "fonte": "https://tocaonde.com.br/events/357691-o-pagode-do-robinho-esquina-do-djalma-ubatuba",
+   "status": "confirmado"
+  },
+  {
+   "data": "2027-01-01",
+   "hora": "19h",
+   "titulo": "Ubafest: Samba do Banana",
+   "local": "Praça de Eventos João Terra, Av. Iperoig",
+   "bairro": "Centro",
+   "tipo": "samba",
+   "preco": "Grátis",
+   "fonte": "https://www.netcampos.com/noticias/2026/12/ubafest-tem-shows-gratuitos-em-ubatuba-ate-janeiro-com-sampa-crew-e-festa-da-virada.html",
    "status": "confirmado"
   }
  ]

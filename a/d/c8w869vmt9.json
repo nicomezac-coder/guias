@@ -1,0 +1,23 @@
+{
+ "nome": "Suítes Canoas Ubatuba",
+ "regiao": "centro",
+ "near": [
+  "Itaguá",
+  "Centro",
+  "Perequê-Açu"
+ ],
+ "cor": "#1F4E5F",
+ "acento": "#D9A441",
+ "fotos": [
+  "https://dynamic-media-cdn.tripadvisor.com/media/partner/bookingcom/photo-o/34/38/2c/f5/suites-canoas-ubatuba.jpg?w=700&h=400&s=1",
+  "https://dynamic-media-cdn.tripadvisor.com/media/partner/bookingcom/photo-o/34/38/2c/fc/suites-canoas-ubatuba.jpg?w=700&h=400&s=1",
+  "https://dynamic-media-cdn.tripadvisor.com/media/partner/bookingcom/photo-o/34/38/2c/f6/suites-canoas-ubatuba.jpg?w=700&h=400&s=1"
+ ],
+ "googleNota": "Kayak 9,2 (91 avaliações)",
+ "endereco": "Rua Euclides da Cunha, 121, Itaguá, Ubatuba/SP",
+ "whatsapp": "5512996722606",
+ "fonteFotos": "https://www.tripadvisor.com.br/Hotel_Review-g303633-d15579671-Reviews-Suites_Canoas_Ubatuba-Ubatuba_State_of_Sao_Paulo.html (partner bookingcom)",
+ "catFotos": {
+  "casa": "https://dynamic-media-cdn.tripadvisor.com/media/partner/bookingcom/photo-o/34/38/2c/f5/suites-canoas-ubatuba.jpg?w=700&h=400&s=1"
+ }
+}

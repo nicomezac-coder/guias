@@ -1,0 +1,23 @@
+{
+ "nome": "Aloha Oe Itaguá",
+ "regiao": "centro",
+ "near": [
+  "Itaguá",
+  "Centro",
+  "Perequê-Açu"
+ ],
+ "cor": "#0E6E8C",
+ "acento": "#F2A65A",
+ "fotos": [
+  "https://dynamic-media-cdn.tripadvisor.com/media/partner/bookingcom/photo-o/31/b8/22/f3/aloha-oe-itagua.jpg?w=700&h=400&s=1",
+  "https://dynamic-media-cdn.tripadvisor.com/media/partner/bookingcom/photo-o/34/b4/ee/17/aloha-oe-itagua.jpg?w=700&h=-1&s=1",
+  "https://dynamic-media-cdn.tripadvisor.com/media/partner/bookingcom/photo-o/34/b4/ee/16/aloha-oe-itagua.jpg?w=700&h=-1&s=1"
+ ],
+ "googleNota": "Kayak/Booking 9,5 (288 avaliações)",
+ "endereco": "Rua Gonçalves Dias, 641, próximo ao Projeto Tamar, Itaguá, Ubatuba/SP",
+ "whatsapp": "5521965095557",
+ "fonteFotos": "https://www.tripadvisor.com/Hotel_Review-g303633-d23325992-Reviews-Aloha_oe_Pousada-Ubatuba_State_of_Sao_Paulo.html (partner bookingcom)",
+ "catFotos": {
+  "casa": "https://dynamic-media-cdn.tripadvisor.com/media/partner/bookingcom/photo-o/31/b8/22/f3/aloha-oe-itagua.jpg?w=700&h=400&s=1"
+ }
+}

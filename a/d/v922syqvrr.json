@@ -1,0 +1,24 @@
+{
+ "nome": "Pousada Chalés Vereda do Sol",
+ "regiao": "sul",
+ "near": [
+  "Maranduba",
+  "Sapê",
+  "Lagoinha"
+ ],
+ "cor": "#2E6B8A",
+ "acento": "#F2A541",
+ "fotos": [
+  "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/0e/64/aa/42/pousada-chales-vereda.jpg",
+  "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/0e/64/aa/6a/pousada-chales-vereda.jpg",
+  "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/0e/64/aa/8a/pousada-chales-vereda.jpg",
+  "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/0e/64/aa/49/pousada-chales-vereda.jpg"
+ ],
+ "googleNota": "Kayak 7,6 (466 avaliações verificadas); Tripadvisor 2,0 (1)",
+ "endereco": "Rua Sargento Luis Ribeiro Pires, 111, Maranduba, Ubatuba/SP, 11680-000",
+ "whatsapp": "5511998519694",
+ "fonteFotos": "https://www.tripadvisor.com/Hotel_Review-g303633-d12110308-Reviews-Pousada_Chales_Vereda_do_Sol-Ubatuba_State_of_Sao_Paulo.html",
+ "catFotos": {
+  "casa": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/0e/64/aa/42/pousada-chales-vereda.jpg"
+ }
+}
