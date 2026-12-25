@@ -1,0 +1,21 @@
+{
+ "nome": "Pousada Quintal do Mar Suítes",
+ "regiao": "centro",
+ "near": [
+  "Praia do Perequê-Açu",
+  "Barra Seca",
+  "Centro"
+ ],
+ "fotos": [
+  "https://dynamic-media-cdn.tripadvisor.com/media/partner/bookingcom/photo-o/31/63/ae/14/property-building.jpg?w=700&h=400&s=1",
+  "https://dynamic-media-cdn.tripadvisor.com/media/partner/bookingcom/photo-o/31/e6/a5/23/pousada-quintal-do-ma.jpg?w=600&h=400&s=1",
+  "https://dynamic-media-cdn.tripadvisor.com/media/partner/bookingcom/photo-o/31/e6/a5/24/pousada-quintal-do-ma.jpg?w=700&h=400&s=1"
+ ],
+ "catFotos": {
+  "casa": "https://dynamic-media-cdn.tripadvisor.com/media/partner/bookingcom/photo-o/31/63/ae/14/property-building.jpg?w=700&h=400&s=1"
+ },
+ "googleNota": "4.7 (112)",
+ "endereco": "Rua Nery José Dias, 26, Perequê-Açu, Ubatuba/SP, 11695-180",
+ "whatsapp": "5512988667775",
+ "fonteFotos": "https://www.tripadvisor.com/Hotel_Review-g303633-d33461174-Reviews-Pousada_Quintal_Do_Mar-Ubatuba_State_of_Sao_Paulo.html"
+}

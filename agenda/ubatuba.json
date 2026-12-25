@@ -1,5 +1,5 @@
 {
- "updated": "25/12/2026 05:40",
+ "updated": "25/12/2026 14:40",
  "items": [
   {
    "data": "2026-12-25",
@@ -18,10 +18,10 @@
    "titulo": "Trio Praiano e Samba da Casca",
    "local": "Mucunã (R. Cuaquira, 503, Prainha do Matarazzo)",
    "bairro": "Perequê-Açu",
-   "tipo": "forró",
+   "tipo": "forró e samba",
    "preco": "a confirmar",
    "fonte": "https://tocaonde.com.br/events/427319-trio-praiano-mucuna-ubatuba",
-   "status": "confirmado (horário a confirmar)"
+   "status": "a confirmar"
   },
   {
    "data": "2026-12-26",
@@ -33,17 +33,6 @@
    "preco": "Grátis",
    "fonte": "https://www.cbnvale.com.br/ubafest-tem-shows-gratis-e-gastronomia-variada-em-ubatuba/",
    "status": "confirmado"
-  },
-  {
-   "data": "2026-12-26",
-   "hora": "a confirmar",
-   "titulo": "Tairini e Banda Odoyá (axé, samba-reggae, pagodão e DJ)",
-   "local": "Mucunã (R. Cuaquira, 503, Prainha do Matarazzo)",
-   "bairro": "Perequê-Açu",
-   "tipo": "forró",
-   "preco": "a confirmar",
-   "fonte": "https://tocaonde.com.br/events/427320-tairini-mucuna-ubatuba",
-   "status": "confirmado (horário a confirmar)"
   },
   {
    "data": "2026-12-27",
@@ -71,8 +60,8 @@
    "data": "2026-12-27",
    "hora": "21h",
    "titulo": "MC JVila",
-   "local": "Varanda Praia",
-   "bairro": "",
+   "local": "Varanda Praia (Av. Armando Barros Pereira, 349)",
+   "bairro": "Praia Grande",
    "tipo": "funk",
    "preco": "a confirmar",
    "fonte": "https://tocaonde.com.br/events/323074-mc-jvila-varanda-praia-ubatuba",
@@ -103,9 +92,9 @@
   {
    "data": "2026-12-29",
    "hora": "22h",
-   "titulo": "Opening Summer (Pré-Réveillon Open Bar Premium): Dirceu Pires e convidados",
-   "local": "Café de La Musique",
-   "bairro": "",
+   "titulo": "Opening Summer (Pré-Réveillon Open Bar Premium): Dirceu Pires, Victor Lou, Cat Dealers e Sharam Jey",
+   "local": "Café de La Musique (Estr. Coaquira, 500)",
+   "bairro": "Prainha do Matarazzo",
    "tipo": "DJ",
    "preco": "a confirmar",
    "fonte": "https://tocaonde.com.br/events/141093-dirceu-pires-cafe-de-la-musique-ubatuba",
@@ -145,20 +134,20 @@
    "status": "confirmado"
   },
   {
-   "data": "2026-12-31",
-   "hora": "18h",
-   "titulo": "Réveillon Gela Guela: DJ Giovanne Andrade, Luara Oliveira e as Comadres e Rolê do Poxa",
-   "local": "Gela Guela Beach (R. Guarani, 183, 2º andar)",
+   "data": "2026-12-30",
+   "hora": "22h",
+   "titulo": "Lele JP ao vivo",
+   "local": "180 Ubatuba (R. Cuaquira, 535)",
    "bairro": "Centro",
-   "tipo": "samba",
+   "tipo": "show ao vivo",
    "preco": "a confirmar",
-   "fonte": "https://tocaonde.com.br/events/290138-dj-giovanne-andrade-gela-guela-beach-ubatuba",
+   "fonte": "https://tocaonde.com.br/events/203001-lele-jp-180-ubatuba-ubatuba",
    "status": "confirmado"
   },
   {
    "data": "2026-12-31",
    "hora": "19h",
-   "titulo": "Ubafest Especial da Virada: Pagode Preto no Branco + queima de fogos para 2027 (festa das 17h às 2h)",
+   "titulo": "Ubafest Especial da Virada: Preto no Branco + queima de fogos para 2027 (festa das 17h às 2h)",
    "local": "Praça de Eventos João Terra, Av. Iperoig",
    "bairro": "Centro",
    "tipo": "pagode",
@@ -179,12 +168,23 @@
   },
   {
    "data": "2026-12-31",
+   "hora": "20h30",
+   "titulo": "Réveillon Pikorua: Gustavo e Matteo e DJ Claudinho Brasil",
+   "local": "Pikorua Gastrobar (R. Antônio Antunes, 51)",
+   "bairro": "Enseada",
+   "tipo": "sertanejo",
+   "preco": "ingressos Sympla (1º lote)",
+   "fonte": "https://tocaonde.com.br/events/403326-gustavo-e-matteo-pikorua-gastrobar-ubatuba",
+   "status": "confirmado"
+  },
+  {
+   "data": "2026-12-31",
    "hora": "21h30",
-   "titulo": "O Pagode do Robinho",
-   "local": "Esquina do Djalma",
-   "bairro": "",
+   "titulo": "O Pagode do Robinho (Réveillon)",
+   "local": "Esquina do Djalma (R. Guarani, 828)",
+   "bairro": "Barra da Lagoa",
    "tipo": "pagode",
-   "preco": "a confirmar",
+   "preco": "Consumação mínima R$ 310 + couvert R$ 50 + 12%",
    "fonte": "https://tocaonde.com.br/events/357691-o-pagode-do-robinho-esquina-do-djalma-ubatuba",
    "status": "confirmado"
   },
@@ -196,7 +196,7 @@
    "bairro": "Centro",
    "tipo": "samba",
    "preco": "Grátis",
-   "fonte": "https://www.netcampos.com/noticias/2026/12/ubafest-tem-shows-gratuitos-em-ubatuba-ate-janeiro-com-sampa-crew-e-festa-da-virada.html",
+   "fonte": "https://www.cbnvale.com.br/ubafest-tem-shows-gratis-e-gastronomia-variada-em-ubatuba/",
    "status": "confirmado"
   }
  ]

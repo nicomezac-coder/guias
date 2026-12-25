@@ -1,0 +1,21 @@
+{
+ "nome": "Suítes Família Otaviano",
+ "regiao": "centro",
+ "near": [
+  "Barra Seca",
+  "Perequê-Açu",
+  "Itaguá"
+ ],
+ "fotos": [
+  "https://ak-d.tripcdn.com/images/0225212000s907t5j0DD4_R_960_660_R5_D.jpg",
+  "https://ak-d.tripcdn.com/images/0221w12000s907jw1DE03_R_960_660_R5_D.jpg",
+  "https://ak-d.tripcdn.com/images/0220w12000s907vx1E3E7_R_960_660_R5_D.jpg",
+  "https://ak-d.tripcdn.com/images/0223612000s907s1pC668_R_960_660_R5_D.jpg"
+ ],
+ "catFotos": {
+  "casa": "https://ak-d.tripcdn.com/images/0225212000s907t5j0DD4_R_960_660_R5_D.jpg"
+ },
+ "endereco": "Rua Barra Seca, 200, Ubatuba/SP",
+ "whatsapp": "5511999809424",
+ "fonteFotos": "https://in.trip.com/hotels/ubatuba-hotel-detail-119555996/suites-familia-otaviano-ubatuba-timo-custo-benefcio-500m-da-praia/"
+}

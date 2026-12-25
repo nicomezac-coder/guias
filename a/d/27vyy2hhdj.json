@@ -1,0 +1,22 @@
+{
+ "nome": "Pousada Kasarão Praia Grande",
+ "regiao": "centro",
+ "near": [
+  "Praia Grande",
+  "Toninhas",
+  "Tenório"
+ ],
+ "fotos": [
+  "https://images.trvl-media.com/lodging/100000000/99400000/99397600/99397590/v2/855ba8fd.jpg?impolicy=resizecrop&rw=1200&ra=fit",
+  "https://images.trvl-media.com/lodging/100000000/99400000/99397600/99397590/v2/076bfdb9.jpg?impolicy=resizecrop&rw=1200&ra=fit",
+  "https://images.trvl-media.com/lodging/100000000/99400000/99397600/99397590/c2c189da.jpg?impolicy=fcrop&w=1200&h=800",
+  "https://images.trvl-media.com/lodging/100000000/99400000/99397600/99397590/985fb5b1.jpg?impolicy=fcrop&w=1200&h=800"
+ ],
+ "catFotos": {
+  "casa": "https://images.trvl-media.com/lodging/100000000/99400000/99397600/99397590/v2/855ba8fd.jpg?impolicy=resizecrop&rw=1200&ra=fit"
+ },
+ "googleNota": "4.6 (70)",
+ "endereco": "R. Tomás Câncer, 113, Praia Grande, Ubatuba/SP, 11687-574",
+ "whatsapp": "5512974088664",
+ "fonteFotos": "https://sg.hotels.com/ho3181722880/pousada-kasarao-praia-grande-ubatuba-brazil"
+}

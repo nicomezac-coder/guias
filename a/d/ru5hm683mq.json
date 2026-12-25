@@ -1,0 +1,21 @@
+{
+ "nome": "Rei dos Mares Suítes",
+ "regiao": "centro",
+ "near": [
+  "Toninhas",
+  "Enseada",
+  "Praia Grande"
+ ],
+ "fotos": [
+  "https://ak-d.tripcdn.com/images/0222j12000lcc5jjgB52E_R_960_660_R5_D.jpg",
+  "https://ak-d.tripcdn.com/images/0220i12000lcazq0w03FF_R_960_660_R5_D.jpg",
+  "https://ak-d.tripcdn.com/images/0225i12000lcc4pqo8218_R_960_660_R5_D.jpg",
+  "https://ak-d.tripcdn.com/images/0226612000lcc51ic24A9_R_960_660_R5_D.jpg"
+ ],
+ "catFotos": {
+  "casa": "https://ak-d.tripcdn.com/images/0222j12000lcc5jjgB52E_R_960_660_R5_D.jpg"
+ },
+ "endereco": "Rua Beira Mar, 112, Jardim das Toninhas, Ubatuba/SP, 11680-000",
+ "whatsapp": "5512987026226",
+ "fonteFotos": "https://ph.trip.com/hotels/ubatuba-hotel-detail-102896172/rei-dos-mares-sutes/"
+}

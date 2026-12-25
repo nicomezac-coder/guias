@@ -1,0 +1,21 @@
+{
+ "nome": "Suítes Veleiro",
+ "regiao": "centro",
+ "near": [
+  "Praia do Perequê-Açu",
+  "Barra Seca",
+  "Itaguá"
+ ],
+ "fotos": [
+  "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/31/89/c0/11/caption.jpg?w=1200&h=1200&s=1",
+  "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/31/89/c0/0f/caption.jpg?w=600&h=600&s=1",
+  "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/31/89/c0/10/caption.jpg?w=600&h=600&s=1",
+  "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/31/89/ca/a3/caption.jpg?w=600&h=600&s=1"
+ ],
+ "catFotos": {
+  "casa": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/31/89/c0/11/caption.jpg?w=1200&h=1200&s=1"
+ },
+ "endereco": "Rua Ubatumirim, 93, Perequê-Açu, Ubatuba/SP, 11680-000",
+ "whatsapp": "5512996678387",
+ "fonteFotos": "https://www.tripadvisor.com/Hotel_Review-g303633-d21307445-Reviews-Suites_Veleiro-Ubatuba_State_of_Sao_Paulo.html"
+}
