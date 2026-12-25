@@ -1,0 +1,26 @@
+{
+ "nome": "Casa Prumirim",
+ "regiao": "norte",
+ "near": [
+  "Félix",
+  "Itamambuca",
+  "Puruba"
+ ],
+ "logoBadge": true,
+ "fotos": [
+  "https://q-xx.bstatic.com/xdata/images/hotel/max1024x768/517956555.jpg?k=28f957ff1e4863d1b406d5d476a3578b00e65cfdedf3f9d02956fdbb08e2a449&o=&a=303412",
+  "https://q-xx.bstatic.com/xdata/images/hotel/max1024x768/517956431.jpg?k=d3f5e54c91f9b205917e1cd2c0d15c28436f93fcc3dc128889a611ed6980d330&o=&a=303412",
+  "https://q-xx.bstatic.com/xdata/images/hotel/max1024x768/517956429.jpg?k=262a5ca2e30be7d353b14da7e11df6ad671de98213214e3e5810bef5427ecb6c&o=&a=303412",
+  "https://q-xx.bstatic.com/xdata/images/hotel/max1024x768/517956432.jpg?k=e834a25d566d716dd4bcb1edce531abdbd2b585adf9793bc136389894f2620f4&o=&a=303412",
+  "https://q-xx.bstatic.com/xdata/images/hotel/max1024x768/476823819.jpg?k=a8efbfff3e3b58d70ad7f5965edd288dcb0bee0d9127d57aaba9363e59d236ea&o=&a=303412"
+ ],
+ "catFotos": {
+  "casa": "https://q-xx.bstatic.com/xdata/images/hotel/max1024x768/517956577.jpg?k=29c4752c139bd7070bd48fd4ec0ce3601c793e938074733233c639af9ff71796&o=&a=303412"
+ },
+ "endereco": "Rua Vereda Um, 200, Prumirim, Ubatuba/SP, 11680-000",
+ "whatsapp": "5512996664058",
+ "fonteFotos": "https://www.gites.fr/gites_casa-prumirim_ubatuba_h3199017_en.htm",
+ "lat": -23.37303,
+ "lng": -44.95702,
+ "googleNota": "Kayak 9,9 com 106 (gites.fr/Booking 9,9 com 80)"
+}

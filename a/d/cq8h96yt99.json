@@ -1,0 +1,24 @@
+{
+ "nome": "Qué onda! Hostel e Bikes",
+ "regiao": "centro",
+ "near": [
+  "Centro",
+  "Barra da Lagoa",
+  "Saco da Ribeira"
+ ],
+ "logoBadge": true,
+ "fotos": [
+  "https://dynamic-media-cdn.tripadvisor.com/media/partner/bookingcom/photo-o/33/63/cb/0c/que-onda.jpg?w=700&h=400&s=1",
+  "https://dynamic-media-cdn.tripadvisor.com/media/partner/bookingcom/photo-o/35/92/b9/3b/que-onda.jpg?w=700&h=400&s=1",
+  "https://dynamic-media-cdn.tripadvisor.com/media/partner/bookingcom/photo-o/35/44/77/84/que-onda.jpg?w=700&h=400&s=1",
+  "https://a.hwstatic.com/image/upload/f_auto,q_auto,h_900,c_limit,e_sharpen,e_improve,e_vibrance:60/propertyimages/3/306123/vzrglv0ud3yplcxkglsv.jpg",
+  "https://a.hwstatic.com/image/upload/f_auto,q_auto,h_900,c_limit,e_sharpen,e_improve,e_vibrance:60/propertyimages/3/306123/bfjc3lgppng7sokfxupz.jpg"
+ ],
+ "catFotos": {
+  "casa": "https://dynamic-media-cdn.tripadvisor.com/media/partner/bookingcom/photo-o/35/92/b9/3b/que-onda.jpg?w=700&h=400&s=1"
+ },
+ "endereco": "Av. Castro Alves, 491 - Itaguá, Ubatuba - SP, 11680-000",
+ "whatsapp": "5512982704305",
+ "fonteFotos": "https://www.tripadvisor.com/Hotel_Review-g303633-d23770475-Reviews-Que_Onda-Ubatuba_State_of_Sao_Paulo.html",
+ "googleNota": "Kayak 8,8 com 264; Google 4,8 com 152"
+}

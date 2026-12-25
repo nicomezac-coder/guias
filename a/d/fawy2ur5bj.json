@@ -1,0 +1,22 @@
+{
+ "nome": "Hostel Mama House",
+ "regiao": "centro",
+ "near": [
+  "Enseada",
+  "Praia Grande",
+  "Tenório"
+ ],
+ "logoBadge": true,
+ "fotos": [
+  "https://itin-dev.wanderlogstatic.com/freeImage/8t0NJEPqAw5W1PsDV8pXdS5b8fWMU3mi",
+  "https://itin-dev.wanderlogstatic.com/freeImage/4x1RJIbdIUfKu8IwAtJkZFcSo84iBr9E",
+  "https://itin-dev.wanderlogstatic.com/freeImage/R184oPAZ9r5zq8obw7DbJrIndLrbg2Fg"
+ ],
+ "catFotos": {
+  "casa": "https://itin-dev.wanderlogstatic.com/freeImage/8t0NJEPqAw5W1PsDV8pXdS5b8fWMU3mi"
+ },
+ "endereco": "R. Ladislau Ribeiro, 34 - Toninhas, Ubatuba - SP, 11680-000",
+ "whatsapp": "5512997047243",
+ "fonteFotos": "https://wanderlog.com/place/details/10345954/hostel-mama-house",
+ "googleNota": "Google 4,2 com 61; Tripadvisor 3,0 com 2"
+}

@@ -1,0 +1,26 @@
+{
+ "nome": "Recanto Primavera Ubatuba",
+ "regiao": "sul",
+ "near": [
+  "Maranduba",
+  "Lagoinha",
+  "Praia do Sapê"
+ ],
+ "logoBadge": true,
+ "fotos": [
+  "https://ak-d.tripcdn.com/images/0583y12000t0wjmemA9B8_R_960_660_R5_D.jpg",
+  "https://images.elasticrates.com/80/12/01/5f/8012015f-08fa-4239-89d7-f147eed261ca/409069194.jpg?aspect_ratio=623:354&width=1246",
+  "https://images.elasticrates.com/9d/d6/10/08/9dd61008-8a07-4607-acca-7e133198ad6c/666911392.jpg?aspect_ratio=311:177&width=622",
+  "https://images.elasticrates.com/19/35/63/48/19356348-b42d-4410-97da-6e4823af01b1/495993851.jpg?aspect_ratio=311:177&width=622",
+  "https://images.elasticrates.com/ab/10/7d/1f/ab107d1f-8463-4685-91d6-4a5ac7047f1e/495993497.jpg?aspect_ratio=311:177&width=622"
+ ],
+ "catFotos": {
+  "casa": "https://images.elasticrates.com/e5/b8/f6/07/e5b8f607-1ead-4ab2-a383-4efdc1e87412/495993363.jpg?aspect_ratio=311:177&width=622"
+ },
+ "endereco": "Av. Marginal B, 3663, Praia do Sapê, Ubatuba/SP, 11680-000",
+ "whatsapp": "5512997591721",
+ "fonteFotos": "https://only-apartments.com/ubatuba/recanto-primavera-ubatuba-lstE749K7 (+ capa trip.com)",
+ "lat": -23.527683,
+ "lng": -45.218143,
+ "googleNota": "Kayak 9,0 com 139 (133 Booking); hotels.com 9,4 com 62; Trip.com 9,1 com 57"
+}

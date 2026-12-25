@@ -1,0 +1,24 @@
+{
+ "nome": "Eco Chalés Luar das Marés",
+ "regiao": "centro",
+ "near": [
+  "Centro",
+  "Perequê-Açu",
+  "Itaguá"
+ ],
+ "logoBadge": true,
+ "fotos": [
+  "https://ak-d.tripcdn.com/images/0583412000l4kmhu9DFCC_R_960_660_R5_D.jpg",
+  "https://ak-d.tripcdn.com/images/0583s12000l4kk88gB233_R_339_206_R5_D.jpg",
+  "https://ak-d.tripcdn.com/images/0585z12000l4kka5i0DAD_R_600_360_R5.webp",
+  "https://ak-d.tripcdn.com/images/0584112000l4km4jx23BB_R_339_206_R5_D.jpg",
+  "https://ak-d.tripcdn.com/images/0581512000l4knc3g7187_R_600_360_R5.webp"
+ ],
+ "catFotos": {
+  "casa": "https://ak-d.tripcdn.com/images/0583412000l4kmhu9DFCC_R_960_660_R5_D.jpg"
+ },
+ "endereco": "Rod. Oswaldo Cruz, 5.279 - km 89, B. Horto/Figueira, Ubatuba/SP, 11680-000",
+ "whatsapp": "5512996045953",
+ "fonteFotos": "https://in.trip.com/hotels/ubatuba-hotel-detail-22959886/eco-chals-luar-das-mars/",
+ "googleNota": "Trip.com 8,3 com 201"
+}

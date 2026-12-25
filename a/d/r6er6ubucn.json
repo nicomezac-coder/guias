@@ -1,0 +1,22 @@
+{
+ "nome": "Pousada Perequê Açu",
+ "regiao": "centro",
+ "near": [
+  "Centro",
+  "Itaguá",
+  "Praia Grande"
+ ],
+ "logoBadge": true,
+ "fotos": [
+  "https://itin-dev.wanderlogstatic.com/freeImage/gAWbYlmC5cNSHKnRDJw12rntAMxyG75N",
+  "https://itin-dev.wanderlogstatic.com/freeImage/iCGAkku39dBBRwWAiCYSYop4QpOE7N4A",
+  "https://itin-dev.wanderlogstatic.com/freeImage/i70cV0krng1iTE0AV5gVfItwkPSPzjPc"
+ ],
+ "catFotos": {
+  "casa": "https://itin-dev.wanderlogstatic.com/freeImage/gAWbYlmC5cNSHKnRDJw12rntAMxyG75N"
+ },
+ "endereco": "Av. Gov. Abreu Sodré, 567 - Perequê-Açu, Ubatuba - SP, 11695-240",
+ "whatsapp": "5512996586534",
+ "fonteFotos": "https://wanderlog.com/place/details/4393730/pousada-perequê-acu",
+ "googleNota": "Google 4,3 com 466"
+}

@@ -1,17 +1,6 @@
 {
- "updated": "25/12/2026 14:40",
+ "updated": "25/12/2026 19:40",
  "items": [
-  {
-   "data": "2026-12-25",
-   "hora": "19h",
-   "titulo": "Ubafest: República Urbana",
-   "local": "Praça de Eventos João Terra, Av. Iperoig",
-   "bairro": "Centro",
-   "tipo": "festival",
-   "preco": "Grátis",
-   "fonte": "https://www.cbnvale.com.br/ubafest-tem-shows-gratis-e-gastronomia-variada-em-ubatuba/",
-   "status": "confirmado"
-  },
   {
    "data": "2026-12-25",
    "hora": "a confirmar",
@@ -87,6 +76,17 @@
    "tipo": "festival",
    "preco": "Grátis",
    "fonte": "https://www.cbnvale.com.br/ubafest-tem-shows-gratis-e-gastronomia-variada-em-ubatuba/",
+   "status": "confirmado"
+  },
+  {
+   "data": "2026-12-29",
+   "hora": "21h",
+   "titulo": "MC Tuto",
+   "local": "Varanda Praia (Av. Armando Barros Pereira, 349/361)",
+   "bairro": "Praia Grande",
+   "tipo": "funk",
+   "preco": "convite antecipado (valor não informado)",
+   "fonte": "https://tocaonde.com.br/events/336801-mc-tuto-varanda-praia-ubatuba",
    "status": "confirmado"
   },
   {

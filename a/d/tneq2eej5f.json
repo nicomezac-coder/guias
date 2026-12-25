@@ -1,0 +1,22 @@
+{
+ "nome": "Residencial Chalés Lunamar Ubatuba",
+ "regiao": "sul",
+ "near": [
+  "Sapê",
+  "Lagoinha",
+  "Araribá"
+ ],
+ "logoBadge": true,
+ "fotos": [
+  "https://dynamic-media-cdn.tripadvisor.com/media/partner/bookingcom/photo-o/34/df/b4/37/property-building.jpg?w=700&h=400&s=1",
+  "https://dynamic-media-cdn.tripadvisor.com/media/partner/bookingcom/photo-o/34/df/b4/36/entrance.jpg?w=700&h=400&s=1",
+  "https://dynamic-media-cdn.tripadvisor.com/media/partner/bookingcom/photo-o/35/84/55/ac/bedroom.jpg?w=700&h=-1&s=1"
+ ],
+ "catFotos": {
+  "casa": "https://dynamic-media-cdn.tripadvisor.com/media/partner/bookingcom/photo-o/35/84/55/ac/bedroom.jpg?w=700&h=-1&s=1"
+ },
+ "endereco": "R. Sargento Rubens Leite, 271, Maranduba, Ubatuba/SP, 11680-000",
+ "whatsapp": "5512996856763",
+ "fonteFotos": "https://www.tripadvisor.com.br/Hotel_Review-g16732437-d25211020-Reviews-Chales_Lunamar-Maranduba_Ubatuba_State_of_Sao_Paulo.html",
+ "googleNota": "Kayak 8,3 com 246"
+}

@@ -1,0 +1,24 @@
+{
+ "nome": "Golden Garden Hostel",
+ "regiao": "centro",
+ "near": [
+  "Centro",
+  "Barra da Lagoa",
+  "Perequê-Açu"
+ ],
+ "logoBadge": true,
+ "fotos": [
+  "https://a.hwstatic.com/image/upload/f_auto,q_auto,h_900,c_limit,e_sharpen,e_improve,e_vibrance:60/propertyimages/3/321770/yhousk6psydafkmqmoui.jpg",
+  "https://a.hwstatic.com/image/upload/f_auto,q_auto,h_900,c_limit,e_sharpen,e_improve,e_vibrance:60/propertyimages/3/321770/jotkwzixp0xqzqxqlajv.jpg",
+  "https://a.hwstatic.com/image/upload/f_auto,q_auto,h_900,c_limit,e_sharpen,e_improve,e_vibrance:60/propertyimages/3/321770/lirewhyiaxegpwtenqv6.jpg",
+  "https://a.hwstatic.com/image/upload/f_auto,q_auto,h_900,c_limit,e_sharpen,e_improve,e_vibrance:60/propertyimages/3/321770/wokmzrkdsnpssf0l6qth.jpg",
+  "https://a.hwstatic.com/image/upload/f_auto,q_auto,h_900,c_limit,e_sharpen,e_improve,e_vibrance:60/propertyimages/3/321770/inxustkjmbkq90cftub2.jpg"
+ ],
+ "catFotos": {
+  "casa": "https://a.hwstatic.com/image/upload/f_auto,q_auto,h_900,c_limit,e_sharpen,e_improve,e_vibrance:60/propertyimages/3/321770/jotkwzixp0xqzqxqlajv.jpg"
+ },
+ "endereco": "R. Gonçalves Dias, 109 - Itaguá, Ubatuba - SP, 11688-644",
+ "whatsapp": "5512981904505",
+ "fonteFotos": "https://www.hostelworld.com/hostels/p/321770/golden-garden-hostel/",
+ "googleNota": "Hostelworld 9,5 com 101; Kayak 8,9 com 168; Google 4,8 com 173"
+}

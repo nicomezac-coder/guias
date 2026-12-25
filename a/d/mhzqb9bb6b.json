@@ -1,0 +1,22 @@
+{
+ "nome": "Belo Suítes",
+ "regiao": "centro",
+ "near": [
+  "Centro",
+  "Itaguá",
+  "Praia Grande"
+ ],
+ "logoBadge": true,
+ "fotos": [
+  "https://q-xx.bstatic.com/xdata/images/hotel/max1280x900/294606847.jpg?k=3244835a31064d22bff51c439c09162faf6a9161c5bf845e6262a4a442c9db5a&o=&a=2237691",
+  "https://q-xx.bstatic.com/xdata/images/hotel/max1280x900/826212327.jpg?k=0e3d4ff7675734dbb036ffda2e3603cf4c74f1b097cef08095515433fe0df99b&o=&a=2237691",
+  "https://q-xx.bstatic.com/xdata/images/hotel/max1280x900/638032908.jpg?k=7b8cdda6280ae0ff53dc509392bc01ed89420029054328e201866c5b43ec3ebf&o=&a=2237691"
+ ],
+ "catFotos": {
+  "casa": "https://q-xx.bstatic.com/xdata/images/hotel/max1280x900/826212327.jpg?k=0e3d4ff7675734dbb036ffda2e3603cf4c74f1b097cef08095515433fe0df99b&o=&a=2237691"
+ },
+ "endereco": "Rua Santa Rita, 93 - Perequê Açu, Ubatuba - SP, 11680-000",
+ "whatsapp": "5512992322027",
+ "fonteFotos": "https://www.bedandbreakfast.eu/en/a/hx9KoTAjll0Z/belo-suites",
+ "googleNota": "Kayak 8,7 com 435 (Booking 8,7 com 413)"
+}
