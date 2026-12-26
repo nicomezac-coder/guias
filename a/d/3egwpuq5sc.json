@@ -1,0 +1,21 @@
+{
+ "nome": "Suítes Verano Ubatuba",
+ "regiao": "centro",
+ "near": [
+  "Centro",
+  "Praia Grande",
+  "Perequê-Açu"
+ ],
+ "cor": "#1E6F8C",
+ "acento": "#F2A541",
+ "fotos": [
+  "https://cf.bstatic.com/xdata/images/hotel/max1024x768/307484222.jpg?k=e3ee6350e3cb8ad39b96d4d97907e268d703ff1d6738d69e8fe75b598bf285a1&o=&hp=1&format=webp",
+  "https://cf.bstatic.com/xdata/images/hotel/square600/307481284.jpg?k=c48c310cb544c003b957b09dd29b82cbaa8ef6660803bea7c37b6a3e7c7c32b9&o=&format=webp",
+  "https://cf.bstatic.com/xdata/images/hotel/square600/307484030.jpg?k=0768471d278d8cd085a81e028cfc2628c7867788a53509f2aa904b3b267df391&o=&format=webp",
+  "https://cf.bstatic.com/xdata/images/hotel/square600/307481289.jpg?k=2551604ca29857c9f3ad5d8cb8c423ad9b7d9f7128dc45d6dccd62cf069132d1&o=&format=webp",
+  "https://cf.bstatic.com/xdata/images/hotel/square600/307482687.jpg?k=ae606006ef7cf19dbf07bb8fd9e86c6438b7bdc87befedd9468fcf425659bae3&o=&format=webp"
+ ],
+ "endereco": "Rua Vereno Damas, 122, Itaguá, Ubatuba/SP, 11680-000",
+ "fonteFotos": "https://www.exploraai.com.br/hotels/br/suites-especiais-no-bairro-de-itagua-com-piscina",
+ "whatsapp": "5512991752487"
+}

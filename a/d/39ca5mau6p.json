@@ -1,0 +1,21 @@
+{
+ "nome": "Conexão Hostel Ubatuba",
+ "regiao": "centro",
+ "near": [
+  "Centro",
+  "Praia Grande",
+  "Perequê-Açu"
+ ],
+ "cor": "#1B3A4B",
+ "acento": "#F4A259",
+ "fotos": [
+  "https://ak-d.tripcdn.com/images/0226c12000ph4j18j5834_R_960_660_R5_D.jpg",
+  "https://a.hwstatic.com/image/upload/f_auto,q_auto,h_240,c_limit,e_sharpen,e_improve,e_vibrance:60/propertyimages/3/334335/czjmsho6ia7pp8hbzscx.jpg",
+  "https://a.hwstatic.com/image/upload/f_auto,q_auto,h_240,c_limit,e_sharpen,e_improve,e_vibrance:60/propertyimages/3/334335/qkknviy4ebtddl7hp06x.jpg",
+  "https://a.hwstatic.com/image/upload/f_auto,q_auto,h_240,c_limit,e_sharpen,e_improve,e_vibrance:60/propertyimages/3/334335/ib4cssm1kvznyjrr6esl.jpg",
+  "https://a.hwstatic.com/image/upload/f_auto,q_auto,h_240,c_limit,e_sharpen,e_improve,e_vibrance:60/propertyimages/3/334335/km4z64nlmulgg2l8ffxl.jpg"
+ ],
+ "endereco": "Rua Maria Augusta, 299, Itaguá, Ubatuba/SP",
+ "fonteFotos": "https://au.trip.com/hotels/ubatuba-hotel-detail-131267658/conexo-hostel-ubatuba\nhttps://www.hostelworld.com/hostels/p/334335/conexao-hostel/",
+ "whatsapp": "5519996308872"
+}

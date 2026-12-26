@@ -1,17 +1,6 @@
 {
- "updated": "25/12/2026 19:40",
+ "updated": "26/12/2026 05:40",
  "items": [
-  {
-   "data": "2026-12-25",
-   "hora": "a confirmar",
-   "titulo": "Trio Praiano e Samba da Casca",
-   "local": "Mucunã (R. Cuaquira, 503, Prainha do Matarazzo)",
-   "bairro": "Perequê-Açu",
-   "tipo": "forró e samba",
-   "preco": "a confirmar",
-   "fonte": "https://tocaonde.com.br/events/427319-trio-praiano-mucuna-ubatuba",
-   "status": "a confirmar"
-  },
   {
    "data": "2026-12-26",
    "hora": "19h",
@@ -20,8 +9,19 @@
    "bairro": "Centro",
    "tipo": "festival",
    "preco": "Grátis",
-   "fonte": "https://www.cbnvale.com.br/ubafest-tem-shows-gratis-e-gastronomia-variada-em-ubatuba/",
+   "fonte": "https://www.netcampos.com/noticias/2026/12/ubafest-tem-shows-gratuitos-em-ubatuba-ate-janeiro-com-sampa-crew-e-festa-da-virada.html",
    "status": "confirmado"
+  },
+  {
+   "data": "2026-12-26",
+   "hora": "a confirmar",
+   "titulo": "Tairini e Banda Odoyá (Ubahió: axé, samba-reggae e pagodão)",
+   "local": "Mucunã (R. Cuaquira, 503, Prainha do Matarazzo)",
+   "bairro": "Perequê-Açu",
+   "tipo": "forró e samba",
+   "preco": "a confirmar",
+   "fonte": "https://tocaonde.com.br/events/427320-tairini-mucuna-ubatuba",
+   "status": "a confirmar"
   },
   {
    "data": "2026-12-27",
@@ -42,7 +42,7 @@
    "bairro": "Centro",
    "tipo": "festival",
    "preco": "Grátis",
-   "fonte": "https://www.cbnvale.com.br/ubafest-tem-shows-gratis-e-gastronomia-variada-em-ubatuba/",
+   "fonte": "https://www.netcampos.com/noticias/2026/12/ubafest-tem-shows-gratuitos-em-ubatuba-ate-janeiro-com-sampa-crew-e-festa-da-virada.html",
    "status": "confirmado"
   },
   {
@@ -64,7 +64,7 @@
    "bairro": "Centro",
    "tipo": "DJ",
    "preco": "Grátis",
-   "fonte": "https://www.cbnvale.com.br/ubafest-tem-shows-gratis-e-gastronomia-variada-em-ubatuba/",
+   "fonte": "https://www.netcampos.com/noticias/2026/12/ubafest-tem-shows-gratuitos-em-ubatuba-ate-janeiro-com-sampa-crew-e-festa-da-virada.html",
    "status": "confirmado"
   },
   {
@@ -75,18 +75,7 @@
    "bairro": "Centro",
    "tipo": "festival",
    "preco": "Grátis",
-   "fonte": "https://www.cbnvale.com.br/ubafest-tem-shows-gratis-e-gastronomia-variada-em-ubatuba/",
-   "status": "confirmado"
-  },
-  {
-   "data": "2026-12-29",
-   "hora": "21h",
-   "titulo": "MC Tuto",
-   "local": "Varanda Praia (Av. Armando Barros Pereira, 349/361)",
-   "bairro": "Praia Grande",
-   "tipo": "funk",
-   "preco": "convite antecipado (valor não informado)",
-   "fonte": "https://tocaonde.com.br/events/336801-mc-tuto-varanda-praia-ubatuba",
+   "fonte": "https://www.netcampos.com/noticias/2026/12/ubafest-tem-shows-gratuitos-em-ubatuba-ate-janeiro-com-sampa-crew-e-festa-da-virada.html",
    "status": "confirmado"
   },
   {
@@ -119,7 +108,7 @@
    "bairro": "Centro",
    "tipo": "pagode",
    "preco": "Grátis",
-   "fonte": "https://www.cbnvale.com.br/ubafest-tem-shows-gratis-e-gastronomia-variada-em-ubatuba/",
+   "fonte": "https://www.netcampos.com/noticias/2026/12/ubafest-tem-shows-gratuitos-em-ubatuba-ate-janeiro-com-sampa-crew-e-festa-da-virada.html",
    "status": "confirmado"
   },
   {
@@ -134,25 +123,25 @@
    "status": "confirmado"
   },
   {
-   "data": "2026-12-30",
-   "hora": "22h",
-   "titulo": "Lele JP ao vivo",
-   "local": "180 Ubatuba (R. Cuaquira, 535)",
+   "data": "2026-12-31",
+   "hora": "18h",
+   "titulo": "Réveillon Gela Guela: DJ Giovanne Andrade, Luara Oliveira e as Comadres e Rolê do Poxa (00h às 04h)",
+   "local": "Gela Guela Beach (R. Guarani, 183, 2º andar)",
    "bairro": "Centro",
-   "tipo": "show ao vivo",
-   "preco": "a confirmar",
-   "fonte": "https://tocaonde.com.br/events/203001-lele-jp-180-ubatuba-ubatuba",
+   "tipo": "samba",
+   "preco": "ingressos antecipados (valor não informado)",
+   "fonte": "https://tocaonde.com.br/events/290138-dj-giovanne-andrade-gela-guela-beach-ubatuba",
    "status": "confirmado"
   },
   {
    "data": "2026-12-31",
    "hora": "19h",
-   "titulo": "Ubafest Especial da Virada: Preto no Branco + queima de fogos para 2027 (festa das 17h às 2h)",
+   "titulo": "Ubafest Especial da Virada: Preto no Branco",
    "local": "Praça de Eventos João Terra, Av. Iperoig",
    "bairro": "Centro",
    "tipo": "pagode",
    "preco": "Grátis",
-   "fonte": "https://www.cbnvale.com.br/ubafest-tem-shows-gratis-e-gastronomia-variada-em-ubatuba/",
+   "fonte": "https://www.netcampos.com/noticias/2026/12/ubafest-tem-shows-gratuitos-em-ubatuba-ate-janeiro-com-sampa-crew-e-festa-da-virada.html",
    "status": "confirmado"
   },
   {
@@ -196,7 +185,18 @@
    "bairro": "Centro",
    "tipo": "samba",
    "preco": "Grátis",
-   "fonte": "https://www.cbnvale.com.br/ubafest-tem-shows-gratis-e-gastronomia-variada-em-ubatuba/",
+   "fonte": "https://www.netcampos.com/noticias/2026/12/ubafest-tem-shows-gratuitos-em-ubatuba-ate-janeiro-com-sampa-crew-e-festa-da-virada.html",
+   "status": "confirmado"
+  },
+  {
+   "data": "2027-01-02",
+   "hora": "19h",
+   "titulo": "Ubafest: Davi Oliveira",
+   "local": "Praça de Eventos João Terra, Av. Iperoig",
+   "bairro": "Centro",
+   "tipo": "festival",
+   "preco": "Grátis",
+   "fonte": "https://www.netcampos.com/noticias/2026/12/ubafest-tem-shows-gratuitos-em-ubatuba-ate-janeiro-com-sampa-crew-e-festa-da-virada.html",
    "status": "confirmado"
   }
  ]

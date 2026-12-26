@@ -1,0 +1,23 @@
+{
+ "nome": "Refúgio do Kairós",
+ "regiao": "sul",
+ "near": [
+  "Enseada",
+  "Santa Rita",
+  "Praia Dura"
+ ],
+ "cor": "#2F5D50",
+ "acento": "#E0B56A",
+ "fotos": [
+  "https://images.trvl-media.com/lodging/113000000/112660000/112650800/112650800/v2/bd6eb499.jpg?impolicy=resizecrop&rw=1200&ra=fit",
+  "https://images.trvl-media.com/lodging/113000000/112660000/112650800/112650800/v2/6208d096.jpg?impolicy=resizecrop&rw=1200&ra=fit",
+  "https://images.trvl-media.com/lodging/113000000/112660000/112650800/112650800/a6a03173.jpg?impolicy=resizecrop&rw=1200&ra=fit",
+  "https://images.trvl-media.com/lodging/113000000/112660000/112650800/112650800/135c96e1.jpg?impolicy=resizecrop&rw=1200&ra=fit",
+  "https://images.trvl-media.com/lodging/113000000/112660000/112650800/112650800/6e2c6dea.jpg?impolicy=resizecrop&rw=1200&ra=fit"
+ ],
+ "lat": -23.486659,
+ "lng": -45.10336,
+ "endereco": "Rua Sargento Sinésio da Silva, 43, Perequê-Mirim, Ubatuba/SP, 11686-478",
+ "fonteFotos": "https://hotels.com/ho3605825600/refugio-do-kairos (8 fotos trvl-media; legenda não informada, capa = 1ª da galeria). Alternativa capa bstatic: https://q-xx.bstatic.com/xdata/images/hotel/max1024x768/922261150.jpg (gites.fr)",
+ "whatsapp": "5512988685267"
+}

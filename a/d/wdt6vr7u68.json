@@ -1,0 +1,19 @@
+{
+ "nome": "Chalés do Alex",
+ "regiao": "centro",
+ "near": [
+  "Praia Grande",
+  "Enseada",
+  "Tenório"
+ ],
+ "cor": "#3B6E4F",
+ "acento": "#D98E04",
+ "fotos": [
+  "https://ak-d.tripcdn.com/images/0224h12000acdxn5n2F28_R_960_660_R5_D.jpg"
+ ],
+ "lat": -23.48356,
+ "lng": -45.07796,
+ "endereco": "Rua das Américas, 261, Toninhas, Ubatuba/SP, 11680-000",
+ "fonteFotos": "https://us.trip.com/hotels/ubatuba-hotel-detail-9989833/chals-do-alex/",
+ "whatsapp": "5512996872903"
+}
