@@ -15,5 +15,8 @@
  "lng": -45.07796,
  "endereco": "Rua das Américas, 261, Toninhas, Ubatuba/SP, 11680-000",
  "fonteFotos": "https://us.trip.com/hotels/ubatuba-hotel-detail-9989833/chals-do-alex/",
- "whatsapp": "5512996872903"
+ "whatsapp": "5512996872903",
+ "catFotos": {
+  "casa": "https://ak-d.tripcdn.com/images/0224h12000acdxn5n2F28_R_960_660_R5_D.jpg"
+ }
 }

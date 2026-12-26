@@ -1,0 +1,21 @@
+{
+ "nome": "Pousada Na Praia Ubatuba",
+ "regiao": "centro",
+ "near": [
+  "Lázaro",
+  "Domingas Dias"
+ ],
+ "cor": "#1f6f8b",
+ "acento": "#f2b33d",
+ "fotos": [
+  "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/31/ba/24/cc/caption.jpg?w=1200&h=-1&s=1",
+  "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/31/ba/24/cd/caption.jpg?w=1200&h=-1&s=1",
+  "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/31/ba/24/ce/caption.jpg?w=1200&h=-1&s=1"
+ ],
+ "catFotos": {
+  "casa": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/31/ba/24/cc/caption.jpg?w=1200&h=-1&s=1"
+ },
+ "endereco": "Rua Caqui, 88, Lázaro, Ubatuba/SP, 11680-000",
+ "whatsapp": "5512974038399",
+ "fonteFotos": "https://www.tripadvisor.com/Hotel_Review-g303633-d6886062-Reviews-Pousada_Na_Praia_Ubatuba-Ubatuba_State_of_Sao_Paulo.html"
+}

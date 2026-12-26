@@ -1,0 +1,24 @@
+{
+ "nome": "Pura Vida Ubatuba Suítes",
+ "regiao": "centro",
+ "near": [
+  "Tenório",
+  "Praia Grande",
+  "Vermelha"
+ ],
+ "cor": "#1f63b8",
+ "acento": "#4caf50",
+ "fotos": [
+  "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/11/fa/9d/a6/quintal-e-area-de-lazer.jpg?w=1200&h=-1&s=1",
+  "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/11/fa/9d/24/fachada-da-pousada.jpg?w=1200&h=-1&s=1",
+  "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/11/fa/9d/96/mural.jpg?w=1200&h=-1&s=1",
+  "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/11/fa/9d/71/area-para-cafe-quintal.jpg?w=1200&h=-1&s=1",
+  "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/11/fa/9d/79/sala-de-estar.jpg?w=1200&h=-1&s=1"
+ ],
+ "catFotos": {
+  "casa": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/11/fa/9d/a6/quintal-e-area-de-lazer.jpg?w=1200&h=-1&s=1"
+ },
+ "endereco": "Rua Piazza Estefanini, 106, Tenório, Ubatuba/SP, 11680-000",
+ "whatsapp": "5531984643317",
+ "fonteFotos": "https://www.tripadvisor.com.br/Hotel_Review-g303633-d13442638-Reviews-Pura_Vida_Ubatuba_Suites-Ubatuba_State_of_Sao_Paulo.html"
+}

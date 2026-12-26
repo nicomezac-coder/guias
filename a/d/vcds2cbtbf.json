@@ -14,10 +14,7 @@
   "https://q-xx.bstatic.com/xdata/images/hotel/max500/390478713.jpg?k=447c023f7af6a7c5f82bd883481ff0b844b82fc45dd63267e5117cd1d2405bd7&o=&a=2195102"
  ],
  "catFotos": {
-  "casa": [
-   "https://q-xx.bstatic.com/xdata/images/hotel/max500/390478962.jpg?k=2cee8c843de86afa33ced5b6bacf1f2fbb7836bdbdce406f753bfcde4f7c60de&o=&a=2195102",
-   "https://q-xx.bstatic.com/xdata/images/hotel/max500/632594012.jpg?k=ebc7053306bcfdbfdaaee69c248a3b13e3a9dbd5a4c8f5b3d19aff477ae37088&o=&a=2195102"
-  ]
+  "casa": "https://q-xx.bstatic.com/xdata/images/hotel/max500/390478962.jpg?k=2cee8c843de86afa33ced5b6bacf1f2fbb7836bdbdce406f753bfcde4f7c60de&o=&a=2195102"
  },
  "endereco": "Av. Praia da Enseada, 884, Casa 3, Enseada, Ubatuba/SP, 11686-791",
  "whatsapp": "5512996530266",

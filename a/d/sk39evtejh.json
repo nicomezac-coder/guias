@@ -1,0 +1,23 @@
+{
+ "nome": "Ubatuba Wild Hostel (Wild Surf House)",
+ "regiao": "centro",
+ "near": [
+  "Itaguá",
+  "Centro"
+ ],
+ "cor": "#f2c230",
+ "acento": "#1e8fd0",
+ "fotos": [
+  "https://a.hwstatic.com/image/upload/f_auto,q_auto,w_1280,c_limit/propertyimages/3/326797/lqdom4xddbf2u7bjoakl.jpg",
+  "https://a.hwstatic.com/image/upload/f_auto,q_auto,w_1280,c_limit/propertyimages/3/326797/ljpbwhfdca5m06mtvn51.jpg",
+  "https://a.hwstatic.com/image/upload/f_auto,q_auto,w_1280,c_limit/propertyimages/3/326797/ac5arslhq3tigswxcce9.jpg",
+  "https://a.hwstatic.com/image/upload/f_auto,q_auto,w_1280,c_limit/propertyimages/3/326797/tqq5wo1waxwlh0iewvia.jpg",
+  "https://a.hwstatic.com/image/upload/f_auto,q_auto,w_1280,c_limit/propertyimages/3/326797/pjlti1p5gnsq23cojcup.jpg"
+ ],
+ "catFotos": {
+  "casa": "https://a.hwstatic.com/image/upload/f_auto,q_auto,w_1280,c_limit/propertyimages/3/326797/lqdom4xddbf2u7bjoakl.jpg"
+ },
+ "endereco": "Av. Monteiro Lobato, 136, Itaguá, Ubatuba/SP, 11680-000",
+ "whatsapp": "5512997792888",
+ "fonteFotos": "https://www.hostelworld.com/br/hostels/p/326797/ubatuba-wild-surf-house/"
+}

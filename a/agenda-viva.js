@@ -1,17 +1,6 @@
 window.AGENDA_VIVA={
- "updated": "26/12/2026 14:40",
+ "updated": "26/12/2026 19:40",
  "items": [
-  {
-   "data": "2026-12-26",
-   "hora": "19h",
-   "titulo": "Ubafest: Sandro e Adriano",
-   "local": "Praça de Eventos João Terra, Av. Iperoig",
-   "bairro": "Centro",
-   "tipo": "festival",
-   "preco": "Grátis",
-   "fonte": "https://www.netcampos.com/noticias/2026/12/ubafest-tem-shows-gratuitos-em-ubatuba-ate-janeiro-com-sampa-crew-e-festa-da-virada.html",
-   "status": "confirmado"
-  },
   {
    "data": "2026-12-26",
    "hora": "20h",
@@ -87,6 +76,17 @@ window.AGENDA_VIVA={
    "tipo": "DJ",
    "preco": "a confirmar",
    "fonte": "https://tocaonde.com.br/events/141093-dirceu-pires-cafe-de-la-musique-ubatuba",
+   "status": "confirmado"
+  },
+  {
+   "data": "2026-12-29",
+   "hora": "23h",
+   "titulo": "Pré-Réveillon Red Beach: Carol Seubert, ISHIMARU e Pedro Eustaquio (18+)",
+   "local": "Red Beach Club (BR-101, 40)",
+   "bairro": "Praia Vermelha do Norte",
+   "tipo": "DJ",
+   "preco": "a confirmar",
+   "fonte": "https://tocaonde.com.br/events/434152-carol-seubert-red-beach-club-ubatuba",
    "status": "confirmado"
   },
   {

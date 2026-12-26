@@ -17,5 +17,8 @@
  ],
  "endereco": "Rua Vereno Damas, 122, Itaguá, Ubatuba/SP, 11680-000",
  "fonteFotos": "https://www.exploraai.com.br/hotels/br/suites-especiais-no-bairro-de-itagua-com-piscina",
- "whatsapp": "5512991752487"
+ "whatsapp": "5512991752487",
+ "catFotos": {
+  "casa": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/307484222.jpg?k=e3ee6350e3cb8ad39b96d4d97907e268d703ff1d6738d69e8fe75b598bf285a1&o=&hp=1&format=webp"
+ }
 }

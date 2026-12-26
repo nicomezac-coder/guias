@@ -17,5 +17,8 @@
  ],
  "endereco": "Av. Prof. Chico Santos, 483, Itaguá, Ubatuba/SP, 11689-010",
  "fonteFotos": "https://us.trip.com/hotels/ubatuba-hotel-detail-102548875/pousada-solarium-flats-itagua-prximo-ao-aqurio-e-a-praa-da-baleia/",
- "whatsapp": "5511996842834"
+ "whatsapp": "5511996842834",
+ "catFotos": {
+  "casa": "https://ak-d.tripcdn.com/images/0586k12000sz5q8r10A5F_R_960_660_R5_D.jpg"
+ }
 }

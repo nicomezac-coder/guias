@@ -17,5 +17,8 @@
  ],
  "endereco": "Rua Maria Augusta, 299, Itaguá, Ubatuba/SP",
  "fonteFotos": "https://au.trip.com/hotels/ubatuba-hotel-detail-131267658/conexo-hostel-ubatuba\nhttps://www.hostelworld.com/hostels/p/334335/conexao-hostel/",
- "whatsapp": "5519996308872"
+ "whatsapp": "5519996308872",
+ "catFotos": {
+  "casa": "https://ak-d.tripcdn.com/images/0226c12000ph4j18j5834_R_960_660_R5_D.jpg"
+ }
 }

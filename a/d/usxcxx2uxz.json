@@ -17,5 +17,8 @@
  ],
  "endereco": "Rua Espírito Santo, 107, Praia do Perequê-Açu, Ubatuba/SP, 11680-000",
  "fonteFotos": "https://pt-br.planetofhotels.com/brasil/ubatuba/chales-malui-ubatuba",
- "whatsapp": "5512997433230"
+ "whatsapp": "5512997433230",
+ "catFotos": {
+  "casa": "https://q-xx.bstatic.com/xdata/images/hotel/max1024x768/117198625.jpg?k=7ec2db117062eb558ed8c5d8050e2a69b91ba2b0f94998220917c9edc61cde0f&o=&a=2195102"
+ }
 }

@@ -14,10 +14,7 @@
   "https://q-xx.bstatic.com/xdata/images/hotel/max500/799280769.jpg?k=8985a0559b9802cec254c16398f15505667fbb30ad855f841fe26cb393691101&o=&a=2195102"
  ],
  "catFotos": {
-  "casa": [
-   "https://q-xx.bstatic.com/xdata/images/hotel/max500/59570726.jpg?k=70928b5e3135fcf16ea969554a92c3dcc7087cefdd15c92383f9bde02a9d508c&o=&a=2195102",
-   "https://q-xx.bstatic.com/xdata/images/hotel/max500/59571366.jpg?k=a048947ce75d2ce7a69bb660f7a0b45861d7502c045ec70e0e20fbc4ea3580a2&o=&a=2195102"
-  ]
+  "casa": "https://q-xx.bstatic.com/xdata/images/hotel/max500/59570726.jpg?k=70928b5e3135fcf16ea969554a92c3dcc7087cefdd15c92383f9bde02a9d508c&o=&a=2195102"
  },
  "endereco": "Rua Bela Vista, 159, Praia do Félix, Ubatuba/SP, 11680-000",
  "whatsapp": "5512996254421",

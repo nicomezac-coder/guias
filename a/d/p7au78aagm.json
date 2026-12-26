@@ -1,0 +1,21 @@
+{
+ "nome": "Pousada Berço do Mar (Encantos do Mar)",
+ "regiao": "centro",
+ "near": [
+  "Perequê-Açu",
+  "Itaguá",
+  "Centro"
+ ],
+ "fotos": [
+  "https://q-xx.bstatic.com/xdata/images/hotel/max1280/602921018.jpg?k=8c386ac19d1416899c3a99bd8711026e26385e9139f64b24524787e68ebb2786&o=&a=2325679",
+  "https://q-xx.bstatic.com/xdata/images/hotel/max1280/784454298.jpg?k=4ce2d8deb79300be45aeac396e2c95148856d7ddcdbf87002c1f7327c009045e&o=&a=2325679",
+  "https://q-xx.bstatic.com/xdata/images/hotel/max1280/602921021.jpg?k=537d69223e7a5d1a37ac8415ef104ee9731ef971d268b7a54c573fcc9b05a74b&o=&a=2325679",
+  "https://q-xx.bstatic.com/xdata/images/hotel/max1280/787018977.jpg?k=9f0edb0dc3b5f4178b3572850f9ee4d3da90a1adfeb6efcec8e9ca5c92233c1a&o=&a=2325679"
+ ],
+ "catFotos": {
+  "casa": "https://q-xx.bstatic.com/xdata/images/hotel/max1280/602921018.jpg?k=8c386ac19d1416899c3a99bd8711026e26385e9139f64b24524787e68ebb2786&o=&a=2325679"
+ },
+ "endereco": "R. Hábitat, 77, Perequê-Açu, Ubatuba/SP, 11680-000",
+ "whatsapp": "5518988081970",
+ "fonteFotos": "Priceline (4 fotos bstatic do Booking, todas verticais)"
+}

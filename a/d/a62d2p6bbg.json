@@ -22,5 +22,8 @@
  "endereco": "Av. dos Expedicionários, 156, Maranduba, Ubatuba/SP, 11681-266",
  "whatsapp": "5519985990235",
  "fonteFotos": "https://www.trip.com/hotels/ubatuba-hotel-detail-9710743/eco-encanto-pousada/",
- "logoBadge": true
+ "logoBadge": true,
+ "catFotos": {
+  "casa": "https://ak-d.tripcdn.com/images/0225112000l0qs3kn7DFD_R_960_660_R5_D.jpg"
+ }
 }
