@@ -1,0 +1,24 @@
+{
+ "nome": "Chalés Marissol",
+ "regiao": "centro",
+ "near": [
+  "Centro",
+  "Barra da Lagoa",
+  "Itaguá"
+ ],
+ "fotos": [
+  "https://cdn.worldota.net/t/1024x768/content/d5/bb/d5bb8c6173b080c7cd51f68becfea9cf0339b75b.JPEG",
+  "https://cdn.worldota.net/t/1024x768/content/d2/1a/d21a3c298324885f10a2c89197c7bf939f9d5666.JPEG",
+  "https://cdn.worldota.net/t/1024x768/content/d7/9b/d79b5eaaad02aef195da25e76f0d159d62a01994.JPEG",
+  "https://cdn.worldota.net/t/1024x768/content/45/ec/45ecf96df5b12f540b0914e0cda0b6fddd4f79b4.JPEG",
+  "https://cdn.worldota.net/t/1024x768/content/aa/75/aa757420058ef527b26bd28dfc172eef2d3f4a63.JPEG"
+ ],
+ "catFotos": {
+  "casa": [
+   "https://cdn.worldota.net/t/1024x768/content/d5/bb/d5bb8c6173b080c7cd51f68becfea9cf0339b75b.JPEG"
+  ]
+ },
+ "endereco": "Av. Governador Abreu Sodré, 339, Perequê-Açu, Ubatuba/SP, 11680-000",
+ "whatsapp": "5512997310645",
+ "fonteFotos": "https://exploreo.com/accommodation/r/chales_marissol"
+}

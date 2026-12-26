@@ -1,0 +1,22 @@
+{
+ "nome": "Vila do Surfe",
+ "regiao": "norte",
+ "near": [
+  "Vermelha do Norte",
+  "Félix",
+  "Perequê-Açu"
+ ],
+ "fotos": [
+  "https://cf.bstatic.com/xdata/images/hotel/max1024x768/390519674.jpg?k=7af73d7a441b6f6952dee7490a29f11f43bc2a48fbe655590589115be1361e16&o=&hp=1&format=webp",
+  "https://cf.bstatic.com/xdata/images/hotel/square600/798706483.jpg?k=35dcb1d0b105db8b9e79e12da46463b679cd9a43a195f8f96c2809d3f690e5b5&o=&format=webp",
+  "https://cf.bstatic.com/xdata/images/hotel/square600/798706887.jpg?k=69aabc1383893009a0a4ae942bbcbe5efbd23fd6de0f7c1f925503b0a6123121&o=&format=webp",
+  "https://cf.bstatic.com/xdata/images/hotel/square600/798707326.jpg?k=3a6759d0ececfdff8ea7a5abaa01f8317c415834f9d7570ce83df04d85a7b7ad&o=&format=webp",
+  "https://cf.bstatic.com/xdata/images/hotel/square600/798706522.jpg?k=c897c0817c32874b10c51e361d9b30c3300a6812684d4551b1012e78e93299a3&o=&format=webp"
+ ],
+ "catFotos": {
+  "casa": []
+ },
+ "endereco": "Rua dos Jatobás, 326, Vila de Itamambuca, Ubatuba/SP, 11696-424",
+ "whatsapp": "5512997981839",
+ "fonteFotos": "https://exploraai.com.br/hotel/vila-do-surfe (26 fotos bstatic Booking)"
+}

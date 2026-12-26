@@ -1,0 +1,25 @@
+{
+ "nome": "Caminho da Areia",
+ "regiao": "centro",
+ "near": [
+  "Toninhas",
+  "Praia Grande",
+  "Perequê-Mirim"
+ ],
+ "fotos": [
+  "https://q-xx.bstatic.com/xdata/images/hotel/max500/390478962.jpg?k=2cee8c843de86afa33ced5b6bacf1f2fbb7836bdbdce406f753bfcde4f7c60de&o=&a=2195102",
+  "https://q-xx.bstatic.com/xdata/images/hotel/max500/632594012.jpg?k=ebc7053306bcfdbfdaaee69c248a3b13e3a9dbd5a4c8f5b3d19aff477ae37088&o=&a=2195102",
+  "https://q-xx.bstatic.com/xdata/images/hotel/max500/398678751.jpg?k=41ebfbe17193f7e5ef6929ba009c5a4d7156b05620fe63754a94cb7e07bdbaf8&o=&a=2195102",
+  "https://q-xx.bstatic.com/xdata/images/hotel/max500/398675465.jpg?k=f029ea0690d50e16cdc9a7da28ee422048ff800ac5ab6f0adf62ca48ddf9f46b&o=&a=2195102",
+  "https://q-xx.bstatic.com/xdata/images/hotel/max500/390478713.jpg?k=447c023f7af6a7c5f82bd883481ff0b844b82fc45dd63267e5117cd1d2405bd7&o=&a=2195102"
+ ],
+ "catFotos": {
+  "casa": [
+   "https://q-xx.bstatic.com/xdata/images/hotel/max500/390478962.jpg?k=2cee8c843de86afa33ced5b6bacf1f2fbb7836bdbdce406f753bfcde4f7c60de&o=&a=2195102",
+   "https://q-xx.bstatic.com/xdata/images/hotel/max500/632594012.jpg?k=ebc7053306bcfdbfdaaee69c248a3b13e3a9dbd5a4c8f5b3d19aff477ae37088&o=&a=2195102"
+  ]
+ },
+ "endereco": "Av. Praia da Enseada, 884, Casa 3, Enseada, Ubatuba/SP, 11686-791",
+ "whatsapp": "5512996530266",
+ "fonteFotos": "https://en.planetofhotels.com/brazil/ubatuba/caminho-da-areia (galeria Booking, 51 fotos)"
+}
