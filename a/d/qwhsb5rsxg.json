@@ -1,0 +1,26 @@
+{
+ "nome": "Novo Encanto",
+ "regiao": "centro",
+ "near": [
+  "Saco da Ribeira",
+  "Sununga",
+  "Domingas Dias"
+ ],
+ "cor": "#E3B21F",
+ "acento": "#2E7D6B",
+ "fotos": [
+  "https://ak-d.tripcdn.com/images/0222d12000pweytgsC7C7_R_960_660_R5_D.jpg",
+  "https://ak-d.tripcdn.com/images/0221q12000pwey6t0DF4A_R_960_660_R5_D.jpg",
+  "https://ak-d.tripcdn.com/images/0225112000pwezgo7E633_R_960_660_R5_D.jpg",
+  "https://ak-d.tripcdn.com/images/0226b12000pwf01t7BC2B_R_960_660_R5_D.jpg",
+  "https://ak-d.tripcdn.com/images/0226z12000pweztta0587_R_960_660_R5_D.jpg"
+ ],
+ "catFotos": {
+  "casa": "https://ak-d.tripcdn.com/images/0222d12000pweytgsC7C7_R_960_660_R5_D.jpg"
+ },
+ "lat": -23.506733,
+ "lng": -45.130071,
+ "endereco": "Rua João Glorioso da Cruz, 756, Ubatuba/SP",
+ "whatsapp": "5512991315828",
+ "fonteFotos": "https://in.trip.com/hotels/ubatuba-hotel-detail-131655393/novo-encanto/"
+}

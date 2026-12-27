@@ -1,0 +1,26 @@
+{
+ "nome": "Pousada Eco Beach",
+ "regiao": "centro",
+ "near": [
+  "Lázaro",
+  "Domingas Dias",
+  "Saco da Ribeira"
+ ],
+ "cor": "#E07A3C",
+ "acento": "#1E88C8",
+ "fotos": [
+  "https://content.r9cdn.net/rimg/himg/58/98/3f/expedia_group-9140865-166279858-217490.jpg?width=1200&height=800&crop=true",
+  "https://content.r9cdn.net/rimg/himg/8a/cb/37/expedia_group-9140865-186100080-223190.jpg?width=1200&height=800&crop=true",
+  "https://content.r9cdn.net/rimg/himg/3c/db/cb/expedia_group-9140865-6166255-139054.jpg?width=1200&height=800&crop=true",
+  "https://content.r9cdn.net/rimg/himg/f7/fe/98/expedia_group-9140865-183615593-177383.jpg?width=1200&height=800&crop=true",
+  "https://content.r9cdn.net/rimg/himg/63/78/d3/expedia_group-9140865-224625062-166038.jpg?width=1200&height=800&crop=true"
+ ],
+ "catFotos": {
+  "casa": "https://content.r9cdn.net/rimg/himg/58/98/3f/expedia_group-9140865-166279858-217490.jpg?width=1200&height=800&crop=true"
+ },
+ "lat": -23.505047,
+ "lng": -45.130573,
+ "endereco": "Rua João Glorioso da Cruz, 345, Lázaro (a 600 m da Praia da Sununga), Ubatuba/SP",
+ "whatsapp": "5512997502670",
+ "fonteFotos": "https://www.kayak.com.br/Hoteis-Pousada-Eco-Beach-Ubatuba.9140865.ksp"
+}

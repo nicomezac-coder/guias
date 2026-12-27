@@ -1,0 +1,24 @@
+{
+ "nome": "Brisa Mar Pousada",
+ "regiao": "centro",
+ "near": [
+  "Sununga",
+  "Domingas Dias",
+  "Saco da Ribeira"
+ ],
+ "cor": "#1F3A5F",
+ "acento": "#3BB2D0",
+ "fotos": [
+  "https://content.r9cdn.net/rimg/himg/25/75/e5/expedia_group-1070873605-86452685-331967.jpg?width=1200&height=800&crop=true",
+  "https://content.r9cdn.net/rimg/himg/68/e9/86/expedia_group-1070873605-67227474-250924.jpg?width=1200&height=800&crop=true",
+  "https://content.r9cdn.net/rimg/himg/9c/17/e4/expedia_group-1070873605-217671626-362009.jpg?width=1200&height=800&crop=true",
+  "https://content.r9cdn.net/rimg/himg/ed/88/06/expedia_group-1070873605-120367107-279773.jpg?width=1200&height=800&crop=true",
+  "https://content.r9cdn.net/rimg/himg/04/bc/59/expedia_group-1070873605-66308564-321550.jpg?width=1200&height=800&crop=true"
+ ],
+ "catFotos": {
+  "casa": "https://content.r9cdn.net/rimg/himg/25/75/e5/expedia_group-1070873605-86452685-331967.jpg?width=1200&height=800&crop=true"
+ },
+ "endereco": "R. Bobo Tomé, 361, Ubatuba/SP",
+ "whatsapp": "5512988016595",
+ "fonteFotos": "https://www.kayak.com.br/Hoteis-Brisa-mar-pousada-Ubatuba.1070873605.ksp"
+}

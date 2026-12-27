@@ -1,0 +1,25 @@
+{
+ "nome": "Casa Temporada Da Mata (Chalés da Mata)",
+ "regiao": "centro",
+ "near": [
+  "Perequê-Açu",
+  "Ipiranguinha",
+  "Centro"
+ ],
+ "cor": "#9E2B25",
+ "acento": "#3E7D3A",
+ "fotos": [
+  "https://cdn.ostrovok.ru/t/1024x768/content/34/83/3483a8f2b3d2fed6696cec1216683dc24a2371a7.jpeg",
+  "https://cdn.ostrovok.ru/t/1024x768/content/43/dd/43dd3cdb2bb646baa03fa3770ddb73438170e05f.jpeg",
+  "https://cdn.ostrovok.ru/t/1024x768/content/82/5a/825ab1c939261060d953a9e6ae39661c746325ab.JPEG",
+  "https://cdn.ostrovok.ru/t/1024x768/content/99/1b/991bda4fb15e62fffca1111d60453389c826bfc4.jpeg"
+ ],
+ "catFotos": {
+  "casa": "https://cdn.ostrovok.ru/t/1024x768/content/34/83/3483a8f2b3d2fed6696cec1216683dc24a2371a7.jpeg"
+ },
+ "lat": -23.42975,
+ "lng": -45.08653,
+ "endereco": "Avenida Garoupa, 452, Ressaca, Ubatuba/SP, 11680-000",
+ "whatsapp": "5512997066234",
+ "fonteFotos": "https://ostrovok.ru/hotel/brazil/ubatuba/mid8273296/chales_da_mata_"
+}

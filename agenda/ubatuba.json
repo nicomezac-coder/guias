@@ -1,28 +1,6 @@
 {
- "updated": "27/12/2026 14:40",
+ "updated": "27/12/2026 19:40",
  "items": [
-  {
-   "data": "2026-12-27",
-   "hora": "18h",
-   "titulo": "Fishermans Sound System, Anna Kelli, Amarelosounds e Alexandre Vulcano",
-   "local": "Mucunã (R. Cuaquira, 503, Prainha do Matarazzo)",
-   "bairro": "Perequê-Açu",
-   "tipo": "reggae",
-   "preco": "a confirmar",
-   "fonte": "https://tocaonde.com.br/events/437739-fishermans-sound-system-mucuna-ubatuba",
-   "status": "confirmado"
-  },
-  {
-   "data": "2026-12-27",
-   "hora": "19h",
-   "titulo": "Ubafest: Resenha em Dobro",
-   "local": "Praça de Eventos João Terra, Av. Iperoig",
-   "bairro": "Centro",
-   "tipo": "festival",
-   "preco": "Grátis",
-   "fonte": "https://www.netcampos.com/noticias/2026/12/ubafest-tem-shows-gratuitos-em-ubatuba-ate-janeiro-com-sampa-crew-e-festa-da-virada.html",
-   "status": "confirmado"
-  },
   {
    "data": "2026-12-27",
    "hora": "21h",
@@ -46,14 +24,14 @@
    "status": "confirmado"
   },
   {
-   "data": "2026-12-28",
-   "hora": "a confirmar",
-   "titulo": "DJ Blakes (set eletrônico)",
-   "local": "Varanda Praia (Av. Armando Barros Pereira, 349)",
-   "bairro": "Praia Grande",
-   "tipo": "DJ",
-   "preco": "convite antecipado (valor não informado)",
-   "fonte": "https://tocaonde.com.br/events/330130-dj-blakes-varanda-praia-ubatuba",
+   "data": "2026-12-29",
+   "hora": "19h",
+   "titulo": "Ubafest: Leandro César",
+   "local": "Praça de Eventos João Terra, Av. Iperoig",
+   "bairro": "Centro",
+   "tipo": "festival",
+   "preco": "Grátis",
+   "fonte": "https://www.netcampos.com/noticias/2026/12/ubafest-tem-shows-gratuitos-em-ubatuba-ate-janeiro-com-sampa-crew-e-festa-da-virada.html",
    "status": "confirmado"
   },
   {
@@ -65,6 +43,17 @@
    "tipo": "DJ",
    "preco": "a confirmar",
    "fonte": "https://tocaonde.com.br/events/141093-dirceu-pires-cafe-de-la-musique-ubatuba",
+   "status": "confirmado"
+  },
+  {
+   "data": "2026-12-29",
+   "hora": "23h",
+   "titulo": "Carol Seubert, ISHIMARU e Pedro Eustaquio (18+)",
+   "local": "Red Beach Club (BR-101, 40)",
+   "bairro": "Praia Vermelha do Norte",
+   "tipo": "DJ",
+   "preco": "a confirmar",
+   "fonte": "https://tocaonde.com.br/events/434152-carol-seubert-red-beach-club-ubatuba",
    "status": "confirmado"
   },
   {
@@ -142,6 +131,17 @@
    "tipo": "sertanejo",
    "preco": "ingressos Sympla (1º lote; até 5 anos grátis, 6-10 meia)",
    "fonte": "https://tocaonde.com.br/events/403326-gustavo-e-matteo-pikorua-gastrobar-ubatuba",
+   "status": "confirmado"
+  },
+  {
+   "data": "2026-12-31",
+   "hora": "21h30",
+   "titulo": "Réveillon: O Pagode do Robinho",
+   "local": "Esquina do Djalma (R. Guarani, 828)",
+   "bairro": "Barra da Lagoa",
+   "tipo": "pagode",
+   "preco": "R$ 310 consumação mínima + R$ 50 couvert + 12% serviço",
+   "fonte": "https://tocaonde.com.br/events/357691-o-pagode-do-robinho-esquina-do-djalma-ubatuba",
    "status": "confirmado"
   },
   {

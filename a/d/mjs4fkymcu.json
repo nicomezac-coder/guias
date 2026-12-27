@@ -1,0 +1,26 @@
+{
+ "nome": "Pousada Vivenda do Flamboyant",
+ "regiao": "centro",
+ "near": [
+  "Sununga",
+  "Domingas Dias",
+  "Saco da Ribeira"
+ ],
+ "cor": "#2E7D6B",
+ "acento": "#F2B53A",
+ "fotos": [
+  "https://content.r9cdn.net/rimg/himg/a4/33/9d/expedia_group-2983982-238113008-855611.jpg?width=1200&height=800&crop=true",
+  "https://content.r9cdn.net/rimg/himg/04/eb/1f/expedia_group-2983982-136828497-712899.jpg?width=1200&height=800&crop=true",
+  "https://content.r9cdn.net/rimg/himg/01/57/c4/expedia_group-2983982-18199080-839896.jpg?width=1200&height=800&crop=true",
+  "https://content.r9cdn.net/rimg/himg/70/af/c3/expedia_group-2983982-193710396-816974.jpg?width=1200&height=800&crop=true",
+  "https://content.r9cdn.net/rimg/himg/81/15/f9/expedia_group-2983982-230719972-928522.jpg?width=1200&height=800&crop=true"
+ ],
+ "catFotos": {
+  "casa": "https://content.r9cdn.net/rimg/himg/01/57/c4/expedia_group-2983982-18199080-839896.jpg?width=1200&height=800&crop=true"
+ },
+ "lat": -23.506802,
+ "lng": -45.133514,
+ "endereco": "Rua João Glorioso da Cruz, 1122, Praia do Lázaro, Ubatuba/SP",
+ "whatsapp": "5511953708462",
+ "fonteFotos": "https://www.kayak.com.br/Hoteis-Pousada-Vivenda-do-Flamboyant-Ubatuba.2983982.ksp"
+}

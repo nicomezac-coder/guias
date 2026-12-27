@@ -1,0 +1,24 @@
+{
+ "nome": "Renoah Pousada",
+ "regiao": "centro",
+ "near": [
+  "Sununga",
+  "Domingas Dias",
+  "Saco da Ribeira"
+ ],
+ "cor": "#9C4A2F",
+ "acento": "#2E86C1",
+ "fotos": [
+  "https://content.r9cdn.net/rimg/himg/48/ce/0f/expedia_group-1070826469-2451066-088050.jpg?width=1200&height=800&crop=true",
+  "https://content.r9cdn.net/rimg/himg/b3/7f/2a/expedia_group-1070826469-260550581-146048.jpg?width=1200&height=800&crop=true",
+  "https://content.r9cdn.net/rimg/himg/d6/a5/a7/expedia_group-1070826469-47570751-151886.jpg?width=1200&height=800&crop=true",
+  "https://content.r9cdn.net/rimg/himg/3d/a4/5b/expedia_group-1070826469-60623445-987799.jpg?width=1200&height=800&crop=true",
+  "https://content.r9cdn.net/rimg/himg/a9/65/09/expedia_group-1070826469-141295516-116979.jpg?width=1200&height=800&crop=true"
+ ],
+ "catFotos": {
+  "casa": "https://content.r9cdn.net/rimg/himg/48/ce/0f/expedia_group-1070826469-2451066-088050.jpg?width=1200&height=800&crop=true"
+ },
+ "endereco": "Rua Andrelino Miguel, 170, Lázaro, Ubatuba/SP, 11685-538",
+ "whatsapp": "5512996426950",
+ "fonteFotos": "https://www.kayak.com.br/Hoteis-Renoah-Pousada-Ubatuba.1070826469.ksp"
+}

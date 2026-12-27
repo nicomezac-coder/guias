@@ -1,0 +1,26 @@
+{
+ "nome": "Hostel Praia 102",
+ "regiao": "centro",
+ "near": [
+  "Centro",
+  "Itaguá",
+  "Praia do Cruzeiro"
+ ],
+ "cor": "#C98A2E",
+ "acento": "#1F6FB2",
+ "fotos": [
+  "https://cdn.ostrovok.ru/t/1024x768/content/7c/b5/7cb5efa60964b9c1f662acc7df4767f19730e464.JPEG",
+  "https://cdn.ostrovok.ru/t/1024x768/content/b7/d6/b7d60543e5f8ba2a4ee4d10b9beaed7e7cad2ad4.JPEG",
+  "https://cdn.ostrovok.ru/t/1024x768/content/9c/d9/9cd945106b8594629195cc409117523c2776f41c.JPEG",
+  "https://cdn.ostrovok.ru/t/1024x768/content/55/0b/550bea73815c8c434a19c8372c14cf167bcee06c.JPEG"
+ ],
+ "catFotos": {
+  "casa": "https://cdn.ostrovok.ru/t/1024x768/content/7c/b5/7cb5efa60964b9c1f662acc7df4767f19730e464.JPEG"
+ },
+ "lat": -23.43737,
+ "lng": -45.07872,
+ "googleNota": 4.9,
+ "endereco": "Rua Paraná, 511, Umuarama, Ubatuba/SP, 11690-400",
+ "whatsapp": "5512997039301",
+ "fonteFotos": "https://ostrovok.ru/hotel/brazil/ubatuba/mid10696024/hostel_praia_102"
+}

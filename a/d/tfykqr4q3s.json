@@ -1,0 +1,24 @@
+{
+ "nome": "Mandala Beach Hotel",
+ "regiao": "centro",
+ "near": [
+  "Sununga",
+  "Domingas Dias",
+  "Saco da Ribeira"
+ ],
+ "cor": "#1C8FA3",
+ "acento": "#D9822B",
+ "fotos": [
+  "https://content.r9cdn.net/rimg/himg/01/80/d3/expedia_group-8997930-8732269-368214.jpg?width=1200&height=800&crop=true",
+  "https://content.r9cdn.net/rimg/himg/fb/45/f9/expedia_group-8997930-178269231-276213.jpg?width=1200&height=800&crop=true",
+  "https://content.r9cdn.net/rimg/himg/55/a6/4d/expedia_group-8997930-62175335-928701.jpg?width=1200&height=800&crop=true",
+  "https://content.r9cdn.net/rimg/himg/78/77/39/expedia_group-8997930-143149597-957178.jpg?width=1200&height=800&crop=true",
+  "https://content.r9cdn.net/rimg/himg/c0/43/45/expedia_group-8997930-124595795-351049.jpg?width=1200&height=800&crop=true"
+ ],
+ "catFotos": {
+  "casa": "https://content.r9cdn.net/rimg/himg/01/80/d3/expedia_group-8997930-8732269-368214.jpg?width=1200&height=800&crop=true"
+ },
+ "endereco": "R. Lima, 93, Lázaro, Ubatuba/SP, 11685-550",
+ "whatsapp": "5511947482029",
+ "fonteFotos": "https://www.kayak.com.br/Hoteis-Mandala-Beach-Hotel-Ubatuba.8997930.ksp"
+}

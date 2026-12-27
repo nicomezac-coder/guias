@@ -1,0 +1,26 @@
+{
+ "nome": "Mata Atlântica Chalés",
+ "regiao": "sul",
+ "near": [
+  "Sapê",
+  "Maranduba",
+  "Praia Dura"
+ ],
+ "cor": "#1E9E8C",
+ "acento": "#A4512E",
+ "fotos": [
+  "https://q-xx.bstatic.com/xdata/images/hotel/max1280x900/151849153.jpg?k=298c296462a97822ddae6663d3647b1a98a03fcce50a015c55e52d478e1a32e0&o=&a=2237691",
+  "https://q-xx.bstatic.com/xdata/images/hotel/max1280x900/151849156.jpg?k=d6798115846374d507ebb8b01e6177c75c55b6dd1549ecd99b0e50d6615642c4&o=&a=2237691",
+  "https://q-xx.bstatic.com/xdata/images/hotel/max1280x900/151849159.jpg?k=67f4602a973b6fd7ee9167a4918f8ba6dafc2e59d05810a0633906b2a54f7d89&o=&a=2237691",
+  "https://q-xx.bstatic.com/xdata/images/hotel/max1280x900/151849368.jpg?k=cf6eb6ad4407651ed3f6b6a6d2c2b15f34117a720f208b3bade801756d137946&o=&a=2237691",
+  "https://q-xx.bstatic.com/xdata/images/hotel/max1280x900/151851582.jpg?k=360c53e22336cd13c35ef23e2eb1a0307d19a9ebce88574999a3d1b821a90a8d&o=&a=2237691"
+ ],
+ "catFotos": {
+  "casa": "https://q-xx.bstatic.com/xdata/images/hotel/max1280x900/151849156.jpg?k=d6798115846374d507ebb8b01e6177c75c55b6dd1549ecd99b0e50d6615642c4&o=&a=2237691"
+ },
+ "lat": -23.512859,
+ "lng": -45.193719,
+ "endereco": "Rua Maranhão, 112, Praia da Lagoinha, Ubatuba/SP, 11680-000",
+ "whatsapp": "5512996108587",
+ "fonteFotos": "https://www.bedandbreakfast.eu/en/a/XrjLUyc9LbMi/mata-atlantica-chales-praia-da-lagoinha-ubatuba-sp"
+}
