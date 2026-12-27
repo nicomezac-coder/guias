@@ -1,0 +1,22 @@
+{
+ "nome": "Suites Casa K",
+ "regiao": "centro",
+ "near": [
+  "Perequê-Açu",
+  "Centro",
+  "Estufa"
+ ],
+ "cor": "#8a5a3b",
+ "acento": "#e9dfc4",
+ "fotos": [
+  "https://dynamic-media-cdn.tripadvisor.com/media/partner/bookingcom/photo-o/30/97/1b/f9/suites-casa-k.jpg?w=1200&h=-1&s=1",
+  "https://dynamic-media-cdn.tripadvisor.com/media/partner/bookingcom/photo-o/33/04/2f/b1/suites-casa-k.jpg?w=1200&h=-1&s=1",
+  "https://dynamic-media-cdn.tripadvisor.com/media/partner/bookingcom/photo-o/30/a1/ac/4d/suites-casa-k.jpg?w=1200&h=-1&s=1"
+ ],
+ "endereco": "Rua Acre, 203, Pedreira, Ubatuba/SP, 11695-036",
+ "whatsapp": "5512992613693",
+ "fonteFotos": "https://www.tripadvisor.com/Hotel_Review-g303633-d27097455-Reviews-Suites_Casa_K-Ubatuba_State_of_Sao_Paulo.html",
+ "catFotos": {
+  "casa": "https://dynamic-media-cdn.tripadvisor.com/media/partner/bookingcom/photo-o/30/97/1b/f9/suites-casa-k.jpg?w=1200&h=-1&s=1"
+ }
+}

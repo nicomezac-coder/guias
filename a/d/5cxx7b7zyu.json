@@ -1,0 +1,21 @@
+{
+ "nome": "Boa Vida Ubatuba",
+ "regiao": "centro",
+ "near": [
+  "Itaguá",
+  "Centro",
+  "Tenório"
+ ],
+ "cor": "#7a4e2d",
+ "acento": "#d9cbb0",
+ "fotos": [
+  "https://dynamic-media-cdn.tripadvisor.com/media/partner/bookingcom/photo-o/35/74/50/ba/patio.jpg?w=1200&h=-1&s=1",
+  "https://dynamic-media-cdn.tripadvisor.com/media/partner/bookingcom/photo-o/35/8e/b5/42/property-building.jpg?w=1200&h=-1&s=1"
+ ],
+ "endereco": "Rua Martins Fontes, 120, Itaguá, Ubatuba/SP, 11680-000",
+ "whatsapp": "5512996032176",
+ "fonteFotos": "https://www.tripadvisor.com/Hotel_Review-g303633-d7728436-Reviews-Pousada_Boa_Vida_Ubatuba-Ubatuba_State_of_Sao_Paulo.html",
+ "catFotos": {
+  "casa": "https://dynamic-media-cdn.tripadvisor.com/media/partner/bookingcom/photo-o/35/74/50/ba/patio.jpg?w=1200&h=-1&s=1"
+ }
+}

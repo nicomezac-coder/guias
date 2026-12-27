@@ -1,17 +1,6 @@
 {
- "updated": "26/12/2026 19:40",
+ "updated": "27/12/2026 05:40",
  "items": [
-  {
-   "data": "2026-12-26",
-   "hora": "20h",
-   "titulo": "Tairini e Banda Odoyá (Ubahió: axé, samba-reggae e pagodão)",
-   "local": "Mucunã (R. Cuaquira, 503, Prainha do Matarazzo)",
-   "bairro": "Perequê-Açu",
-   "tipo": "forró, reggae e samba",
-   "preco": "a confirmar",
-   "fonte": "https://tocaonde.com.br/events/427320-tairini-mucuna-ubatuba",
-   "status": "confirmado"
-  },
   {
    "data": "2026-12-27",
    "hora": "18h",
@@ -57,6 +46,17 @@
    "status": "confirmado"
   },
   {
+   "data": "2026-12-28",
+   "hora": "a confirmar",
+   "titulo": "DJ Blakes (set eletrônico)",
+   "local": "Varanda Praia (Av. Armando Barros Pereira, 349)",
+   "bairro": "Praia Grande",
+   "tipo": "DJ",
+   "preco": "convite antecipado (valor não informado)",
+   "fonte": "https://tocaonde.com.br/events/330130-dj-blakes-varanda-praia-ubatuba",
+   "status": "confirmado"
+  },
+  {
    "data": "2026-12-29",
    "hora": "19h",
    "titulo": "Ubafest: Leandro César",
@@ -80,13 +80,13 @@
   },
   {
    "data": "2026-12-29",
-   "hora": "23h",
-   "titulo": "Pré-Réveillon Red Beach: Carol Seubert, ISHIMARU e Pedro Eustaquio (18+)",
-   "local": "Red Beach Club (BR-101, 40)",
-   "bairro": "Praia Vermelha do Norte",
-   "tipo": "DJ",
+   "hora": "a confirmar",
+   "titulo": "Forró dos Ratos (coletivo de DJs em vinil)",
+   "local": "Mucunã (R. Cuaquira, 503, Prainha do Matarazzo)",
+   "bairro": "Perequê-Açu",
+   "tipo": "forró",
    "preco": "a confirmar",
-   "fonte": "https://tocaonde.com.br/events/434152-carol-seubert-red-beach-club-ubatuba",
+   "fonte": "https://tocaonde.com.br/events/427322-forro-dos-ratos-mucuna-ubatuba",
    "status": "confirmado"
   },
   {
@@ -109,17 +109,6 @@
    "tipo": "samba",
    "preco": "a confirmar",
    "fonte": "https://tocaonde.com.br/events/294670-dj-giovanne-andrade-gela-guela-beach-ubatuba",
-   "status": "confirmado"
-  },
-  {
-   "data": "2026-12-30",
-   "hora": "22h",
-   "titulo": "Lele JP",
-   "local": "180 Ubatuba (R. Cuaquira, 535)",
-   "bairro": "Centro",
-   "tipo": "show ao vivo",
-   "preco": "a confirmar",
-   "fonte": "https://tocaonde.com.br/events/203001-lele-jp-180-ubatuba-ubatuba",
    "status": "confirmado"
   },
   {
@@ -150,20 +139,9 @@
    "titulo": "Réveillon Mucunã: Peixelétrico, Balanceiro e Samba da Casca",
    "local": "Mucunã (R. Cuaquira, 503, Prainha do Matarazzo)",
    "bairro": "Perequê-Açu",
-   "tipo": "forró",
-   "preco": "a confirmar",
+   "tipo": "forró e samba",
+   "preco": "R$ 50 antecipado (Sympla ou Pix)",
    "fonte": "https://tocaonde.com.br/events/423982-peixeletrico-oficial-mucuna-ubatuba",
-   "status": "confirmado"
-  },
-  {
-   "data": "2026-12-31",
-   "hora": "20h30",
-   "titulo": "Réveillon Pikorua: Gustavo e Matteo e DJ Claudinho Brasil",
-   "local": "Pikorua Gastrobar (R. Antônio Antunes, 51)",
-   "bairro": "Enseada",
-   "tipo": "sertanejo",
-   "preco": "ingressos Sympla (1º lote)",
-   "fonte": "https://tocaonde.com.br/events/403326-gustavo-e-matteo-pikorua-gastrobar-ubatuba",
    "status": "confirmado"
   },
   {
@@ -175,6 +153,17 @@
    "tipo": "pagode",
    "preco": "Consumação mínima R$ 310 + couvert R$ 50 + 12%",
    "fonte": "https://tocaonde.com.br/events/357691-o-pagode-do-robinho-esquina-do-djalma-ubatuba",
+   "status": "confirmado"
+  },
+  {
+   "data": "2026-12-31",
+   "hora": "a confirmar",
+   "titulo": "Urubluez (Réveillon blues)",
+   "local": "Velho Gordon (Av. Gov. Abreu Sodré, 721)",
+   "bairro": "Perequê-Açu",
+   "tipo": "blues",
+   "preco": "R$ 30 (renda para a banda)",
+   "fonte": "https://tocaonde.com.br/events/434132-urubluez-velho-gordon-ubatuba",
    "status": "confirmado"
   },
   {
@@ -192,6 +181,17 @@
    "data": "2027-01-02",
    "hora": "19h",
    "titulo": "Ubafest: Davi Oliveira",
+   "local": "Praça de Eventos João Terra, Av. Iperoig",
+   "bairro": "Centro",
+   "tipo": "festival",
+   "preco": "Grátis",
+   "fonte": "https://www.netcampos.com/noticias/2026/12/ubafest-tem-shows-gratuitos-em-ubatuba-ate-janeiro-com-sampa-crew-e-festa-da-virada.html",
+   "status": "confirmado"
+  },
+  {
+   "data": "2027-01-03",
+   "hora": "19h",
+   "titulo": "Ubafest: Resenha em Dobro",
    "local": "Praça de Eventos João Terra, Av. Iperoig",
    "bairro": "Centro",
    "tipo": "festival",
