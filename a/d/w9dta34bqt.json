@@ -1,0 +1,25 @@
+{
+ "nome": "Pousada Seachegue",
+ "regiao": "centro",
+ "near": [
+  "Enseada",
+  "Toninhas",
+  "Saco da Ribeira"
+ ],
+ "cor": "#5a3a22",
+ "acento": "#d62828",
+ "fotos": [
+  "https://images.trvl-media.com/lodging/56000000/55410000/55400900/55400887/56a33f6c.jpg?impolicy=fcrop&w=1200&h=800",
+  "https://images.trvl-media.com/lodging/56000000/55410000/55400900/55400887/873938eb.jpg?impolicy=fcrop&w=1200&h=800",
+  "https://images.trvl-media.com/lodging/56000000/55410000/55400900/55400887/84fb9b98.jpg?impolicy=fcrop&w=1200&h=800",
+  "https://images.trvl-media.com/lodging/56000000/55410000/55400900/55400887/87d8747c.jpg?impolicy=fcrop&w=1200&h=800",
+  "https://images.trvl-media.com/lodging/56000000/55410000/55400900/55400887/c12697ce.jpg?impolicy=fcrop&w=1200&h=800"
+ ],
+ "catFotos": {
+  "casa": "https://images.trvl-media.com/lodging/56000000/55410000/55400900/55400887/56a33f6c.jpg?impolicy=fcrop&w=1200&h=800"
+ },
+ "fonteFotos": "https://ie.hotels.com/ho1773828384/pousada-seachegue-ubatuba-brazil",
+ "googleNota": "Kayak 8,9 com 202; Booking 9,8",
+ "endereco": "Av. Praia da Enseada, 2016, Enseada, Ubatuba/SP",
+ "whatsapp": "5512997654402"
+}

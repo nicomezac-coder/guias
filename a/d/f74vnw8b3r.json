@@ -1,0 +1,25 @@
+{
+ "nome": "Residencial Caribe Itaguá",
+ "regiao": "centro",
+ "near": [
+  "Itaguá",
+  "Centro",
+  "Perequê-Açu"
+ ],
+ "cor": "#d9795f",
+ "acento": "#c99a2e",
+ "fotos": [
+  "https://content.r9cdn.net/rimg/himg/dd/1e/19/ostrovok-7148427-d83556-227154.jpg?width=1200&height=800&crop=true",
+  "https://content.r9cdn.net/rimg/himg/25/78/fe/ostrovok-7148427-1eeae6-196693.jpg?width=1200&height=800&crop=true",
+  "https://content.r9cdn.net/rimg/himg/29/61/59/ostrovok-7148427-bd19e2-191478.jpg?width=1200&height=800&crop=true",
+  "https://content.r9cdn.net/rimg/himg/35/e3/4a/ostrovok-7148427-4204a1-201813.jpg?width=1200&height=800&crop=true",
+  "https://content.r9cdn.net/rimg/himg/51/8a/42/ostrovok-7148427-6f3353-212080.jpg?width=1200&height=800&crop=true"
+ ],
+ "catFotos": {
+  "casa": "https://content.r9cdn.net/rimg/himg/dd/1e/19/ostrovok-7148427-d83556-227154.jpg?width=1200&height=800&crop=true"
+ },
+ "fonteFotos": "https://www.kayak.com.br/Hoteis-Residencial-Caribe-Itagua-Ubatuba-Ubatuba.7148427.ksp",
+ "googleNota": "Kayak 9,2 com 32",
+ "endereco": "Rua Marginal Itaguá, 118, apto 410, Estufa II, Ubatuba/SP",
+ "whatsapp": "5512988510003"
+}
