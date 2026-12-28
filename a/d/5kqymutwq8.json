@@ -1,0 +1,24 @@
+{
+ "nome": "1819 Marine Hotel",
+ "regiao": "centro",
+ "near": [
+  "Itaguá",
+  "Praia Grande",
+  "Saco da Ribeira"
+ ],
+ "cor": "#1F2A33",
+ "acento": "#C8743A",
+ "fotos": [
+  "https://ak-d.tripcdn.com/images/0582n12000is6fbroF0ED_Z_1280_853_R50_Q90.jpg",
+  "https://ak-d.tripcdn.com/images/02X6u12000ukghwsiFA37_Z_1280_853_R50_Q90.jpg",
+  "https://ak-d.tripcdn.com/images/0584h12000kre19cqDB33_Z_1280_853_R50_Q90.jpg",
+  "https://ak-d.tripcdn.com/images/0582c12000usi0bqg7FFB_Z_1280_853_R50_Q90.jpg",
+  "https://ak-d.tripcdn.com/images/0586z12000kl0fp750B1A_Z_1280_853_R50_Q90.jpg"
+ ],
+ "catFotos": {
+  "casa": "https://ak-d.tripcdn.com/images/0582n12000is6fbroF0ED_Z_1280_853_R50_Q90.jpg"
+ },
+ "endereco": "Estrada Professor Joaquim Lauro Monte Claro Neto, Ponta Grossa, Ubatuba/SP 11680-000",
+ "whatsapp": "5512991343361",
+ "fonteFotos": "https://ae.trip.com/hotels/ubatuba-hotel-detail-100621885/1819-marine-hotel"
+}

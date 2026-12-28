@@ -1,0 +1,23 @@
+{
+ "nome": "Pousada Peixes do Mar",
+ "regiao": "centro",
+ "near": [
+  "Toninhas",
+  "Tenório",
+  "Itaguá"
+ ],
+ "cor": "#1E8FA8",
+ "acento": "#B5651D",
+ "fotos": [
+  "https://q-xx.bstatic.com/xdata/images/hotel/max1280x900/180985610.jpg?k=588ddcdd308c239f86fe6ad054db863f8f5e3b5069f5669beb1cdcbe439fc10a&o=&a=2237691",
+  "https://q-xx.bstatic.com/xdata/images/hotel/max1280x900/895602051.jpg?k=46143b35b9487176727d9c0ce03a3e9a409128461f194eb905d945313ab8e1eb&o=&a=2237691",
+  "https://q-xx.bstatic.com/xdata/images/hotel/max1280x900/895601433.jpg?k=b9b2c5ab674278801976b94e6307d608ab1ba8c7ac6f5a0047ea7446b716aa2d&o=&a=2237691",
+  "https://q-xx.bstatic.com/xdata/images/hotel/max1280x900/895601416.jpg?k=05bb322b3b1dbea410e84395f8ed2450e4565f246ce0f0f3696de520eef4fd97&o=&a=2237691"
+ ],
+ "catFotos": {
+  "casa": "https://q-xx.bstatic.com/xdata/images/hotel/max1280x900/180985610.jpg?k=588ddcdd308c239f86fe6ad054db863f8f5e3b5069f5669beb1cdcbe439fc10a&o=&a=2237691"
+ },
+ "endereco": "Rua Peixes do Mar, 55 - Praia Grande, Ubatuba/SP 11680-000",
+ "whatsapp": "5512991823002",
+ "fonteFotos": "https://www.bedandbreakfast.eu/en/a/Nr6lT4Gqlybl/pousada-peixes-do-mar"
+}

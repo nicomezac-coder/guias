@@ -1,0 +1,24 @@
+{
+ "nome": "Tayá Hospedagens",
+ "regiao": "centro",
+ "near": [
+  "Toninhas",
+  "Itaguá",
+  "Centro"
+ ],
+ "cor": "#7A4A2A",
+ "acento": "#E9A23B",
+ "fotos": [
+  "https://content.r9cdn.net/rimg/himg/5b/16/d1/expedia_group-1071840851-197263060-108506.jpg?width=1200&height=800&crop=true",
+  "https://content.r9cdn.net/rimg/himg/8d/6f/c2/expedia_group-1071840851-188033685-075784.jpg?width=1200&height=800&crop=true",
+  "https://content.r9cdn.net/rimg/himg/bb/ef/a4/expedia_group-1071840851-50933232-795937.jpg?width=1200&height=800&crop=true",
+  "https://content.r9cdn.net/rimg/himg/8c/b1/ec/expedia_group-1071840851-214553372-088243.jpg?width=1200&height=800&crop=true",
+  "https://content.r9cdn.net/rimg/himg/8c/19/aa/expedia_group-1071840851-74934560-019244.jpg?width=1200&height=800&crop=true"
+ ],
+ "catFotos": {
+  "casa": "https://content.r9cdn.net/rimg/himg/5b/16/d1/expedia_group-1071840851-197263060-108506.jpg?width=1200&height=800&crop=true"
+ },
+ "endereco": "Rua José de Barros Morgado, 25 - Praia Grande, Ubatuba/SP 11680-000",
+ "whatsapp": "5512991892954",
+ "fonteFotos": "https://www.kayak.com.br/Hoteis-Taya-Hospedagens-Ubatuba.1071840851.ksp"
+}

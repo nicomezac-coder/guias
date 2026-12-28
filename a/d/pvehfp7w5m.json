@@ -1,0 +1,24 @@
+{
+ "nome": "Apto Maranduba Ubatuba-SP (Cond. Arnaldo Stach)",
+ "regiao": "sul",
+ "near": [
+  "Maranduba",
+  "Sapê",
+  "Lagoinha"
+ ],
+ "cor": "#1f8a8a",
+ "acento": "#c58b4b",
+ "fotos": [
+  "https://cf.bstatic.com/xdata/images/hotel/max1280x900/730726668.jpg?k=d98be2ba887dc75168b2351ce1d9c360bfc47068f1c223f105b0d4eb2402646e",
+  "https://cf.bstatic.com/xdata/images/hotel/max1280x900/731209139.jpg?k=ce81baaa556f6452ba25e322b0a813287372c79b1e24f9e3ab6dc663ca8dd555",
+  "https://cf.bstatic.com/xdata/images/hotel/max1280x900/731211041.jpg?k=23bb7a4d42f716ffd36fd025ddb1d7cd7e390b6c55ca67b22d825614ae21bebe",
+  "https://cf.bstatic.com/xdata/images/hotel/max1280x900/731210607.jpg?k=87dc2267ab102e2e7d433a58e5b9c4d8d9cc554002ced6c929dc584c82a6fe2b",
+  "https://cf.bstatic.com/xdata/images/hotel/max1280x900/505093224.jpg?k=5c075cf95717f140dd3f2e999034dd1ce0e3a9ab92baa3f56c3f71de72c78740"
+ ],
+ "catFotos": {
+  "casa": "https://cf.bstatic.com/xdata/images/hotel/max1280x900/730726668.jpg?k=d98be2ba887dc75168b2351ce1d9c360bfc47068f1c223f105b0d4eb2402646e"
+ },
+ "endereco": "Rua Soldado Otto Unger, 180, aptos 01 e 02, Condomínio Arnaldo Stach, Maranduba, Ubatuba, CEP 11681-252",
+ "whatsapp": "5512974053069",
+ "fonteFotos": "https://www.bedandbreakfast.eu/en/a/2tAkN96lVMiR/maranduba-ubatuba-sp"
+}

@@ -1,0 +1,23 @@
+{
+ "nome": "Chalé Suítes Casa na Praia de Itamambuca",
+ "regiao": "norte",
+ "near": [
+  "Vermelha do Norte",
+  "Félix",
+  "Perequê-Açu"
+ ],
+ "cor": "#3F6B3A",
+ "acento": "#E8C531",
+ "fotos": [
+  "https://q-xx.bstatic.com/xdata/images/hotel/max1280x900/752641667.jpg?k=38171651f23c812703f14026522ed805853d1d5bf452857655e95397f485a8b3&o=",
+  "https://q-xx.bstatic.com/xdata/images/hotel/max1280x900/771928254.jpg?k=6ec22a7e79ece16f8a61dd20ca816789a65288f4d4e3d9810538f9150108b7bb&o=",
+  "https://q-xx.bstatic.com/xdata/images/hotel/max1280x900/771805682.jpg?k=88657ae4197b6831d091f5b76e780a91a686b0ed4907dfd926e910d7898f7ad9&o=",
+  "https://q-xx.bstatic.com/xdata/images/hotel/max1280x900/771894877.jpg?k=56be5348d9caa9b236841eebe7b4795d3de350456d5f1a33fe9595c8d5f6c2dd&o="
+ ],
+ "catFotos": {
+  "casa": "https://q-xx.bstatic.com/xdata/images/hotel/max1280x900/752641667.jpg?k=38171651f23c812703f14026522ed805853d1d5bf452857655e95397f485a8b3&o="
+ },
+ "endereco": "Rua das Amendoeiras, 221, Itamambuca, Ubatuba/SP",
+ "whatsapp": "5512991710989",
+ "fonteFotos": "https://www.bedandbreakfast.eu/en/a/Rb8NLwFRnNdY/chale-suites-casa-na-praia-de-itamambuca"
+}

@@ -1,0 +1,24 @@
+{
+ "nome": "Chalé Itamambuca",
+ "regiao": "norte",
+ "near": [
+  "Vermelha do Norte",
+  "Félix",
+  "Perequê-Açu"
+ ],
+ "cor": "#B8322E",
+ "acento": "#8A5A2B",
+ "fotos": [
+  "https://q-xx.bstatic.com/xdata/images/hotel/max1280x900/289219811.jpg?k=48067f8a7fe9bd2923791ee24860fe355905db1118c537e6c76109b4f5555c5b&o=",
+  "https://q-xx.bstatic.com/xdata/images/hotel/max1280x900/297426237.jpg?k=011a87e7dee25b4c932bd286cb7568f70b74f90b7613e95e4589b9172c874183&o=",
+  "https://q-xx.bstatic.com/xdata/images/hotel/max1280x900/297426088.jpg?k=7127a5cf1b89e30cb770305f62d550d2d2bfd8e55e6b9ab80208132f0a551238&o=",
+  "https://q-xx.bstatic.com/xdata/images/hotel/max1280x900/297426156.jpg?k=9885a5908a762ba96bcb65e3446314c0114eefdcc45b8c9a3fa49c1f4d2b04f2&o=",
+  "https://q-xx.bstatic.com/xdata/images/hotel/max1280x900/408322142.jpg?k=e82d5e9744b49f22ca4d9a1f62a138a5c783dfa00c8503ed8b745ce5755e1ffe&o="
+ ],
+ "catFotos": {
+  "casa": "https://q-xx.bstatic.com/xdata/images/hotel/max1280x900/289219811.jpg?k=48067f8a7fe9bd2923791ee24860fe355905db1118c537e6c76109b4f5555c5b&o="
+ },
+ "endereco": "Rua Silvestre Romualdo Leite, 51, Itamambuca, Ubatuba/SP",
+ "whatsapp": "5511985979654",
+ "fonteFotos": "https://www.bedandbreakfast.eu/en/a/mghOm768v2dD/chale-itamambuca"
+}

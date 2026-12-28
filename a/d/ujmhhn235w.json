@@ -1,0 +1,23 @@
+{
+ "nome": "Chalé do Bona",
+ "regiao": "sul",
+ "near": [
+  "Maranduba",
+  "Sapê",
+  "Lagoinha"
+ ],
+ "cor": "#5f6670",
+ "acento": "#1e5fbf",
+ "fotos": [
+  "https://cf.bstatic.com/xdata/images/hotel/max1280x900/650373433.jpg?k=a07693d6d20501cc074e5f58f29d2796e663c1071f1038396771487238c2cbac",
+  "https://cf.bstatic.com/xdata/images/hotel/max1280x900/650373498.jpg?k=508820db9a691030a898031ca59256438970b307f18b3fe8ef653d224f6ef089",
+  "https://cf.bstatic.com/xdata/images/hotel/max1280x900/650373495.jpg?k=919f6e5f11be96b7e4f9f34a637e103d5a6b4689cd686794fbbc639cc17ebd5d",
+  "https://cf.bstatic.com/xdata/images/hotel/max1280x900/650373485.jpg?k=7ef48f6518e20aa503d93bc2c970f1e91d9d8b14518b71a6c9c906e2963f45cc"
+ ],
+ "catFotos": {
+  "casa": "https://cf.bstatic.com/xdata/images/hotel/max1280x900/650373433.jpg?k=a07693d6d20501cc074e5f58f29d2796e663c1071f1038396771487238c2cbac"
+ },
+ "endereco": "Rua Sargento Rubéns Leite, 334 (Loft 06), Maranduba, Ubatuba, CEP 11681-324",
+ "whatsapp": "5515997456432",
+ "fonteFotos": "https://www.bedandbreakfast.eu/en/a/rjyaJvV3pQqB/chale-do-bona-ubatuba"
+}

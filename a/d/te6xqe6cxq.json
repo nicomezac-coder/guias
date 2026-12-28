@@ -1,0 +1,24 @@
+{
+ "nome": "Bardul's House",
+ "regiao": "sul",
+ "near": [
+  "Maranduba",
+  "Sapê",
+  "Bonete"
+ ],
+ "cor": "#F2C230",
+ "acento": "#1E8C8A",
+ "fotos": [
+  "https://q-xx.bstatic.com/xdata/images/hotel/max1280x900/676731848.jpg?k=071cc4b6d35fe27c5d7ed6b83f94d68436557782d4c01463731d419c382eb88d&o=",
+  "https://q-xx.bstatic.com/xdata/images/hotel/max1280x900/676732573.jpg?k=c238377b1b79beaa767f22581472f4127b4e2ed0cdfec8400079f696b9a99f1b&o=",
+  "https://q-xx.bstatic.com/xdata/images/hotel/max1280x900/373610374.jpg?k=1dbddfd139acf0a75674b890fdcee858514f43eca4800f271e69e583378a7919&o=",
+  "https://q-xx.bstatic.com/xdata/images/hotel/max1280x900/372813098.jpg?k=f5a86eb158ec429597895b1f63825cde78c24f6cee77a609eaa40fdbe4dd7758&o=",
+  "https://q-xx.bstatic.com/xdata/images/hotel/max1280x900/372812892.jpg?k=875fbd1a6b43dd4828aee9b8eefb9b801174dbeb180ade6412a40e4a80109181&o="
+ ],
+ "catFotos": {
+  "casa": "https://q-xx.bstatic.com/xdata/images/hotel/max1280x900/676731848.jpg?k=071cc4b6d35fe27c5d7ed6b83f94d68436557782d4c01463731d419c382eb88d&o="
+ },
+ "endereco": "Avenida das Palmeiras, 513, Lagoinha, Ubatuba/SP",
+ "whatsapp": "5511947262648",
+ "fonteFotos": "https://www.bedandbreakfast.eu/en/a/qLhR2ywKin0f/barduls-house"
+}

@@ -1,0 +1,23 @@
+{
+ "nome": "Estúdios 3 Praias",
+ "regiao": "centro",
+ "near": [
+  "Toninhas",
+  "Praia Grande",
+  "Saco da Ribeira"
+ ],
+ "cor": "#8DC63F",
+ "acento": "#B07A45",
+ "fotos": [
+  "https://a0.muscache.com/im/pictures/hosting/Hosting-52298164/original/50cd5f79-3922-4fcf-ad54-a1dde46f1b98.jpeg?im_w=1200",
+  "https://a0.muscache.com/im/pictures/hosting/Hosting-52298164/original/96dad631-e74c-4085-9818-cbc407bafc52.jpeg?im_w=1200",
+  "https://a0.muscache.com/im/pictures/miso/Hosting-52298164/original/b295960a-9c2f-4fa6-962b-9a496c8c0ca2.jpeg?im_w=1200",
+  "https://a0.muscache.com/im/pictures/miso/Hosting-52298164/original/06a180e6-a173-46a7-9064-352f1683fbc2.jpeg?im_w=1200"
+ ],
+ "catFotos": {
+  "casa": "https://a0.muscache.com/im/pictures/hosting/Hosting-52298164/original/50cd5f79-3922-4fcf-ad54-a1dde46f1b98.jpeg?im_w=1200"
+ },
+ "endereco": "Rua Tarumãs, 120 - Enseada, Ubatuba/SP 11680-000",
+ "whatsapp": "5512997776508",
+ "fonteFotos": "https://th.airbnb.com/rooms/52298164 (curl da versão airbnb.com.br/rooms/52298164; anfitrião 'Estudios 3 Praias', 5 anos hospedando)"
+}

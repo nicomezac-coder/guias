@@ -1,17 +1,6 @@
 {
- "updated": "27/12/2026 19:40",
+ "updated": "28/12/2026 05:40",
  "items": [
-  {
-   "data": "2026-12-27",
-   "hora": "21h",
-   "titulo": "MC JVila",
-   "local": "Varanda Praia (Av. Armando Barros Pereira, 349)",
-   "bairro": "Praia Grande",
-   "tipo": "funk",
-   "preco": "a confirmar",
-   "fonte": "https://tocaonde.com.br/events/323074-mc-jvila-varanda-praia-ubatuba",
-   "status": "confirmado"
-  },
   {
    "data": "2026-12-28",
    "hora": "19h",
@@ -20,7 +9,18 @@
    "bairro": "Centro",
    "tipo": "DJ",
    "preco": "Grátis",
-   "fonte": "https://www.netcampos.com/noticias/2026/12/ubafest-tem-shows-gratuitos-em-ubatuba-ate-janeiro-com-sampa-crew-e-festa-da-virada.html",
+   "fonte": "https://agoravale.com.br/noticias/entretenimento/ubafest-retorna-nesta-sexta-feira-18-com-shows-diarios-e-entrada-gratuita-em-ubatuba",
+   "status": "confirmado"
+  },
+  {
+   "data": "2026-12-28",
+   "hora": "a confirmar",
+   "titulo": "DJ Blakes",
+   "local": "Varanda Praia (Av. Armando Barros Pereira, 349/361)",
+   "bairro": "Praia Grande",
+   "tipo": "DJ",
+   "preco": "a confirmar",
+   "fonte": "https://tocaonde.com.br/events/330130-dj-blakes-varanda-praia-ubatuba",
    "status": "confirmado"
   },
   {
@@ -31,7 +31,7 @@
    "bairro": "Centro",
    "tipo": "festival",
    "preco": "Grátis",
-   "fonte": "https://www.netcampos.com/noticias/2026/12/ubafest-tem-shows-gratuitos-em-ubatuba-ate-janeiro-com-sampa-crew-e-festa-da-virada.html",
+   "fonte": "https://agoravale.com.br/noticias/entretenimento/ubafest-retorna-nesta-sexta-feira-18-com-shows-diarios-e-entrada-gratuita-em-ubatuba",
    "status": "confirmado"
   },
   {
@@ -75,7 +75,7 @@
    "bairro": "Centro",
    "tipo": "pagode",
    "preco": "Grátis",
-   "fonte": "https://www.netcampos.com/noticias/2026/12/ubafest-tem-shows-gratuitos-em-ubatuba-ate-janeiro-com-sampa-crew-e-festa-da-virada.html",
+   "fonte": "https://agoravale.com.br/noticias/entretenimento/ubafest-retorna-nesta-sexta-feira-18-com-shows-diarios-e-entrada-gratuita-em-ubatuba",
    "status": "confirmado"
   },
   {
@@ -108,7 +108,7 @@
    "bairro": "Centro",
    "tipo": "pagode",
    "preco": "Grátis",
-   "fonte": "https://www.cbnvale.com.br/ubafest-tem-shows-gratis-e-gastronomia-variada-em-ubatuba/",
+   "fonte": "https://agoravale.com.br/noticias/entretenimento/ubafest-retorna-nesta-sexta-feira-18-com-shows-diarios-e-entrada-gratuita-em-ubatuba",
    "status": "confirmado"
   },
   {
@@ -163,18 +163,7 @@
    "bairro": "Centro",
    "tipo": "samba",
    "preco": "Grátis",
-   "fonte": "https://www.netcampos.com/noticias/2026/12/ubafest-tem-shows-gratuitos-em-ubatuba-ate-janeiro-com-sampa-crew-e-festa-da-virada.html",
-   "status": "confirmado"
-  },
-  {
-   "data": "2027-01-01",
-   "hora": "a confirmar",
-   "titulo": "Kenan e Kel DJs",
-   "local": "180 Ubatuba (R. Cuaquira, 535)",
-   "bairro": "Centro",
-   "tipo": "DJ",
-   "preco": "a confirmar",
-   "fonte": "https://tocaonde.com.br/events/386513-kenan-e-kel-djs-180-ubatuba-ubatuba",
+   "fonte": "https://agoravale.com.br/noticias/entretenimento/ubafest-retorna-nesta-sexta-feira-18-com-shows-diarios-e-entrada-gratuita-em-ubatuba",
    "status": "confirmado"
   },
   {
@@ -185,7 +174,7 @@
    "bairro": "Centro",
    "tipo": "festival",
    "preco": "Grátis",
-   "fonte": "https://www.netcampos.com/noticias/2026/12/ubafest-tem-shows-gratuitos-em-ubatuba-ate-janeiro-com-sampa-crew-e-festa-da-virada.html",
+   "fonte": "https://agoravale.com.br/noticias/entretenimento/ubafest-retorna-nesta-sexta-feira-18-com-shows-diarios-e-entrada-gratuita-em-ubatuba",
    "status": "confirmado"
   },
   {
@@ -196,7 +185,18 @@
    "bairro": "Centro",
    "tipo": "festival",
    "preco": "Grátis",
-   "fonte": "https://www.netcampos.com/noticias/2026/12/ubafest-tem-shows-gratuitos-em-ubatuba-ate-janeiro-com-sampa-crew-e-festa-da-virada.html",
+   "fonte": "https://agoravale.com.br/noticias/entretenimento/ubafest-retorna-nesta-sexta-feira-18-com-shows-diarios-e-entrada-gratuita-em-ubatuba",
+   "status": "confirmado"
+  },
+  {
+   "data": "2027-01-04",
+   "hora": "19h",
+   "titulo": "Ubafest: Adriano e Juliano",
+   "local": "Praça de Eventos João Terra, Av. Iperoig",
+   "bairro": "Centro",
+   "tipo": "festival",
+   "preco": "Grátis",
+   "fonte": "https://agoravale.com.br/noticias/entretenimento/ubafest-retorna-nesta-sexta-feira-18-com-shows-diarios-e-entrada-gratuita-em-ubatuba",
    "status": "confirmado"
   }
  ]
