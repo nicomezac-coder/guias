@@ -1,0 +1,25 @@
+{
+ "nome": "Kitinetes Descanse em Ubatuba",
+ "regiao": "centro",
+ "near": [
+  "Enseada",
+  "Perequê-Mirim",
+  "Santa Rita"
+ ],
+ "cor": "#2A7FB8",
+ "acento": "#F5C518",
+ "logoBadge": true,
+ "fotos": [
+  "https://cf.bstatic.com/xdata/images/hotel/max1280x900/742039090.jpg?k=9d114ee616f9dfa8286be9142536fec416b1251fcff7d0bd52a32953d81812fb",
+  "https://cf.bstatic.com/xdata/images/hotel/max1280x900/742038953.jpg?k=ebbab9a1119cb7787dc33f1f23c67c9c185d1c16b94c5492a668738fc1128e2e",
+  "https://cf.bstatic.com/xdata/images/hotel/max1280x900/742038030.jpg?k=eaa04a7a0077ac815427549f3dae52f32c76899693c53f7d991e4c55115c6abb"
+ ],
+ "catFotos": {
+  "casa": "https://cf.bstatic.com/xdata/images/hotel/max1280x900/742039090.jpg?k=9d114ee616f9dfa8286be9142536fec416b1251fcff7d0bd52a32953d81812fb"
+ },
+ "endereco": "Rua Chico Alves, 38, Ubatuba/SP, 11686-830",
+ "whatsapp": "5512997384052",
+ "fonteFotos": "https://www.bedandbreakfast.eu/en/a/KjKLM55YytVr/kitinetes-descanse-em-ubatuba",
+ "lat": -23.490132,
+ "lng": -45.086231
+}

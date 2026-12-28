@@ -1,0 +1,28 @@
+{
+ "nome": "Refúgio Romântico à Beira-Mar – Casa das Conchas",
+ "regiao": "norte",
+ "near": [
+  "Ubatumirim",
+  "Estaleiro do Padre",
+  "Puruba",
+  "Almada"
+ ],
+ "cor": "#1C2E4A",
+ "acento": "#E8913A",
+ "logoBadge": true,
+ "fotos": [
+  "https://cf.bstatic.com/xdata/images/hotel/max1280x900/763469703.jpg?k=e2cbfae3c454ad8ec2516c4e6f4e65341ed5a4705a3fc8ba5bf3b024ec1809f5",
+  "https://cf.bstatic.com/xdata/images/hotel/max1280x900/751919265.jpg?k=d00bfc4e6c266dd4b5d9050544228eb91fc885d826b933afa3f26c9f2a419735",
+  "https://cf.bstatic.com/xdata/images/hotel/max1280x900/751919445.jpg?k=fa9aa9736de87d324610d49e6d54eff5dbd135d4d5e0e82a988fd909fdb0acc4",
+  "https://cf.bstatic.com/xdata/images/hotel/max1280x900/751919521.jpg?k=8b9f83d6decd4ad3bf39e8659c293c4ac07be03df5bc3249a2a698b5679b50f4",
+  "https://cf.bstatic.com/xdata/images/hotel/max1280x900/751919378.jpg?k=9ffbcd676e328c8c398c3803fe949372c688099b7dd45456d260fb79fc78dd0e"
+ ],
+ "catFotos": {
+  "casa": "https://cf.bstatic.com/xdata/images/hotel/max1280x900/763469703.jpg?k=e2cbfae3c454ad8ec2516c4e6f4e65341ed5a4705a3fc8ba5bf3b024ec1809f5"
+ },
+ "endereco": "R. Maria José de Jesus, 3000, Ubatumirim, Ubatuba/SP, 11698-214",
+ "whatsapp": "5512983187783",
+ "fonteFotos": "https://www.bedandbreakfast.eu/en/a/BrxZNXd38JA8/refugio-romantico-a-beira-mar-casa-das-conchas",
+ "lat": -23.335456,
+ "lng": -44.893769
+}

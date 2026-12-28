@@ -1,0 +1,26 @@
+{
+ "nome": "Tropical Casa Ubatuba",
+ "regiao": "centro",
+ "near": [
+  "Itaguá",
+  "Centro",
+  "Tenório"
+ ],
+ "cor": "#0F8A8F",
+ "acento": "#C8553D",
+ "logoBadge": true,
+ "fotos": [
+  "https://tropical-casa.allsaopaulohotels.com/data/Images/OriginalPhoto/12895/1289540/1289540638/image-ubatuba-tropical-casa-ubatuba-46.JPEG",
+  "https://tropical-casa.allsaopaulohotels.com/data/Images/OriginalPhoto/12895/1289540/1289540743/image-ubatuba-tropical-casa-ubatuba-48.JPEG",
+  "https://tropical-casa.allsaopaulohotels.com/data/Images/1080x700w/17343/1734393/1734393111/image-ubatuba-tropical-casa-ubatuba-1.JPEG",
+  "https://tropical-casa.allsaopaulohotels.com/data/Images/OriginalPhoto/12895/1289541/1289541163/image-ubatuba-tropical-casa-ubatuba-47.JPEG"
+ ],
+ "catFotos": {
+  "casa": "https://tropical-casa.allsaopaulohotels.com/data/Images/OriginalPhoto/12895/1289540/1289540638/image-ubatuba-tropical-casa-ubatuba-46.JPEG"
+ },
+ "endereco": "Rua Jacareí, 10 - Itaguá, Ubatuba/SP, 11680-000",
+ "whatsapp": "5511963210539",
+ "fonteFotos": "https://tropical-casa.allsaopaulohotels.com/en/",
+ "lat": -23.446641,
+ "lng": -45.068316
+}

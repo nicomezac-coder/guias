@@ -1,0 +1,28 @@
+{
+ "nome": "Rancho Pé na Areia – Ubatumirim Giba Panamá",
+ "regiao": "norte",
+ "near": [
+  "Ubatumirim",
+  "Estaleiro do Padre",
+  "Puruba",
+  "Almada"
+ ],
+ "cor": "#6B4226",
+ "acento": "#2E86C1",
+ "logoBadge": true,
+ "fotos": [
+  "https://cf.bstatic.com/xdata/images/hotel/max1280x900/914497243.jpg?k=bff6bb911f13addb119bfa8adaff711fcb6ba2b5061dded95105b71dfc812c45",
+  "https://cf.bstatic.com/xdata/images/hotel/max1280x900/724333920.jpg?k=ac4492e3e20bbc92eebab5fbe5c1bd516b4faaa1add5c1026998eec9c2cb26d3",
+  "https://cf.bstatic.com/xdata/images/hotel/max1280x900/912031753.jpg?k=f5342a2be7c680528ae85ec160ec56797bb02ec2acb76ada9141f5ff85bae707",
+  "https://cf.bstatic.com/xdata/images/hotel/max1280x900/912031756.jpg?k=120a432b4e227bd31b32ff8f4c0de4eaadd77b382dfa0b58988d205f50fa745a",
+  "https://cf.bstatic.com/xdata/images/hotel/max1280x900/912031750.jpg?k=87c64dfdab4070081fd489420813f716e6acb65620500a0d8e61db955b4e6948"
+ ],
+ "catFotos": {
+  "casa": "https://cf.bstatic.com/xdata/images/hotel/max1280x900/914497243.jpg?k=bff6bb911f13addb119bfa8adaff711fcb6ba2b5061dded95105b71dfc812c45"
+ },
+ "endereco": "Rua Mar Paraíso, Ubatumirim, Ubatuba/SP, 11698-226",
+ "whatsapp": "5511989516183",
+ "fonteFotos": "https://www.bedandbreakfast.eu/en/a/C2vttLC4EzyL/rancho-pe-na-areia-ubatumirim-giba-panama",
+ "lat": -23.335416,
+ "lng": -44.894591
+}

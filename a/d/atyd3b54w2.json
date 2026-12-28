@@ -1,0 +1,24 @@
+{
+ "nome": "Ubatuba's Surf Hotel (Colônia de Férias)",
+ "regiao": "sul",
+ "near": [
+  "Perequê-Mirim",
+  "Enseada",
+  "Saco da Ribeira"
+ ],
+ "cor": "#1F4E8C",
+ "acento": "#F2C230",
+ "logoBadge": true,
+ "fotos": [
+  "https://content.r9cdn.net/rimg/himg/4c/f6/ad/ostrovok-750623-aae030-297941.jpg",
+  "https://content.r9cdn.net/rimg/himg/1e/56/cf/ostrovok-750623-2683a9-313700.jpg",
+  "https://content.r9cdn.net/rimg/himg/05/ba/b2/ostrovok-750623-96a23b-332757.jpg",
+  "https://content.r9cdn.net/rimg/himg/85/cc/6d/ostrovok-750623-49dc55-292367.jpg"
+ ],
+ "catFotos": {
+  "casa": "https://content.r9cdn.net/rimg/himg/4c/f6/ad/ostrovok-750623-aae030-297941.jpg"
+ },
+ "endereco": "Rod. Governador Mário Covas (BR-101), 3002, Perequê-Mirim, Ubatuba/SP",
+ "whatsapp": "5512981383989",
+ "fonteFotos": "https://hotelscombined.com/Hotel/Ubatubas_Surf_Colonia_de_Ferias.htm"
+}

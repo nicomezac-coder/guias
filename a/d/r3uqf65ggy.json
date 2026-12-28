@@ -1,0 +1,25 @@
+{
+ "nome": "Recanto Isla Pousada (Recanto Isla Suítes Temporada)",
+ "regiao": "centro",
+ "near": [
+  "Centro",
+  "Itaguá",
+  "Perequê-Açu"
+ ],
+ "cor": "#C0592B",
+ "acento": "#2BA3C9",
+ "logoBadge": true,
+ "fotos": [
+  "https://recanto-isla.allsaopaulohotels.com/data/Images/OriginalPhoto/11850/1185019/1185019168/image-ubatuba-pousada-recanto-isla-ubatuba-4.JPEG",
+  "https://recanto-isla.allsaopaulohotels.com/data/Images/OriginalPhoto/13389/1338939/1338939593/image-ubatuba-pousada-recanto-isla-ubatuba-19.JPEG",
+  "https://recanto-isla.allsaopaulohotels.com/data/Images/OriginalPhoto/13389/1338936/1338936827/image-ubatuba-pousada-recanto-isla-ubatuba-21.JPEG"
+ ],
+ "catFotos": {
+  "casa": "https://recanto-isla.allsaopaulohotels.com/data/Images/OriginalPhoto/11850/1185019/1185019168/image-ubatuba-pousada-recanto-isla-ubatuba-4.JPEG"
+ },
+ "endereco": "Rua Dálias, 252 - Ubatuba/SP, 11680-000",
+ "whatsapp": "5511987022985",
+ "fonteFotos": "https://recanto-isla.allsaopaulohotels.com/en/",
+ "lat": -23.440699,
+ "lng": -45.089823
+}

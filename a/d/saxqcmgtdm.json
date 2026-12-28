@@ -1,0 +1,26 @@
+{
+ "nome": "Vila Maui",
+ "regiao": "centro",
+ "near": [
+  "Perequê-Açu",
+  "Centro",
+  "Itaguá"
+ ],
+ "cor": "#1E8FC8",
+ "acento": "#1F9E9A",
+ "logoBadge": true,
+ "fotos": [
+  "https://vila-maui.allsaopaulohotels.com/data/Images/OriginalPhoto/15452/1545226/1545226819/image-ubatuba-vila-maui-8.JPEG",
+  "https://vila-maui.allsaopaulohotels.com/data/Images/OriginalPhoto/18445/1844500/1844500295/image-ubatuba-vila-maui-17.JPEG",
+  "https://vila-maui.allsaopaulohotels.com/data/Images/OriginalPhoto/18445/1844500/1844500581/image-ubatuba-vila-maui-21.JPEG",
+  "https://vila-maui.allsaopaulohotels.com/data/Images/OriginalPhoto/18444/1844499/1844499914/image-ubatuba-vila-maui-39.JPEG"
+ ],
+ "catFotos": {
+  "casa": "https://vila-maui.allsaopaulohotels.com/data/Images/OriginalPhoto/15452/1545226/1545226819/image-ubatuba-vila-maui-8.JPEG"
+ },
+ "endereco": "Rua Padre Manoel da Nóbrega, 423 - Perequê-Açu, Ubatuba/SP, 11680-000",
+ "whatsapp": "5511993265151",
+ "fonteFotos": "https://vila-maui.allsaopaulohotels.com/en/",
+ "lat": -23.42444,
+ "lng": -45.066853
+}

@@ -1,0 +1,28 @@
+{
+ "nome": "Vista Inacreditável",
+ "regiao": "norte",
+ "near": [
+  "Almada",
+  "Engenho",
+  "Praia Brava da Almada",
+  "Picinguaba"
+ ],
+ "cor": "#1F6FA8",
+ "acento": "#D93A3A",
+ "logoBadge": true,
+ "fotos": [
+  "https://cf.bstatic.com/xdata/images/hotel/max1280x900/861906832.jpg?k=3d681df2571a8f2ca52baa76d9d56e1f4151ff2ed116637d74b9419e1b822c9e",
+  "https://cf.bstatic.com/xdata/images/hotel/max1280x900/861906831.jpg?k=851cd71cac1d4a15ccb99e230937646efc6695979805ec29e2198b063c885112",
+  "https://cf.bstatic.com/xdata/images/hotel/max1280x900/861906833.jpg?k=c065d79e1259f80e319ced4e96ebed366c88b7626f1e72a42a8d94a432bdbc69",
+  "https://cf.bstatic.com/xdata/images/hotel/max1280x900/861906837.jpg?k=b6c1196ee0803358f906f7a5678611a3b8da3d7a5fbc96f462e5af055ae4aab6",
+  "https://cf.bstatic.com/xdata/images/hotel/max1280x900/861906839.jpg?k=36335aa0431546be0fb550d838d26dd66e44294606c351cad552ea9c440f0653"
+ ],
+ "catFotos": {
+  "casa": "https://cf.bstatic.com/xdata/images/hotel/max1280x900/861906832.jpg?k=3d681df2571a8f2ca52baa76d9d56e1f4151ff2ed116637d74b9419e1b822c9e"
+ },
+ "endereco": "Estrada Praia da Almada, 2500, Almada, Ubatuba/SP, 11698-242",
+ "whatsapp": "5512981220044",
+ "fonteFotos": "https://www.bedandbreakfast.eu/en/a/XTivNVDI9qZK/vista-inacreditavel",
+ "lat": -23.35585,
+ "lng": -44.885471
+}

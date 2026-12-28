@@ -1,0 +1,28 @@
+{
+ "nome": "Casa de Praia (Estaleiro)",
+ "regiao": "norte",
+ "near": [
+  "Estaleiro do Padre",
+  "Ubatumirim",
+  "Almada",
+  "Puruba"
+ ],
+ "cor": "#5A6B78",
+ "acento": "#C8553D",
+ "logoBadge": true,
+ "fotos": [
+  "https://cf.bstatic.com/xdata/images/hotel/max1280x900/507723711.jpg?k=9217e1c17bbde31e4008c379889b41fbb6336bbe639dba55f6090d3d5d288af0",
+  "https://cf.bstatic.com/xdata/images/hotel/max1280x900/498759828.jpg?k=168069a259ed928ffd834860fb1a5016107ed255da231e2360542791b9e0c9d8",
+  "https://cf.bstatic.com/xdata/images/hotel/max1280x900/511975478.jpg?k=2564d7749f0ce09d9ff1cb62748425995b506c0c71cc349f2969be7cb42c6a2b",
+  "https://cf.bstatic.com/xdata/images/hotel/max1280x900/511975710.jpg?k=fa5664407cd2199b122947c6de3d0ce1c939e837564b739c7cb49499a743d1c9",
+  "https://cf.bstatic.com/xdata/images/hotel/max1280x900/498758716.jpg?k=55b404ddd7a1800210b84b7ac7993da06fa4fe0495effb2417fc0743c4bdf4dc"
+ ],
+ "catFotos": {
+  "casa": "https://cf.bstatic.com/xdata/images/hotel/max1280x900/507723711.jpg?k=9217e1c17bbde31e4008c379889b41fbb6336bbe639dba55f6090d3d5d288af0"
+ },
+ "endereco": "Rua Ulisses Silveira Guimarães (rua do Camping do Jerry), Praia do Estaleiro, Ubatuba/SP",
+ "whatsapp": "5512991828225",
+ "fonteFotos": "https://www.bedandbreakfast.eu/en/a/ckVBdvvvxRzH/casa-de-praia",
+ "lat": -23.34622,
+ "lng": -44.880317
+}

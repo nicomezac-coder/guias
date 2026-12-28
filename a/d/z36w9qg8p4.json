@@ -1,0 +1,28 @@
+{
+ "nome": "Pousada Casa Milà",
+ "regiao": "norte",
+ "near": [
+  "Almada",
+  "Praia Brava da Almada",
+  "Engenho",
+  "Picinguaba"
+ ],
+ "cor": "#2F5D3A",
+ "acento": "#E07A2E",
+ "logoBadge": true,
+ "fotos": [
+  "https://cf.bstatic.com/xdata/images/hotel/max1280x900/202640577.jpg?k=6c37aa63277a59109900105d3ca8d546da0a752b84ba30d974a2e73fffc1f729",
+  "https://cf.bstatic.com/xdata/images/hotel/max1280x900/202641423.jpg?k=4441bf3208102014efbbc51d70d43df538b74e74a4cba81bf7449931d0c06893",
+  "https://cf.bstatic.com/xdata/images/hotel/max1280x900/202640637.jpg?k=b327ecf2231d6ce7875a398731b3a2afc3c73c18713cd43310f7d713c5362929",
+  "https://cf.bstatic.com/xdata/images/hotel/max1280x900/202825886.jpg?k=5178c0187621813f5e4137dda81b441edc121f029d64a6ec0525c03f90473185",
+  "https://cf.bstatic.com/xdata/images/hotel/max1280x900/202826064.jpg?k=5227d85c63cde9eb50a199916ccb380ad33b52ea882ed2002e658c57f170399a"
+ ],
+ "catFotos": {
+  "casa": "https://cf.bstatic.com/xdata/images/hotel/max1280x900/202640577.jpg?k=6c37aa63277a59109900105d3ca8d546da0a752b84ba30d974a2e73fffc1f729"
+ },
+ "endereco": "Estrada da Praia Brava da Almada, 170, Almada, Ubatuba/SP",
+ "whatsapp": "5512997003172",
+ "fonteFotos": "https://www.bedandbreakfast.eu/en/a/lOsBBpKHVTCS/pousada-casa-mila",
+ "lat": -23.358,
+ "lng": -44.88
+}

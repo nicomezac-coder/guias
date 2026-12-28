@@ -1,0 +1,27 @@
+{
+ "nome": "Cantinho da Bisa (Quartos em Ubatuba)",
+ "regiao": "sul",
+ "near": [
+  "Perequê-Mirim",
+  "Enseada",
+  "Saco da Ribeira"
+ ],
+ "cor": "#7A4A2B",
+ "acento": "#C8653A",
+ "logoBadge": true,
+ "fotos": [
+  "https://cf.bstatic.com/xdata/images/hotel/max1280x900/802570180.jpg?k=259941b5aa6bfc3f08bc77cfaee97b5762c1106119ced5ae1c587ef3acf963c4",
+  "https://cf.bstatic.com/xdata/images/hotel/max1280x900/802570292.jpg?k=913b12035d5358550b8874b5f007f92578887a12ec17d8569fd7dbfc9e4f436d",
+  "https://cf.bstatic.com/xdata/images/hotel/max1280x900/802569972.jpg?k=33e9c09193ee9bc174f4df0a217cffdd08e26c24feb918c44b28559f1eea746d",
+  "https://cf.bstatic.com/xdata/images/hotel/max1280x900/802568931.jpg?k=ca736e26c0c7f26e7c6a1334ee200c3f941d1505b707600c0a76c35193654a31",
+  "https://cf.bstatic.com/xdata/images/hotel/max1280x900/802570169.jpg?k=02e533086af546e7288da688f4ec4922da753ef395571c4473d10c012d61336b"
+ ],
+ "catFotos": {
+  "casa": "https://cf.bstatic.com/xdata/images/hotel/max1280x900/802570180.jpg?k=259941b5aa6bfc3f08bc77cfaee97b5762c1106119ced5ae1c587ef3acf963c4"
+ },
+ "endereco": "Estrada do Palhal, 380, Perequê-Mirim, Ubatuba/SP, 11686-403",
+ "whatsapp": "5521996446888",
+ "fonteFotos": "https://www.bedandbreakfast.eu/en/a/p106PQ9q3Q38/quartos-em-ubatuba-cantinho-da-bisa",
+ "lat": -23.482514,
+ "lng": -45.107965
+}
