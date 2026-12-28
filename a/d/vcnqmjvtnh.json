@@ -1,0 +1,25 @@
+{
+ "nome": "Tons de Mar Apart Hotel",
+ "regiao": "centro",
+ "near": [
+  "Domingas Dias",
+  "Sununga",
+  "Saco da Ribeira"
+ ],
+ "fotos": [
+  "https://cf.bstatic.com/xdata/images/hotel/max1280x900/562373382.jpg?k=cc0a26f45f62080b189a2e6b83b2f282cc659d5ebba293c2df8e7610971f50ee",
+  "https://cf.bstatic.com/xdata/images/hotel/max1280x900/912662070.jpg?k=ca9154b3cf96d09f484bef8b5762376d094691fae5e9b07307ce51b001d245c7",
+  "https://cf.bstatic.com/xdata/images/hotel/max1280x900/912662089.jpg?k=163497f65876a41fcf352a56a8e1fd468098e0d9f8319bbad5178d6b70796f60",
+  "https://cf.bstatic.com/xdata/images/hotel/max1280x900/912662074.jpg?k=012df099ee982ad0eeb183825abed911c47b5687a0fd6ddb2d8c62fc81e573cd",
+  "https://cf.bstatic.com/xdata/images/hotel/max1280x900/912662088.jpg?k=ac520960a28e4fe8be8d48b00eb3b6883140cef2e849a0ab311e66f1745f3b86"
+ ],
+ "catFotos": {
+  "casa": "https://cf.bstatic.com/xdata/images/hotel/max1280x900/562373382.jpg?k=cc0a26f45f62080b189a2e6b83b2f282cc659d5ebba293c2df8e7610971f50ee"
+ },
+ "lat": -23.505222,
+ "lng": -45.131245,
+ "googleNota": "Booking/bedandbreakfast.eu 9,1 com 527",
+ "endereco": "Rua Benedito Ernesto, 153A, Praia do Lázaro, Ubatuba/SP",
+ "whatsapp": "5512997385326",
+ "fonteFotos": "https://www.bedandbreakfast.eu/en/a/BbtrVnjplAeU/tons-de-mar-apart-hotel"
+}

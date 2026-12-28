@@ -1,0 +1,25 @@
+{
+ "nome": "DaLua Suítes",
+ "regiao": "centro",
+ "near": [
+  "Centro",
+  "Itaguá",
+  "Barra Seca"
+ ],
+ "fotos": [
+  "https://cf.bstatic.com/xdata/images/hotel/max1280x900/721440088.jpg?k=b5ed83ef7f13ed8b58be4409b843fdf2cfa1b5515e7a15bc4821a70eaee3b365",
+  "https://cf.bstatic.com/xdata/images/hotel/max1280x900/721440211.jpg?k=7bc14f74524650e0f0931480cfdba2d1a418e554678667fed9feafae1e39e888",
+  "https://cf.bstatic.com/xdata/images/hotel/max1280x900/721440146.jpg?k=764d1703fe47da7cab262b43fe43be843179db79a49e39f80bfc3d018dddc85b",
+  "https://cf.bstatic.com/xdata/images/hotel/max1280x900/721440177.jpg?k=e171af1b879b4f1bcbb443e21b975a6556c2d7cfd6b2cf2211839030bea35bc3",
+  "https://cf.bstatic.com/xdata/images/hotel/max1280x900/721440256.jpg?k=17a98174521690b65490499872717f75b5a5465f32e055053890ef570a9dfecb"
+ ],
+ "catFotos": {
+  "casa": "https://cf.bstatic.com/xdata/images/hotel/max1280x900/721440088.jpg?k=b5ed83ef7f13ed8b58be4409b843fdf2cfa1b5515e7a15bc4821a70eaee3b365"
+ },
+ "lat": -23.416049,
+ "lng": -45.064787,
+ "googleNota": "Booking/bedandbreakfast.eu 9,1 com 234",
+ "endereco": "Rua Padre Manoel da Nóbrega, 1547, Perequê-Açu, Ubatuba/SP",
+ "whatsapp": "5512983166708",
+ "fonteFotos": "https://www.bedandbreakfast.eu/en/a/7SPh6ncAOpnq/dalua-suites"
+}

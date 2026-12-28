@@ -1,0 +1,25 @@
+{
+ "nome": "Reserva Mundi Suítes",
+ "regiao": "sul",
+ "near": [
+  "Maranduba",
+  "Sapê",
+  "Lagoinha"
+ ],
+ "fotos": [
+  "https://q-xx.bstatic.com/xdata/images/hotel/max1280x900/804999966.jpg?k=de5d8e5eb3e82d6f701ed77adff30574ca9b24146ab46cf3c3f8fba43a21a450&o=",
+  "https://q-xx.bstatic.com/xdata/images/hotel/max1280x900/655106519.jpg?k=9adb56ec6342d919fd67c834dca44f48c17a34660973726dd7304dd16ba5fe8b&o=",
+  "https://q-xx.bstatic.com/xdata/images/hotel/max1280x900/677957892.jpg?k=af28c2d08af580566218881f5657083af27101e729dc3e888aef5f1c61b3139f&o=",
+  "https://q-xx.bstatic.com/xdata/images/hotel/max1280x900/804983848.jpg?k=bedd29210560af075fc88aa7fcd1a0929ca0857b408b01f69e4715c373b4da18&o=",
+  "https://q-xx.bstatic.com/xdata/images/hotel/max1280x900/683113213.jpg?k=3b43e3d00824f82f19090d19f8586b355e500c3a6ef65984380fab21d5536d0b&o="
+ ],
+ "catFotos": {
+  "casa": "https://q-xx.bstatic.com/xdata/images/hotel/max1280x900/804999966.jpg?k=de5d8e5eb3e82d6f701ed77adff30574ca9b24146ab46cf3c3f8fba43a21a450&o="
+ },
+ "lat": -23.535081,
+ "lng": -45.242366,
+ "googleNota": "bedandbreakfast.eu/Booking 8,3 com 8 avaliações",
+ "endereco": "Rua Maritaca, Maranduba, Ubatuba/SP, 11680-000 (sem número na fonte)",
+ "whatsapp": "5511947509790",
+ "fonteFotos": "https://www.bedandbreakfast.eu/en/a/XibDft5mn8Ic/reserva-mundi-suites"
+}

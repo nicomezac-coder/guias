@@ -1,0 +1,25 @@
+{
+ "nome": "Vila Lorenzi & Apartamentos",
+ "regiao": "centro",
+ "near": [
+  "Centro",
+  "Itaguá",
+  "Barra Seca"
+ ],
+ "fotos": [
+  "https://cf.bstatic.com/xdata/images/hotel/max1280x900/322073633.jpg?k=df249e90c81fd986a15d22f09b724811523692f9c315465d940cfbc149ee7cb1",
+  "https://cf.bstatic.com/xdata/images/hotel/max1280x900/322074377.jpg?k=4b50ceaad35dd9ddeebe2524a1c2d9eacf700f71a7e158b70300c331c88d6f60",
+  "https://cf.bstatic.com/xdata/images/hotel/max1280x900/591102010.jpg?k=febe04bd008f855b2a5c21c1adceef5cac85258c8c782fb7362b1872a54a54a2",
+  "https://cf.bstatic.com/xdata/images/hotel/max1280x900/591101873.jpg?k=81d11798aae6a8668591108df6f5278e25e34b1f188e40151aca46d7e00c9c44",
+  "https://cf.bstatic.com/xdata/images/hotel/max1280x900/591101876.jpg?k=1a8e69fc614a508c8a956d8d0723887b6545708d3a2bc460ffbffcc10e9219eb"
+ ],
+ "catFotos": {
+  "casa": "https://cf.bstatic.com/xdata/images/hotel/max1280x900/322073633.jpg?k=df249e90c81fd986a15d22f09b724811523692f9c315465d940cfbc149ee7cb1"
+ },
+ "lat": -23.42036,
+ "lng": -45.063045,
+ "googleNota": "Booking/bedandbreakfast.eu 9,3 com 296",
+ "endereco": "Rua Perequê-Açu, 73, Perequê-Açu, Ubatuba/SP",
+ "whatsapp": "5512997925445",
+ "fonteFotos": "https://www.bedandbreakfast.eu/en/a/cJ60QKvsDuJI/vila-lorenzi-apartamentos"
+}

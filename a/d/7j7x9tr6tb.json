@@ -1,0 +1,26 @@
+{
+ "nome": "Suíte Sidi & Val (Soul Almada)",
+ "regiao": "norte",
+ "near": [
+  "Almada",
+  "Engenho",
+  "Fazenda",
+  "Ubatumirim"
+ ],
+ "fotos": [
+  "https://cf.bstatic.com/xdata/images/hotel/max1280x900/457635733.jpg?k=da24fc91e06fbe5b18d2faf2799bc47ff4963c19a4b1bf555e15728555b629eb",
+  "https://cf.bstatic.com/xdata/images/hotel/max1280x900/646992560.jpg?k=42d3b1fca6d915f6ed4baa4c4ebda7d92674f267d3ebc8c459004e245c798953",
+  "https://cf.bstatic.com/xdata/images/hotel/max1280x900/646992620.jpg?k=16a7fdc28026c130695c0bf6ff33420bc9506f61b6faf148e122c273eaed4161",
+  "https://cf.bstatic.com/xdata/images/hotel/max1280x900/646992469.jpg?k=74676d67cf3ac75bbc3376937d64a38ebba48745121fadf7f61a0df8c7be8725",
+  "https://cf.bstatic.com/xdata/images/hotel/max1280x900/455824533.jpg?k=3e48c2eedae3fcf711343b2902c0436021070da9ea4bf2f23c6038196204367c"
+ ],
+ "catFotos": {
+  "casa": "https://cf.bstatic.com/xdata/images/hotel/max1280x900/457635733.jpg?k=da24fc91e06fbe5b18d2faf2799bc47ff4963c19a4b1bf555e15728555b629eb"
+ },
+ "lat": -23.358152,
+ "lng": -44.880745,
+ "googleNota": "Booking/bedandbreakfast.eu 9,8 com 26 avaliações",
+ "endereco": "Estrada Praia Brava da Almada, 586, Almada, Ubatuba/SP",
+ "whatsapp": "5524992764280",
+ "fonteFotos": "https://www.bedandbreakfast.eu/en/a/VNsvk7MKoKJP/suite-em-casa-particular-sidi-val-soul-almada-praia-da-almada-ubatuba"
+}

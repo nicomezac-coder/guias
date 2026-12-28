@@ -1,0 +1,25 @@
+{
+ "nome": "Encantos do Lázaro",
+ "regiao": "centro",
+ "near": [
+  "Domingas Dias",
+  "Sununga",
+  "Saco da Ribeira"
+ ],
+ "fotos": [
+  "https://cf.bstatic.com/xdata/images/hotel/max1280x900/499009400.jpg?k=e3770b8f37591e3da6782bacef29680a2cc34feac0c32290ac8e78f26ede9872",
+  "https://cf.bstatic.com/xdata/images/hotel/max1280x900/499009112.jpg?k=568325fdecc3c49e3d19cedfc079cdf1b36e8e1d807633f083742fa01030e982",
+  "https://cf.bstatic.com/xdata/images/hotel/max1280x900/499009121.jpg?k=909b485d652ecc09500bee3aef36398b2dc535da665a8f7b677e8e7b5b7d65a1",
+  "https://cf.bstatic.com/xdata/images/hotel/max1280x900/356246777.jpg?k=fbbafffdc5b25e9bdddd13a5569f1dd4f9ec0f995ce6e1e01e3a5b4f2c124fcd",
+  "https://cf.bstatic.com/xdata/images/hotel/max1280x900/356246772.jpg?k=1dfbbbc9046e1600c0c3c3a823cde75b166fa9c8b5f78397edf241270d2474b4"
+ ],
+ "catFotos": {
+  "casa": "https://cf.bstatic.com/xdata/images/hotel/max1280x900/499009400.jpg?k=e3770b8f37591e3da6782bacef29680a2cc34feac0c32290ac8e78f26ede9872"
+ },
+ "lat": -23.504878,
+ "lng": -45.133037,
+ "googleNota": "Booking/bedandbreakfast.eu 8,8 com 463",
+ "endereco": "Avenida Nove de Julho, 191, Lázaro, Ubatuba/SP",
+ "whatsapp": "5511947447571",
+ "fonteFotos": "https://www.bedandbreakfast.eu/en/a/aX98FNPdLwV9/encantos-do-lazaro"
+}

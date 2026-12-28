@@ -1,0 +1,25 @@
+{
+ "nome": "Casa em Ubatuba (Praia Dura)",
+ "regiao": "sul",
+ "near": [
+  "Fortaleza",
+  "Perequê-Mirim",
+  "Lagoinha"
+ ],
+ "fotos": [
+  "https://q-xx.bstatic.com/xdata/images/hotel/max1280x900/609972588.jpg?k=f6500587b602415aac229f419f487540529edd75b4bd4d002d433d1e248aef4d&o=",
+  "https://q-xx.bstatic.com/xdata/images/hotel/max1280x900/939183664.jpg?k=f3a946238e412b3807680312e42e9e81475f784106e2ab899b7b0cf18eab8639&o=",
+  "https://q-xx.bstatic.com/xdata/images/hotel/max1280x900/939183710.jpg?k=96d8b84d95d42196d69a9b60ac754965c91c7d698f705e021f41c18ddd6feb3a&o=",
+  "https://q-xx.bstatic.com/xdata/images/hotel/max1280x900/609972517.jpg?k=d8b8abe0edc80396630c7fd078a1c3429672930e2d34a9b2dd63b8e01c82d9a9&o=",
+  "https://q-xx.bstatic.com/xdata/images/hotel/max1280x900/609972598.jpg?k=bb5a7191dc395ae078182e7d9c40206e72139b7b395af15d79cf3871a12fdb01&o="
+ ],
+ "catFotos": {
+  "casa": "https://q-xx.bstatic.com/xdata/images/hotel/max1280x900/609972588.jpg?k=f6500587b602415aac229f419f487540529edd75b4bd4d002d433d1e248aef4d&o="
+ },
+ "lat": -23.490148,
+ "lng": -45.15634,
+ "googleNota": "bedandbreakfast.eu/Booking 9,5 com 4 avaliações",
+ "endereco": "Rua das Oliveiras, 132, Ubatuba/SP, 11685-004 (região da Praia Dura, 14 min a pé)",
+ "whatsapp": "5512996322626",
+ "fonteFotos": "https://www.bedandbreakfast.eu/en/a/4PnIUOmd4DYP/casa-em-ubatuba"
+}

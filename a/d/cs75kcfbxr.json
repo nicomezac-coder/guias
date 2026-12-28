@@ -1,0 +1,25 @@
+{
+ "nome": "Vila Betânia",
+ "regiao": "norte",
+ "near": [
+  "Ubatumirim",
+  "Almada",
+  "Puruba"
+ ],
+ "fotos": [
+  "https://cf.bstatic.com/xdata/images/hotel/max1280x900/198588213.jpg?k=f7d20003c4f44709adb218a25c0d69f9c1b8090a2ff86c8a3b5fd970a6953895",
+  "https://cf.bstatic.com/xdata/images/hotel/max1280x900/198588222.jpg?k=91ad17d0080656ee6b0a4335ea31ac6e3002ee4ec993f4fe2a9abd77c90af212",
+  "https://cf.bstatic.com/xdata/images/hotel/max1280x900/210670422.jpg?k=bf304a24cc6a1c22aba6675000f96932ccb6c9963ac4235d9e7dbfd44fa9ef66",
+  "https://cf.bstatic.com/xdata/images/hotel/max1280x900/210670303.jpg?k=52421f1aaf665505538bd1cb20cdef21a25e8105d67a0e86dc0ebe674ec8cad7",
+  "https://cf.bstatic.com/xdata/images/hotel/max1280x900/210670442.jpg?k=94aee5bb8739e05e6ccba51ef2638c4cb9c19134430bdc2e75d76e661281386a"
+ ],
+ "catFotos": {
+  "casa": "https://cf.bstatic.com/xdata/images/hotel/max1280x900/198588213.jpg?k=f7d20003c4f44709adb218a25c0d69f9c1b8090a2ff86c8a3b5fd970a6953895"
+ },
+ "lat": -23.332839,
+ "lng": -44.881375,
+ "googleNota": "Booking/bedandbreakfast.eu 9,2 com 17 avaliações",
+ "endereco": "BR-101, km 15, Praia do Estaleiro, Ubatuba/SP",
+ "whatsapp": "5512997128209",
+ "fonteFotos": "https://www.bedandbreakfast.eu/en/a/mXrnVV6OWuSR/vila-betania"
+}

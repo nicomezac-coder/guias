@@ -1,0 +1,25 @@
+{
+ "nome": "Vila Santa Bárbara Chalés Container",
+ "regiao": "sul",
+ "near": [
+  "Sapê",
+  "Maranduba",
+  "Praia Grande do Bonete"
+ ],
+ "fotos": [
+  "https://q-xx.bstatic.com/xdata/images/hotel/max1280x900/939571204.jpg?k=2dd9ff5f9d941dbceb00032213343bae992726c60fd4e38bad422686c351ff4e&o=",
+  "https://q-xx.bstatic.com/xdata/images/hotel/max1280x900/339073358.jpg?k=25a3387ff233935e929e656734c639694e0c90308f9f8d07afbe75cfa70e32f4&o=",
+  "https://q-xx.bstatic.com/xdata/images/hotel/max1280x900/339072592.jpg?k=4dca03f064925168c19717d96f1673b8bd44adaa44ce4a232ef8110786ac5382&o=",
+  "https://q-xx.bstatic.com/xdata/images/hotel/max1280x900/339066280.jpg?k=2d4a1240dff5352c3c6172e50f33996ca04498e166fc885ce5641fa8ebf33d61&o=",
+  "https://q-xx.bstatic.com/xdata/images/hotel/max1280x900/339066319.jpg?k=2cb41a80b51ae2b9f0749a60915f5a379201626e5c0ffcbed8271cb6ed8abacb&o="
+ ],
+ "catFotos": {
+  "casa": "https://q-xx.bstatic.com/xdata/images/hotel/max1280x900/939571204.jpg?k=2dd9ff5f9d941dbceb00032213343bae992726c60fd4e38bad422686c351ff4e&o="
+ },
+ "lat": -23.512186,
+ "lng": -45.197417,
+ "googleNota": "bedandbreakfast.eu/Booking 9,1 com 35 avaliações",
+ "endereco": "Rua Minas Gerais, 206, Lagoinha, Ubatuba/SP, 11680-000",
+ "whatsapp": "5511982492552",
+ "fonteFotos": "https://www.bedandbreakfast.eu/en/a/hCf9dtBUOZMT/chale-casal-perto-praia-lagoinha-wi-fi-e-ar-condicionado-vila-santa-barbara"
+}

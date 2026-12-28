@@ -1,0 +1,25 @@
+{
+ "nome": "Loft Moderno Praia Grande",
+ "regiao": "centro",
+ "near": [
+  "Centro",
+  "Itaguá",
+  "Tenório"
+ ],
+ "fotos": [
+  "https://cf.bstatic.com/xdata/images/hotel/max1280x900/567738843.jpg?k=63d626e6b65879dac435436d2894dd1d7dcb7d779c576147d42f87a66817c669",
+  "https://cf.bstatic.com/xdata/images/hotel/max1280x900/582356624.jpg?k=f1d7307e687e6f0eed37998ae0ffcdf77ea38b165fa8e80a1a134f9b3e8fbc3a",
+  "https://cf.bstatic.com/xdata/images/hotel/max1280x900/567726973.jpg?k=547f7d612dd7903e3927cdbb427dfffb609827b32a08ed63424823a9662781c4",
+  "https://cf.bstatic.com/xdata/images/hotel/max1280x900/678240964.jpg?k=789a534182df36cf2399a1c0cfa02918f10444b892408bf28940e677235f0276",
+  "https://cf.bstatic.com/xdata/images/hotel/max1280x900/678241288.jpg?k=94d054d3f9277688c7494625539f7a61a038b8c2c2bc54a8d88d2bf0d620d7a2"
+ ],
+ "catFotos": {
+  "casa": "https://cf.bstatic.com/xdata/images/hotel/max1280x900/567738843.jpg?k=63d626e6b65879dac435436d2894dd1d7dcb7d779c576147d42f87a66817c669"
+ },
+ "lat": -23.464789,
+ "lng": -45.065658,
+ "googleNota": "Booking/bedandbreakfast.eu 9,8 com 276",
+ "endereco": "Rua Newton Prado de Oliveira, 336, Praia Grande, Ubatuba/SP",
+ "whatsapp": "5519996263333",
+ "fonteFotos": "https://www.bedandbreakfast.eu/en/a/jKMFeM38mJ7U/loft-moderno-proximo-a-praia-grande-e-centro-turistico"
+}

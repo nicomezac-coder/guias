@@ -1,0 +1,25 @@
+{
+ "nome": "Suíte Shambhala",
+ "regiao": "norte",
+ "near": [
+  "Picinguaba",
+  "Cambury (Camburizinho)",
+  "Paraty-Mirim/Trindade"
+ ],
+ "fotos": [
+  "https://cf.bstatic.com/xdata/images/hotel/max1280x900/759704457.jpg?k=5fd076f15ef564414a20e053d47081acc44cb40207129eb911df3776572f5add",
+  "https://cf.bstatic.com/xdata/images/hotel/max1280x900/462296893.jpg?k=9044cc87942c57a140abd4584563b50291f65440a76ed34bcbc4b1993dcec2b1",
+  "https://cf.bstatic.com/xdata/images/hotel/max1280x900/462296879.jpg?k=420d2458176167b9c5f8860cd89909a2bea674146668aee0e1de6b4d2fb929d5",
+  "https://cf.bstatic.com/xdata/images/hotel/max1280x900/469527679.jpg?k=c0d78b894ccb7d3ea5fd2d61a5acc4d66c78f73fced2129bd4c63cb894c89fb7",
+  "https://cf.bstatic.com/xdata/images/hotel/max1280x900/759704463.jpg?k=1c140a12ad237ba7b02ea641eba7b620e1dade16825d4e99452e857cfeeb1531"
+ ],
+ "catFotos": {
+  "casa": "https://cf.bstatic.com/xdata/images/hotel/max1280x900/759704457.jpg?k=5fd076f15ef564414a20e053d47081acc44cb40207129eb911df3776572f5add"
+ },
+ "lat": -23.370517,
+ "lng": -44.784215,
+ "googleNota": "Booking/bedandbreakfast.eu 9,7 com 39 avaliações",
+ "endereco": "Estrada do Camburi, Praia do Camburi, Ubatuba/SP",
+ "whatsapp": "5512997102306",
+ "fonteFotos": "https://www.bedandbreakfast.eu/en/a/S6iMlGKuScj4/suite-shambhala-ideal-para-casal-beira-mar-entre-paraty-e-ubatuba"
+}

@@ -1,0 +1,25 @@
+{
+ "nome": "Chalé Lagoinha",
+ "regiao": "sul",
+ "near": [
+  "Sapê",
+  "Maranduba",
+  "Bonete"
+ ],
+ "fotos": [
+  "https://q-xx.bstatic.com/xdata/images/hotel/max1280x900/808544868.jpg?k=37cc27ec1d0c5b1b6eb02c5c6c0eebb10e581ffb5dbe2208d6ee61f6680528d2&o=",
+  "https://q-xx.bstatic.com/xdata/images/hotel/max1280x900/808544866.jpg?k=d317eb7e9728ec7ed6e7f6da6a86e07c85e9e8bae6853d991635b6162ae4fbcd&o=",
+  "https://q-xx.bstatic.com/xdata/images/hotel/max1280x900/806281275.jpg?k=1c7afcaf75f7c02d776a383c300334e977f7c9c9f378d483304ecf80689edb0b&o=",
+  "https://q-xx.bstatic.com/xdata/images/hotel/max1280x900/808544871.jpg?k=0b46dbf63e6bd4fd4f08b5e99e9169379c33f24f2359715879bafc5832acd5d9&o=",
+  "https://q-xx.bstatic.com/xdata/images/hotel/max1280x900/808544865.jpg?k=b04a62af9c78440bda47c53f910f034edce04a13c9bcc04e5eb34684c700edd9&o="
+ ],
+ "catFotos": {
+  "casa": "https://q-xx.bstatic.com/xdata/images/hotel/max1280x900/808544868.jpg?k=37cc27ec1d0c5b1b6eb02c5c6c0eebb10e581ffb5dbe2208d6ee61f6680528d2&o="
+ },
+ "lat": -23.514305,
+ "lng": -45.196944,
+ "googleNota": "bedandbreakfast.eu/Booking 9,5 com 2 avaliações",
+ "endereco": "Rua Ceará, 236, Lagoinha, Ubatuba/SP, 11682-488",
+ "whatsapp": "5512997505584",
+ "fonteFotos": "https://www.bedandbreakfast.eu/en/a/ns3vgaRbifen/chale-lagoinha"
+}

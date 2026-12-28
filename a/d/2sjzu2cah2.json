@@ -1,0 +1,25 @@
+{
+ "nome": "Casa do Bananal (Estaleiro)",
+ "regiao": "norte",
+ "near": [
+  "Ubatumirim",
+  "Almada",
+  "Puruba"
+ ],
+ "fotos": [
+  "https://cf.bstatic.com/xdata/images/hotel/max1280x900/643879820.jpg?k=17d7402f444525fb0e176c835ee14ce2e890e001626414d081ed15253bda6fff",
+  "https://cf.bstatic.com/xdata/images/hotel/max1280x900/643879803.jpg?k=eb18a2f318e409bef318b58e82f8170532deeb01dcdbd0624220102046e91558",
+  "https://cf.bstatic.com/xdata/images/hotel/max1280x900/643879827.jpg?k=8e9352122edceaba77c0588ba2df17d76eef1cc7233ca90bd0c14ab3c569b789",
+  "https://cf.bstatic.com/xdata/images/hotel/max1280x900/643879825.jpg?k=a61c6d2f4312f3f7335fdad1a30369c5db148f4b9c8fb2382da58d5ef31a5a8a",
+  "https://cf.bstatic.com/xdata/images/hotel/max1280x900/770298508.jpg?k=5fa462ab1fe06323d95cd977bac1d5e2c878fad8ba8e163b1a96083a7c864a42"
+ ],
+ "catFotos": {
+  "casa": "https://cf.bstatic.com/xdata/images/hotel/max1280x900/643879820.jpg?k=17d7402f444525fb0e176c835ee14ce2e890e001626414d081ed15253bda6fff"
+ },
+ "lat": -23.340016,
+ "lng": -44.885967,
+ "googleNota": "Booking/bedandbreakfast.eu 8,4 com 61 avaliações",
+ "endereco": "Rua Ulisses Silveira Guimarães, 890, Praia do Estaleiro, Ubatuba/SP",
+ "whatsapp": "5512996686379",
+ "fonteFotos": "https://www.bedandbreakfast.eu/en/a/ATSVyaAuhAA4/casa-do-bananal-praia-estaleiro-ubatumirim-ubatubasp"
+}

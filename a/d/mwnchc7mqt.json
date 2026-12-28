@@ -1,0 +1,25 @@
+{
+ "nome": "Chalés Monções",
+ "regiao": "sul",
+ "near": [
+  "Enseada",
+  "Santa Rita",
+  "Praia Dura"
+ ],
+ "fotos": [
+  "https://q-xx.bstatic.com/xdata/images/hotel/max1280x900/638003439.jpg?k=ea217258c68224bcdf8d0d274d031d8e10bfce463dc2326a6dadece8067d6239&o=",
+  "https://q-xx.bstatic.com/xdata/images/hotel/max1280x900/88432302.jpg?k=310986f680d028e66ed09b80e6068e1b5769bc6293ae555b6108f4f0c8d18825&o=",
+  "https://q-xx.bstatic.com/xdata/images/hotel/max1280x900/638003441.jpg?k=0c788c7d758c6140f4b55eddc395e6da0f480bcad73e70e8ed1c1470fe328bd6&o=",
+  "https://q-xx.bstatic.com/xdata/images/hotel/max1280x900/637994852.jpg?k=b508069f7d53ac3c650eccfc6a8243320f8b9558fe2faefb9ab01aaf822a83b5&o=",
+  "https://q-xx.bstatic.com/xdata/images/hotel/max1280x900/637994891.jpg?k=7427c7816d9e161fd37abda3832faf3e9affdb29fbebddc13522b6d09f6afaaa&o="
+ ],
+ "catFotos": {
+  "casa": "https://q-xx.bstatic.com/xdata/images/hotel/max1280x900/638003439.jpg?k=ea217258c68224bcdf8d0d274d031d8e10bfce463dc2326a6dadece8067d6239&o="
+ },
+ "lat": -23.48778,
+ "lng": -45.099779,
+ "googleNota": "bedandbreakfast.eu/Booking 9,1 com 115 avaliações",
+ "endereco": "Rua Jacatirão I, 70, Perequê-Mirim, Ubatuba/SP, 11680-000",
+ "whatsapp": "5511976373743",
+ "fonteFotos": "https://www.bedandbreakfast.eu/en/a/A1LhZMvB8gMN/chales-moncoes"
+}

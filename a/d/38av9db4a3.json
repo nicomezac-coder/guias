@@ -1,0 +1,25 @@
+{
+ "nome": "Casa Natureza, Mar e Floresta (Almada)",
+ "regiao": "norte",
+ "near": [
+  "Almada",
+  "Engenho",
+  "Fazenda"
+ ],
+ "fotos": [
+  "https://cf.bstatic.com/xdata/images/hotel/max1280x900/411622551.jpg?k=c5d7c0e99fa3ae7a1978c943d4bf7f75f913ea39b5ebbfc49f5e0f5c7e316369",
+  "https://cf.bstatic.com/xdata/images/hotel/max1280x900/411622534.jpg?k=56473c1bcec978c18c7be7455c81a3065c9241c2dfcf4168b29457be114d5225",
+  "https://cf.bstatic.com/xdata/images/hotel/max1280x900/411622538.jpg?k=e525d7dc4900efb90f9dc16e2042247702ec639de652d528300033632619ad51",
+  "https://cf.bstatic.com/xdata/images/hotel/max1280x900/232314316.jpg?k=5ef690eee460e07c69bea1b7a2910021dc8d64643b1bb19ee898971ff1be4265",
+  "https://cf.bstatic.com/xdata/images/hotel/max1280x900/232314255.jpg?k=677720dca7f45ab975ff36a6a3b8abbb0b2dca20826078fac6ccb4d8369657ce"
+ ],
+ "catFotos": {
+  "casa": "https://cf.bstatic.com/xdata/images/hotel/max1280x900/411622551.jpg?k=c5d7c0e99fa3ae7a1978c943d4bf7f75f913ea39b5ebbfc49f5e0f5c7e316369"
+ },
+ "lat": -23.363936,
+ "lng": -44.886531,
+ "googleNota": "Booking/bedandbreakfast.eu 9,0 com 42 avaliações",
+ "endereco": "Estrada do Engenho, 253, Praia da Almada, Ubatuba/SP (endereço no anúncio: 'MRO Engenho 253')",
+ "whatsapp": "5512996066058",
+ "fonteFotos": "https://www.bedandbreakfast.eu/en/a/qMgPv52dt4ug/casa-natureza-mar-floresta-e-tranquilidade"
+}
