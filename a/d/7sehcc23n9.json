@@ -1,0 +1,26 @@
+{
+ "nome": "Deck Picinguaba Pousada",
+ "regiao": "norte",
+ "near": [
+  "Picinguaba",
+  "Cambury",
+  "Praia da Fazenda"
+ ],
+ "cor": "#7A5230",
+ "acento": "#2E7D8C",
+ "fotos": [
+  "https://cf.bstatic.com/xdata/images/hotel/max1280x900/807785844.jpg?k=9a8be3a91278deb26eb8cfa7e7a298f7c1638327f53a44a29556ce7a4bee1c30",
+  "https://cf.bstatic.com/xdata/images/hotel/max1280x900/807785876.jpg?k=a7e0a5b19fc5ab21321386ba757b39d7b1655ed28bb3b47584bfa05aebeec991",
+  "https://cf.bstatic.com/xdata/images/hotel/max1280x900/809048404.jpg?k=ce75d89708ef206b5eb90c1be35f139ef7905f66cfd504863b28415e045c4065",
+  "https://cf.bstatic.com/xdata/images/hotel/max1280x900/811041215.jpg?k=ec4bfc2c43825b8c4870a67035f27047dc84f12e2594bdf7f63cb6acd9db4c44",
+  "https://cf.bstatic.com/xdata/images/hotel/max1280x900/811041530.jpg?k=ebf0f965c88ba2b8e33b5c4bdcc9ef8c07a9bb6f2f2c7ee0b3a01c5ce6ff547f"
+ ],
+ "catFotos": {
+  "casa": "https://cf.bstatic.com/xdata/images/hotel/max1280x900/807785844.jpg?k=9a8be3a91278deb26eb8cfa7e7a298f7c1638327f53a44a29556ce7a4bee1c30"
+ },
+ "lat": -23.377561,
+ "lng": -44.838022,
+ "endereco": "Picinguaba, 224, Vila de Picinguaba, Ubatuba/SP, 11680-000",
+ "whatsapp": "5511933794444",
+ "fonteFotos": "https://www.bedandbreakfast.eu/en/a/pggA8MZpHUNF/deck-picinguaba-pousada"
+}

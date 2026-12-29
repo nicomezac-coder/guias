@@ -1,0 +1,26 @@
+{
+ "nome": "Chalé Colorindo a Sua Vida",
+ "regiao": "norte",
+ "near": [
+  "Ubatumirim",
+  "Estaleiro do Padre",
+  "Puruba"
+ ],
+ "cor": "#C8402F",
+ "acento": "#E9B949",
+ "fotos": [
+  "https://cf.bstatic.com/xdata/images/hotel/max1280x900/949180040.jpg?k=a1684559815ff05b9e253348c65a749d2c8b60ca7e6fc4f900dc10265012ddab",
+  "https://cf.bstatic.com/xdata/images/hotel/max1280x900/516528862.jpg?k=5313f6017a4129a6ef42f1dfc709b96b960a0eb628816d9501f528590cd50124",
+  "https://cf.bstatic.com/xdata/images/hotel/max1280x900/516528865.jpg?k=8de780db55cbfddaff8b814fc943d83639a1668f24c9bd92b3f3e06862a66a4e",
+  "https://cf.bstatic.com/xdata/images/hotel/max1280x900/793632945.jpg?k=3df3a63eb488fe156c599cb8ad77cf849dd2a435d4329ff239887902ea4d2058",
+  "https://cf.bstatic.com/xdata/images/hotel/max1280x900/949180344.jpg?k=8457b1c9ce1ffdc74f0ad16079cc0764db84df82d33fca9ffdf13f4192f61a0e"
+ ],
+ "catFotos": {
+  "casa": "https://cf.bstatic.com/xdata/images/hotel/max1280x900/949180040.jpg?k=a1684559815ff05b9e253348c65a749d2c8b60ca7e6fc4f900dc10265012ddab"
+ },
+ "lat": -23.335337,
+ "lng": -44.89397,
+ "endereco": "Rua Maria José, Ubatumirim, Ubatuba/SP, 11680-990",
+ "whatsapp": "5512996701732",
+ "fonteFotos": "https://www.bedandbreakfast.eu/en/a/ByXbFXWc0RwF/chale-colorindo-a-sua-vida"
+}

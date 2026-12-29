@@ -1,0 +1,26 @@
+{
+ "nome": "Kitnet na Mata Atlântica",
+ "regiao": "norte",
+ "near": [
+  "Picinguaba",
+  "Cambury",
+  "Praia da Fazenda"
+ ],
+ "cor": "#2F5D3A",
+ "acento": "#C9A66B",
+ "fotos": [
+  "https://kitnet-na-mata-atlantica.allsaopaulohotels.com/data/Images/1920x1080w/17496/1749624/1749624240/image-ubatuba-kitnet-na-mata-atlantica-4.JPEG",
+  "https://kitnet-na-mata-atlantica.allsaopaulohotels.com/data/Images/1920x1080w/17494/1749471/1749471677/image-ubatuba-kitnet-na-mata-atlantica-1.JPEG",
+  "https://kitnet-na-mata-atlantica.allsaopaulohotels.com/data/Images/1920x1080w/17499/1749960/1749960800/image-ubatuba-kitnet-na-mata-atlantica-20.JPEG",
+  "https://kitnet-na-mata-atlantica.allsaopaulohotels.com/data/Images/1920x1080w/17505/1750510/1750510484/image-ubatuba-kitnet-na-mata-atlantica-25.JPEG",
+  "https://kitnet-na-mata-atlantica.allsaopaulohotels.com/data/Images/1920x1080w/17687/1768789/1768789942/image-ubatuba-kitnet-na-mata-atlantica-7.JPEG"
+ ],
+ "catFotos": {
+  "casa": "https://kitnet-na-mata-atlantica.allsaopaulohotels.com/data/Images/1920x1080w/17496/1749624/1749624240/image-ubatuba-kitnet-na-mata-atlantica-4.JPEG"
+ },
+ "lat": -23.368001,
+ "lng": -44.824385,
+ "endereco": "BR-101, 8200, Picinguaba/Cambury, Ubatuba/SP, 11699-000",
+ "whatsapp": "5512996225106",
+ "fonteFotos": "https://kitnet-na-mata-atlantica.allsaopaulohotels.com/en/"
+}

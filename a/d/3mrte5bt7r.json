@@ -1,0 +1,29 @@
+{
+ "nome": "Rancho Texas Ubatuba",
+ "regiao": "centro",
+ "near": [
+  "Perequê-Açu",
+  "Centro",
+  "Itaguá"
+ ],
+ "cor": "#5A3A22",
+ "acento": "#D9A35B",
+ "logoUrl": "https://media.omnibees.com/BEImages/16343.png",
+ "logoBadge": true,
+ "fotos": [
+  "https://content.r9cdn.net/rimg/himg/14/70/b1/expedia_group-422156-e3f7d3-354262.jpg?width=1200&height=800&crop=true",
+  "https://content.r9cdn.net/rimg/himg/35/5a/60/expedia_group-422156-219458273-875009.jpg?width=1200&height=800&crop=true",
+  "https://content.r9cdn.net/rimg/himg/2d/0f/d3/expedia_group-422156-79197348-602529.jpg?width=1200&height=800&crop=true",
+  "https://content.r9cdn.net/rimg/himg/4c/29/c4/expedia_group-422156-251150257-085686.jpg?width=1200&height=800&crop=true",
+  "https://content.r9cdn.net/rimg/himg/46/40/81/expedia_group-422156-144513673-384972.jpg?width=1200&height=800&crop=true"
+ ],
+ "catFotos": {
+  "casa": "https://content.r9cdn.net/rimg/himg/14/70/b1/expedia_group-422156-e3f7d3-354262.jpg?width=1200&height=800&crop=true"
+ },
+ "lat": -23.4439182,
+ "lng": -45.0704761,
+ "googleNota": "Kayak 7,4 (758)",
+ "endereco": "Rodovia Oswaldo Cruz, 5228, km 88,9, Figueira (Pé da Serra), Ubatuba/SP, 11680-000",
+ "whatsapp": "5512997693051",
+ "fonteFotos": "https://www.kayak.com.br/Hoteis-Rancho-Texas-Ubatuba-Ubatuba.422156.ksp"
+}

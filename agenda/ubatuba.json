@@ -1,17 +1,6 @@
 {
- "updated": "28/12/2026 19:55",
+ "updated": "29/12/2026 05:47",
  "items": [
-  {
-   "data": "2026-12-28",
-   "hora": "a confirmar",
-   "titulo": "DJ Blakes",
-   "local": "Varanda Praia",
-   "bairro": "Praia Grande",
-   "tipo": "DJ",
-   "preco": "convite antecipado (valor não informado)",
-   "fonte": "https://tocaonde.com.br/events/330130-dj-blakes-varanda-praia-ubatuba",
-   "status": "a confirmar"
-  },
   {
    "data": "2026-12-29",
    "hora": "19h",
@@ -142,6 +131,17 @@
    "tipo": "Réveillon / reggae",
    "preco": "não informado",
    "fonte": "https://tocaonde.com.br/shows/ubatuba?page=2",
+   "status": "confirmado"
+  },
+  {
+   "data": "2026-12-31",
+   "hora": "22h",
+   "titulo": "Réveillon 2027 180° Ubatuba: Kenan & Kel (funk, pagode e eletrônica)",
+   "local": "180° Ubatuba",
+   "bairro": "",
+   "tipo": "Réveillon / DJ",
+   "preco": "ingressos na Sympla (valores não informados; open bar por setor)",
+   "fonte": "https://www.pystta.com/evento/reveillon-2027-180-ubatuba-ubatuba-ta5e6i",
    "status": "confirmado"
   },
   {

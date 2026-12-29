@@ -1,0 +1,26 @@
+{
+ "nome": "Vista para o Mar Casa 45 (Praia do Estaleiro)",
+ "regiao": "norte",
+ "near": [
+  "Estaleiro do Padre",
+  "Ubatumirim",
+  "Almada"
+ ],
+ "cor": "#1E5F8C",
+ "acento": "#C0392B",
+ "fotos": [
+  "https://cf.bstatic.com/xdata/images/hotel/max1280x900/527194081.jpg?k=609dc9061149a1e8d98d8b17dd45dc6c3de75bc99c9a3fbf2aec2c3e7e502845",
+  "https://cf.bstatic.com/xdata/images/hotel/max1280x900/527194087.jpg?k=1a18d595b05cb71d9b4e5052fac3d18ab878d6ff0566039136f6056b24cd9635",
+  "https://cf.bstatic.com/xdata/images/hotel/max1280x900/543513718.jpg?k=5ed59a9a73e4c0550ccde1a1cedaf356ac3a16fcaa25b124a06e6e55c303f1cf",
+  "https://cf.bstatic.com/xdata/images/hotel/max1280x900/543510530.jpg?k=5c5fe687f07da5c15448b4100d682c1db84c3b3a8aa646e659df08f77bdb6d41",
+  "https://cf.bstatic.com/xdata/images/hotel/max1280x900/543513720.jpg?k=c11c85a012d5ce039945a0a0556982aa46d8d99e7f7297ca502a54e11806d928"
+ ],
+ "catFotos": {
+  "casa": "https://cf.bstatic.com/xdata/images/hotel/max1280x900/527194081.jpg?k=609dc9061149a1e8d98d8b17dd45dc6c3de75bc99c9a3fbf2aec2c3e7e502845"
+ },
+ "lat": -23.339719,
+ "lng": -44.886558,
+ "endereco": "Rua Ulisses Silveira Guimarães, 45, Praia do Estaleiro, Ubatuba/SP, 11680-000",
+ "whatsapp": "5512988380088",
+ "fonteFotos": "https://www.bedandbreakfast.eu/en/a/xktKAfDraGsQ/vista-para-o-mar-casa-45-praia-do-estaleiro"
+}
