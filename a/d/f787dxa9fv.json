@@ -1,0 +1,24 @@
+{
+ "nome": "Apto Ubatuba Praia Tenório",
+ "regiao": "centro",
+ "near": [
+  "Praia Grande",
+  "Vermelha",
+  "Itaguá"
+ ],
+ "fotos": [
+  "https://cf.bstatic.com/xdata/images/hotel/max1280x900/715757136.jpg?k=6f098663e2d58cf6a0908cc08a0d0792b3400e2e765a01858f835f02293a8703",
+  "https://cf.bstatic.com/xdata/images/hotel/max1280x900/715757221.jpg?k=fabbb5b440f63a59f902a0324679cec6f69ffc3bd3241f8bf30989c874febee9",
+  "https://cf.bstatic.com/xdata/images/hotel/max1280x900/788333407.jpg?k=c584eaa3e5a70f20562e42bf78e95f9ffc9cd1a2e2a3d6b1cb7cd6f3c474d647",
+  "https://cf.bstatic.com/xdata/images/hotel/max1280x900/540114158.jpg?k=dc4dd73836a86cdcda521f92ccd9abd768b4548d65e2c8473adc42aa2330b283",
+  "https://cf.bstatic.com/xdata/images/hotel/max1280x900/540114203.jpg?k=575d99e9df727e61b10696c871723bdafa2493d20d0d576c4397a4afe40597ae"
+ ],
+ "catFotos": {
+  "casa": "https://cf.bstatic.com/xdata/images/hotel/max1280x900/715757136.jpg?k=6f098663e2d58cf6a0908cc08a0d0792b3400e2e765a01858f835f02293a8703"
+ },
+ "lat": -23.462249,
+ "lng": -45.061002,
+ "endereco": "Rua Irene, 282, Tenório, Ubatuba/SP",
+ "whatsapp": "5512981438522",
+ "fonteFotos": "https://www.bedandbreakfast.eu/en/a/jBTCIiaklxzE/apto-ubatuba-praia-tenorio"
+}

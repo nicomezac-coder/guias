@@ -1,0 +1,26 @@
+{
+ "nome": "Villa Palmeira Ubatuba",
+ "regiao": "centro",
+ "near": [
+  "Barra Seca",
+  "Itaguá",
+  "Centro"
+ ],
+ "cor": "#9BD08A",
+ "acento": "#8A4B2A",
+ "fotos": [
+  "https://cf.bstatic.com/xdata/images/hotel/max1280x900/280840000.jpg?k=64ae132b3a3e784f3ddb035188a2ee63d247d7e381f447eb2882085ed93b5531",
+  "https://cf.bstatic.com/xdata/images/hotel/max1280x900/280840002.jpg?k=46bec15f3abff6a0292cb391e93ef9e0b30dcb7d002b4a4250a0af0268d07473",
+  "https://cf.bstatic.com/xdata/images/hotel/max1280x900/280840014.jpg?k=e0ef50c043eab2070d719e16d9c00d9958d553f7c09b9c54b39ce63da7f9f967",
+  "https://cf.bstatic.com/xdata/images/hotel/max1280x900/280840030.jpg?k=4e73340f826702876558d8c3f024b4cb3d45b2d1959545e4b4d77a579451294a",
+  "https://cf.bstatic.com/xdata/images/hotel/max1280x900/280840037.jpg?k=e6009d2879809949edc4278df0efca4e997f63f3e495f8cdc46958ee26947d08"
+ ],
+ "catFotos": {
+  "casa": "https://cf.bstatic.com/xdata/images/hotel/max1280x900/280840000.jpg?k=64ae132b3a3e784f3ddb035188a2ee63d247d7e381f447eb2882085ed93b5531"
+ },
+ "lat": -23.422331,
+ "lng": -45.064193,
+ "endereco": "Rua Antônio Tepedino Pagano, 55, Perequê-Açu, Ubatuba/SP",
+ "whatsapp": "5512996427977",
+ "fonteFotos": "https://www.bedandbreakfast.eu/en/a/EVuTIJiSxwTB/villa-palmeira-ubatuba"
+}

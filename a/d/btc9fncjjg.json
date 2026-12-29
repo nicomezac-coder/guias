@@ -1,0 +1,24 @@
+{
+ "nome": "Chalés São Mateus",
+ "regiao": "centro",
+ "near": [
+  "Perequê-Açu",
+  "Itaguá",
+  "Centro"
+ ],
+ "cor": "#1FA3D9",
+ "acento": "#8B5A3C",
+ "fotos": [
+  "https://cf.bstatic.com/xdata/images/hotel/max1280x900/236493713.jpg?k=f427226fcffbb356a6d991afc049b08c672317032c296d6d893e4deb1445220a",
+  "https://cf.bstatic.com/xdata/images/hotel/max1280x900/236495541.jpg?k=bbe52edf205673cd4ddad744c5a965a716b2d28204c0e063aa5476cd4568f26a",
+  "https://cf.bstatic.com/xdata/images/hotel/max1280x900/278687983.jpg?k=321b3f4376b517b9a4576a67d73d1b59a28519073c6a716ab9a6617468c5e53d"
+ ],
+ "catFotos": {
+  "casa": "https://cf.bstatic.com/xdata/images/hotel/max1280x900/236493713.jpg?k=f427226fcffbb356a6d991afc049b08c672317032c296d6d893e4deb1445220a"
+ },
+ "lat": -23.418823,
+ "lng": -45.050551,
+ "endereco": "Rua Juscelino Monteiro, 340, Barra Seca, Ubatuba/SP",
+ "whatsapp": "5512997055603",
+ "fonteFotos": "https://www.bedandbreakfast.eu/en/a/DIECEpKArjwA/chales-sao-mateus"
+}

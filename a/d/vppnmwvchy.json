@@ -1,0 +1,26 @@
+{
+ "nome": "House Almada",
+ "regiao": "norte",
+ "near": [
+  "Engenho",
+  "Brava da Almada",
+  "Estaleiro do Padre"
+ ],
+ "cor": "#e9b824",
+ "acento": "#d9542b",
+ "fotos": [
+  "https://cf.bstatic.com/xdata/images/hotel/max1280x900/709608364.jpg?k=fc192f471426cba4b1972b46f15764a6438a4fc0c4c7806455f1059abf7eac70",
+  "https://cf.bstatic.com/xdata/images/hotel/max1280x900/709608390.jpg?k=19aa3e7610b153494db811657cb0625846c85a0eb787e6d0c728bb9d23734b79",
+  "https://cf.bstatic.com/xdata/images/hotel/max1280x900/670615529.jpg?k=95246b3611b61741684d289e82e42f27f2231350a5baab8ac8abb3300bba2d9b",
+  "https://cf.bstatic.com/xdata/images/hotel/max1280x900/670613696.jpg?k=f39ca248ef01065f5ca264e1a9fdd6537cd3a2f2c2a610a1c3141169f4f63a09",
+  "https://cf.bstatic.com/xdata/images/hotel/max1280x900/670613580.jpg?k=b0dd832537fef938f76e6f2c2751a33a686dd873106262e3aa8c17a67b808238"
+ ],
+ "catFotos": {
+  "casa": "https://cf.bstatic.com/xdata/images/hotel/max1280x900/709608364.jpg?k=fc192f471426cba4b1972b46f15764a6438a4fc0c4c7806455f1059abf7eac70"
+ },
+ "lat": -23.349056,
+ "lng": -44.868064,
+ "endereco": "Estrada Praia da Almada, Ubatuba/SP",
+ "whatsapp": "5512997872068",
+ "fonteFotos": "https://www.bedandbreakfast.eu/en/a/WMhJ6g7puuoT/house-almada"
+}

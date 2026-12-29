@@ -1,0 +1,25 @@
+{
+ "nome": "Casa pé na areia no Estaleiro",
+ "regiao": "norte",
+ "near": [
+  "Ubatumirim",
+  "Puruba",
+  "Picinguaba"
+ ],
+ "cor": "#1f4fa0",
+ "acento": "#e9e2cf",
+ "fotos": [
+  "https://cf.bstatic.com/xdata/images/hotel/max1280x900/737653944.jpg?k=788aebe813ebe433ca19e871e1adbd1d014a279984c7d2f2b9233da8a05ef41f",
+  "https://cf.bstatic.com/xdata/images/hotel/max1280x900/737653933.jpg?k=57379978d4d3f7736e574e8184bd19b67efadaf0f902909a72243eacdc4ddbf4",
+  "https://cf.bstatic.com/xdata/images/hotel/max1280x900/737653946.jpg?k=2ab197a51e9929d528c38f05ee3e17bf5d1ae604935e8bddd61f23cc3618fe3d",
+  "https://cf.bstatic.com/xdata/images/hotel/max1280x900/737653947.jpg?k=420496822068904a7448ef800167d677359401e9ade80fe7098e0ebcf252baf9"
+ ],
+ "catFotos": {
+  "casa": "https://cf.bstatic.com/xdata/images/hotel/max1280x900/737653944.jpg?k=788aebe813ebe433ca19e871e1adbd1d014a279984c7d2f2b9233da8a05ef41f"
+ },
+ "lat": -23.346774,
+ "lng": -44.881505,
+ "endereco": "Rua Benedito Alexandre Ferreira, 06, Praia do Estaleiro do Padre, Ubatuba/SP",
+ "whatsapp": "5516988648943",
+ "fonteFotos": "https://www.bedandbreakfast.eu/en/a/xnPdjBE53qhU/casa-pe-na-areia-no-estaleiro"
+}

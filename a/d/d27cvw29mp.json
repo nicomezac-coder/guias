@@ -1,0 +1,26 @@
+{
+ "nome": "Surf House",
+ "regiao": "norte",
+ "near": [
+  "Almada",
+  "Engenho",
+  "Estaleiro do Padre"
+ ],
+ "cor": "#2b3a55",
+ "acento": "#e98a4b",
+ "fotos": [
+  "https://cf.bstatic.com/xdata/images/hotel/max1280x900/858300220.jpg?k=b679781aa2010bef59887f3422f72f5871e963cfe3194a2025ede675202202f0",
+  "https://cf.bstatic.com/xdata/images/hotel/max1280x900/631901463.jpg?k=e458d5707942faa7fcfe1acd910bd6bb3905368007034fef022a3b429754eca2",
+  "https://cf.bstatic.com/xdata/images/hotel/max1280x900/858300302.jpg?k=7885432b40dee06c76f4eb350fad36f103e535a7a653cc29ee04ee7c72e8b33d",
+  "https://cf.bstatic.com/xdata/images/hotel/max1280x900/631901489.jpg?k=ac49bcd7a7b12434606fdac3e43e9879d171af985637340a0adf3e7dcabe2173",
+  "https://cf.bstatic.com/xdata/images/hotel/max1280x900/858300152.jpg?k=6db8f68651e2dec8b05d55a5c830ea583089d660344e4d60611a14d980fea6ed"
+ ],
+ "catFotos": {
+  "casa": "https://cf.bstatic.com/xdata/images/hotel/max1280x900/858300220.jpg?k=b679781aa2010bef59887f3422f72f5871e963cfe3194a2025ede675202202f0"
+ },
+ "lat": -23.359239,
+ "lng": -44.88257,
+ "endereco": "Estrada Praia Brava da Almada, Ubatuba/SP",
+ "whatsapp": "5512996526391",
+ "fonteFotos": "https://www.bedandbreakfast.eu/en/a/ndflbcfMMpGa/surf-house"
+}

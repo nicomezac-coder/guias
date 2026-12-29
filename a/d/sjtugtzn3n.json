@@ -1,0 +1,26 @@
+{
+ "nome": "Apartamentos Kairos",
+ "regiao": "centro",
+ "near": [
+  "Enseada",
+  "Tenório",
+  "Saco da Ribeira"
+ ],
+ "cor": "#E8622A",
+ "acento": "#3E7A6E",
+ "fotos": [
+  "https://cf.bstatic.com/xdata/images/hotel/max1280x900/476478720.jpg?k=29bbca19526c1b0e22ab6d13c1296f20ccc58ecec2d8ab969175c66d047e8949",
+  "https://cf.bstatic.com/xdata/images/hotel/max1280x900/511979557.jpg?k=1a988e34aef2b6d850b30b62aaeab1c07fe7e44486e045c5ff748dff3a0112bd",
+  "https://cf.bstatic.com/xdata/images/hotel/max1280x900/511979412.jpg?k=e8a2642fd75bcf6a15a691cb0e8df0fd281db51314e50122e462770a8bb3d3ae",
+  "https://cf.bstatic.com/xdata/images/hotel/max1280x900/511979440.jpg?k=e764cfba31d4d552830a0865f2c5bc64a5fcaa3ba2fbbe0c23284950c297c761",
+  "https://cf.bstatic.com/xdata/images/hotel/max1280x900/508673197.jpg?k=18f59642217bcbe221ab7dd401c0e233da54448890b2fb28d5580efe9207d090"
+ ],
+ "catFotos": {
+  "casa": "https://cf.bstatic.com/xdata/images/hotel/max1280x900/476478720.jpg?k=29bbca19526c1b0e22ab6d13c1296f20ccc58ecec2d8ab969175c66d047e8949"
+ },
+ "lat": -23.487781,
+ "lng": -45.077213,
+ "endereco": "Rua Maria Bernardo, 108, Toninhas, Ubatuba/SP",
+ "whatsapp": "5512996174681",
+ "fonteFotos": "https://www.bedandbreakfast.eu/en/a/D0w1WkxKucqr/apartamentos-kairos"
+}
