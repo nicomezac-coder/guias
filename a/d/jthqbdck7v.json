@@ -1,0 +1,27 @@
+{
+ "nome": "Brisa da Praia Colonial",
+ "regiao": "centro",
+ "near": [
+  "Domingas Dias",
+  "Sununga",
+  "Saco da Ribeira"
+ ],
+ "cor": "#1F4E9C",
+ "acento": "#B5723F",
+ "fotos": [
+  "https://q-xx.bstatic.com/xdata/images/hotel/max1280x900/935608859.jpg?k=bf65f9bf4d02cf7a9dac7ae48cd2a58313e0c433d86b4e02bfe7c6145ecf0260",
+  "https://q-xx.bstatic.com/xdata/images/hotel/max1280x900/935608574.jpg?k=f41921f4313152c667f92be314dd3f8a26aabc98118da514eefdc1cff9612a8d",
+  "https://q-xx.bstatic.com/xdata/images/hotel/max1280x900/935611870.jpg?k=96cc5d05e273d134ddd993f87f3c6707717f27f84b9e06e746c7c0747fc9f4f4",
+  "https://q-xx.bstatic.com/xdata/images/hotel/max1280x900/935611864.jpg?k=73bfdc26579830d1889420156555fedacf9bb3a9693501306a031bee87f7c57a",
+  "https://q-xx.bstatic.com/xdata/images/hotel/max1280x900/935608570.jpg?k=a871941b5d0c83afc8a1b41f1ccba49192a830b36c8dc1134459fd3dce6d0926"
+ ],
+ "catFotos": {
+  "casa": "https://q-xx.bstatic.com/xdata/images/hotel/max1280x900/935608859.jpg?k=bf65f9bf4d02cf7a9dac7ae48cd2a58313e0c433d86b4e02bfe7c6145ecf0260"
+ },
+ "lat": -23.50457,
+ "lng": -45.13346,
+ "endereco": "Rua Marginal, 222, Praia do Lázaro, Ubatuba/SP",
+ "whatsapp": "5512991722672",
+ "fonteFotos": "https://www.bedandbreakfast.eu/en/a/9lXDFRoLJREC/brisa-da-praia-colonial",
+ "logoBadge": true
+}

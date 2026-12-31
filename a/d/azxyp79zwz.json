@@ -1,0 +1,27 @@
+{
+ "nome": "Mari & Mar Chalet",
+ "regiao": "norte",
+ "near": [
+  "Ubatumirim",
+  "Almada",
+  "Puruba"
+ ],
+ "cor": "#5B8DB8",
+ "acento": "#E8A33D",
+ "fotos": [
+  "https://cf.bstatic.com/xdata/images/hotel/max1280x900/925460418.jpg?k=dab0136388ba8d8b3586b51aaa1e19ee6e740546aaf772a767728249b1568464",
+  "https://cf.bstatic.com/xdata/images/hotel/max1280x900/925460410.jpg?k=093b0ae772ceeb773a18815080f3ed8646554e491f1edb130cb140bddb9e3701",
+  "https://cf.bstatic.com/xdata/images/hotel/max1280x900/925460464.jpg?k=0179b78da3530d9459725e8faf0846dda9f84b60fedfbe328477cbb0963c2c44",
+  "https://cf.bstatic.com/xdata/images/hotel/max1280x900/925460448.jpg?k=f29c0b997eb30d38923cb2bacec5a806260e824870c7c548cc67be98744a8af8",
+  "https://cf.bstatic.com/xdata/images/hotel/max1280x900/925460394.jpg?k=87a6402c59882148ffce66c6e55dc8fe372a45a6045faa73701988eba05b2bcc"
+ ],
+ "catFotos": {
+  "casa": "https://cf.bstatic.com/xdata/images/hotel/max1280x900/925460410.jpg?k=093b0ae772ceeb773a18815080f3ed8646554e491f1edb130cb140bddb9e3701"
+ },
+ "lat": -23.343609,
+ "lng": -44.883821,
+ "endereco": "Rua Ulisses Guimarães, Praia do Estaleiro, Ubatuba/SP",
+ "whatsapp": "5512997345239",
+ "fonteFotos": "https://www.bedandbreakfast.eu/en/a/gRbWWRPGz5iK/marimar-chalet",
+ "logoBadge": true
+}

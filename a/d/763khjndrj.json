@@ -1,0 +1,27 @@
+{
+ "nome": "Chalé da Dalva",
+ "regiao": "norte",
+ "near": [
+  "Estaleiro do Padre",
+  "Puruba",
+  "Almada"
+ ],
+ "cor": "#4A6B3A",
+ "acento": "#2E86AB",
+ "fotos": [
+  "https://cf.bstatic.com/xdata/images/hotel/max1280x900/405000322.jpg?k=b15265e06d1790b882947104531303452df53809e6e8ad42fe2ea87b835a39f6",
+  "https://cf.bstatic.com/xdata/images/hotel/max1280x900/233892859.jpg?k=1ab44d126126614180e5e51efcc6e827f56961b525f463b6298f7f06355f4829",
+  "https://cf.bstatic.com/xdata/images/hotel/max1280x900/405000318.jpg?k=f9533e0ea867f9df7913359c43ba759c450991f3d9fa288321e68c2f42e41e72",
+  "https://cf.bstatic.com/xdata/images/hotel/max1280x900/315579990.jpg?k=453f5225c3c7ba4dc147861e3f2d068514de9132d9290a2dd3c394c58688575a",
+  "https://cf.bstatic.com/xdata/images/hotel/max1280x900/233892851.jpg?k=4a93b3faec04ab9554eb71365bc8a7cc40e1f86272a356c1358c14b8b0fa4da5"
+ ],
+ "catFotos": {
+  "casa": "https://cf.bstatic.com/xdata/images/hotel/max1280x900/405000322.jpg?k=b15265e06d1790b882947104531303452df53809e6e8ad42fe2ea87b835a39f6"
+ },
+ "lat": -23.334385,
+ "lng": -44.900657,
+ "endereco": "Rua Nove, 80, Praia de Ubatumirim, Ubatuba/SP",
+ "whatsapp": "5512988571205",
+ "fonteFotos": "https://www.bedandbreakfast.eu/en/a/pEj0UpFwRmee/chale-da-dalva",
+ "logoBadge": true
+}

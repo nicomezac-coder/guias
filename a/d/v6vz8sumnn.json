@@ -1,0 +1,27 @@
+{
+ "nome": "Pousada da Tom",
+ "regiao": "centro",
+ "near": [
+  "Barra Seca",
+  "Itaguá",
+  "Centro"
+ ],
+ "cor": "#E3B21C",
+ "acento": "#B3261E",
+ "fotos": [
+  "https://pousada-da-tom.allsaopaulohotels.com/data/Images/1080x700w/17470/1747001/1747001854/image-ubatuba-pousada-da-tom-ubatuba-pereque-acu-1.JPEG",
+  "https://pousada-da-tom.allsaopaulohotels.com/data/Images/1080x700w/17470/1747001/1747001878/image-ubatuba-pousada-da-tom-ubatuba-pereque-acu-5.JPEG",
+  "https://pousada-da-tom.allsaopaulohotels.com/data/Images/1080x700w/17470/1747001/1747001862/image-ubatuba-pousada-da-tom-ubatuba-pereque-acu-69.JPEG",
+  "https://pousada-da-tom.allsaopaulohotels.com/data/Images/1080x700w/17470/1747001/1747001874/image-ubatuba-pousada-da-tom-ubatuba-pereque-acu-15.JPEG",
+  "https://pousada-da-tom.allsaopaulohotels.com/data/Images/1080x700w/17470/1747001/1747001894/image-ubatuba-pousada-da-tom-ubatuba-pereque-acu-21.JPEG"
+ ],
+ "catFotos": {
+  "casa": "https://pousada-da-tom.allsaopaulohotels.com/data/Images/1080x700w/17470/1747001/1747001854/image-ubatuba-pousada-da-tom-ubatuba-pereque-acu-1.JPEG"
+ },
+ "lat": -23.419656,
+ "lng": -45.068032,
+ "endereco": "Rua 2, nº 35, Perequê-Açu, Ubatuba/SP, 11680-000",
+ "whatsapp": "5512991707372",
+ "fonteFotos": "https://pousada-da-tom.allsaopaulohotels.com/en/",
+ "logoBadge": true
+}
