@@ -1,0 +1,26 @@
+{
+ "nome": "Casa 30 m da Praia, Condomínio Tenório",
+ "regiao": "centro",
+ "near": [
+  "Praia Grande",
+  "Itaguá",
+  "Vermelha do Centro"
+ ],
+ "cor": "#8B4A2B",
+ "acento": "#4E7A3A",
+ "fotos": [
+  "https://q-xx.bstatic.com/xdata/images/hotel/max1280x900/551949962.jpg?k=473ac81cc2ce5edc03bf9230dd72c79ea2aaa7ffb603b8726cd340d1ceaf2bf8&amp;o=&amp;a=2237691",
+  "https://q-xx.bstatic.com/xdata/images/hotel/max1280x900/551950240.jpg?k=8a82bba8070a31b38f3beecf02b8eefce84ddce1645d043f71b17c137d6e3b3b&o=&a=2237691",
+  "https://q-xx.bstatic.com/xdata/images/hotel/max1280x900/551950259.jpg?k=a440e65e7af36041dc656bb319f7b3f74d55f643613716dfe0448b7d47956d40&o=&a=2237691",
+  "https://q-xx.bstatic.com/xdata/images/hotel/max1280x900/551950094.jpg?k=7a43419b50b2c88dec8a2fa5641216adcead652becd8526419c2d4dbd1305dcf&o=&a=2237691",
+  "https://q-xx.bstatic.com/xdata/images/hotel/max1280x900/720489630.jpg?k=0babc6beabaa3f4061c6a3d7b46bd4aa2aabf5673b899e6eba34c1c638767f8e&o=&a=2237691"
+ ],
+ "endereco": "Rua Wladimir, 26, Ubatuba/SP",
+ "lat": -23.463775,
+ "lng": -45.05527,
+ "fonteFotos": "https://www.bedandbreakfast.eu/en/a/SKqoaAAhDYUT/casa-30-m-da-praiacondominio-tenorio",
+ "catFotos": {
+  "casa": "https://q-xx.bstatic.com/xdata/images/hotel/max1280x900/551949962.jpg?k=473ac81cc2ce5edc03bf9230dd72c79ea2aaa7ffb603b8726cd340d1ceaf2bf8&amp;o=&amp;a=2237691"
+ },
+ "whatsapp": "5512997766111"
+}

@@ -1,0 +1,24 @@
+{
+ "nome": "Apto Próximo à Praia Grande (ap. Itaguá)",
+ "regiao": "centro",
+ "near": [
+  "Tenório",
+  "Praia Grande",
+  "Centro"
+ ],
+ "cor": "#2F5D6B",
+ "acento": "#C9A27A",
+ "fotos": [
+  "https://proximo-a-praia-grande-tenorio-e-centro.allsaopaulohotels.com/data/Images/1920x1080w/17001/1700144/1700144553/image-ubatuba-proximo-a-praia-grande-apto-com-ar-garagem-e-suite-1.JPEG",
+  "https://proximo-a-praia-grande-tenorio-e-centro.allsaopaulohotels.com/data/Images/1920x1080w/16382/1638294/1638294658/image-ubatuba-proximo-a-praia-grande-apto-com-ar-garagem-e-suite-2.JPEG",
+  "https://proximo-a-praia-grande-tenorio-e-centro.allsaopaulohotels.com/data/Images/1920x1080w/16382/1638294/1638294681/image-ubatuba-proximo-a-praia-grande-apto-com-ar-garagem-e-suite-9.JPEG"
+ ],
+ "endereco": "Rua Joaquim Nabuco, 188, Ubatuba/SP",
+ "lat": -23.456347,
+ "lng": -45.068753,
+ "fonteFotos": "https://proximo-a-praia-grande-tenorio-e-centro.allsaopaulohotels.com/en/",
+ "catFotos": {
+  "casa": "https://proximo-a-praia-grande-tenorio-e-centro.allsaopaulohotels.com/data/Images/1920x1080w/17001/1700144/1700144553/image-ubatuba-proximo-a-praia-grande-apto-com-ar-garagem-e-suite-1.JPEG"
+ },
+ "whatsapp": "5512996351002"
+}

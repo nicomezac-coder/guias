@@ -1,0 +1,24 @@
+{
+ "nome": "Apartamento Luiz Vieira Mendes (200 m da Praia Grande e do Tenório)",
+ "regiao": "centro",
+ "near": [
+  "Tenório",
+  "Itaguá",
+  "Centro"
+ ],
+ "cor": "#1D4E9E",
+ "acento": "#F4F7FB",
+ "fotos": [
+  "https://q-xx.bstatic.com/xdata/images/hotel/max1280x900/579699518.jpg?k=ba6f58ad928e9b2c00c43aea2e6eb6da94a6b546c20c74d399a1849dcecd74d2&o=&a=2237691",
+  "https://q-xx.bstatic.com/xdata/images/hotel/max1280x900/579699439.jpg?k=c77c78148bc3da1e0480de0c8c5dbb94d7931c008a99c329c992d5bb3affb541&o=&a=2237691",
+  "https://alugo-apto-para-temporada-praia-grande-e-pereque.allsaopaulohotels.com/data/Images/1920x1080w/16050/1605009/1605009565/image-ubatuba-apartamento-200m-da-praia-grande-e-200m-da-praia-tenorio-3.JPEG"
+ ],
+ "endereco": "Rua Luiz Vieira Mendes, 179, 2º andar - Praia Grande, Ubatuba/SP",
+ "lat": -23.463519,
+ "lng": -45.062112,
+ "fonteFotos": "https://www.bedandbreakfast.eu/en/a/ymsTiRJyddt9/apartamento-200m-da-praia-grande-e-200m-da-praia-tenorio + https://alugo-apto-para-temporada-praia-grande-e-pereque.allsaopaulohotels.com/en/",
+ "catFotos": {
+  "casa": "https://q-xx.bstatic.com/xdata/images/hotel/max1280x900/579699518.jpg?k=ba6f58ad928e9b2c00c43aea2e6eb6da94a6b546c20c74d399a1849dcecd74d2&o=&a=2237691"
+ },
+ "whatsapp": "5519978167416"
+}

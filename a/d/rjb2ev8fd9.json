@@ -1,0 +1,26 @@
+{
+ "nome": "Caiçara Guest House",
+ "regiao": "centro",
+ "near": [
+  "Tenório",
+  "Itaguá",
+  "Centro"
+ ],
+ "cor": "#2E5E4E",
+ "acento": "#C8643B",
+ "fotos": [
+  "https://q-xx.bstatic.com/xdata/images/hotel/max1280x900/880006647.jpg?k=db93e3529963dd8b75c8ba8267aba7e13b5ab46ef6d595ae9b26a5dff1a631fd&o=&a=2237691",
+  "https://q-xx.bstatic.com/xdata/images/hotel/max1280x900/889371353.jpg?k=16e19ca28cc16b9a5ec0972b1d026dc34a4f4a874db71d6a60a1452a5df996e6&o=&a=2237691",
+  "https://q-xx.bstatic.com/xdata/images/hotel/max1280x900/780162428.jpg?k=424e15f30165fa9403e3b82819e20d71804ddee9a0ce7fdf8a6cf27dee1048fb&o=&a=2237691",
+  "https://q-xx.bstatic.com/xdata/images/hotel/max1280x900/889371362.jpg?k=4b84fa22740421663054c1cd475785a56b4718a7c09565444dc1d306357ca2bb&o=&a=2237691",
+  "https://q-xx.bstatic.com/xdata/images/hotel/max1280x900/889371319.jpg?k=aab1cb2d924898a88e2f93972e56fcb09656cabd7c81f8a74dd00d7611945c9d&o=&a=2237691"
+ ],
+ "endereco": "Rua Luiz Vieira Mendes, 111 - Praia Grande, Ubatuba/SP",
+ "lat": -23.463173,
+ "lng": -45.062581,
+ "fonteFotos": "https://www.bedandbreakfast.eu/en/a/HZvl5ypxp7xQ/caicara-guest-house",
+ "catFotos": {
+  "casa": "https://q-xx.bstatic.com/xdata/images/hotel/max1280x900/880006647.jpg?k=db93e3529963dd8b75c8ba8267aba7e13b5ab46ef6d595ae9b26a5dff1a631fd&o=&a=2237691"
+ },
+ "whatsapp": "5515996224321"
+}

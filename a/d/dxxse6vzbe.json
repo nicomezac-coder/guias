@@ -1,0 +1,26 @@
+{
+ "nome": "Ubatuba-Praia Grande (Rua Fragata)",
+ "regiao": "centro",
+ "near": [
+  "Tenório",
+  "Toninhas",
+  "Itaguá"
+ ],
+ "cor": "#2E5FA8",
+ "acento": "#FFFFFF",
+ "fotos": [
+  "https://q-xx.bstatic.com/xdata/images/hotel/max1280x900/327898336.jpg?k=0872d99ae10b40fd0ea676a5060ed46950c953ac068fdd0a6a4c05aa8124939e&amp;o=&amp;a=2237691",
+  "https://q-xx.bstatic.com/xdata/images/hotel/max1280x900/327540586.jpg?k=12d43649ba25e3144349948f935c8cd77f441139792eaa9ef85eefb941b9f255&amp;o=&amp;a=2237691",
+  "https://q-xx.bstatic.com/xdata/images/hotel/max1280x900/327540593.jpg?k=de1d17f278c398e9f88db0537bf859e8579daecf70970961d6822aaa4fadedf3&amp;o=&amp;a=2237691",
+  "https://q-xx.bstatic.com/xdata/images/hotel/max1280x900/327898794.jpg?k=faebfa9f94a15c99d690347e2531f7adfccb0d236df5bfdf5a01514354646c1c&o=&a=2237691",
+  "https://q-xx.bstatic.com/xdata/images/hotel/max1280x900/327898805.jpg?k=dc4075167b3a856cc51203dc7927cd793cfb8eb913f0c1bfc5d2fc50bfd7c288&o=&a=2237691"
+ ],
+ "endereco": "Rua Fragata, 357, Praia Grande, Ubatuba/SP",
+ "lat": -23.465787,
+ "lng": -45.066657,
+ "fonteFotos": "https://www.bedandbreakfast.eu/en/a/xUbfMq2jgWLh/ubatuba-praia-grande",
+ "catFotos": {
+  "casa": "https://q-xx.bstatic.com/xdata/images/hotel/max1280x900/327898336.jpg?k=0872d99ae10b40fd0ea676a5060ed46950c953ac068fdd0a6a4c05aa8124939e&amp;o=&amp;a=2237691"
+ },
+ "whatsapp": "5519997222503"
+}
