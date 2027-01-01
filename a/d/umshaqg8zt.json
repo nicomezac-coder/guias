@@ -1,0 +1,26 @@
+{
+ "nome": "Paraíso Ubatuba - Seu Oásis de Tranquilidade",
+ "regiao": "centro",
+ "near": [
+  "Itaguá",
+  "Tenório",
+  "Praia Grande"
+ ],
+ "cor": "#1f5e4f",
+ "acento": "#b8572f",
+ "fotos": [
+  "https://cf.bstatic.com/xdata/images/hotel/max1280x900/582898399.jpg?k=22cfa4ec4ec431cf4bc1ef68d45427cf172136c5de59f0a856bb02adad0cb152",
+  "https://cf.bstatic.com/xdata/images/hotel/max1280x900/582898425.jpg?k=bf45c6239efd2d20c2932a908c20690978088f9acccd7a483af335ad51fadc39",
+  "https://cf.bstatic.com/xdata/images/hotel/max1280x900/582898420.jpg?k=4a654d6cbb5583675309b03cbf79f34dc68b3cbbd7a6323781e69100d93465b7",
+  "https://cf.bstatic.com/xdata/images/hotel/max1280x900/582898434.jpg?k=1e8ad5cf2001ba74544ad314bdb51f1af99a11e1b7203fd9e184a54c7edc1335",
+  "https://cf.bstatic.com/xdata/images/hotel/max1280x900/582898408.jpg?k=c6297bd64e402d24e88bd48fd5fa57223ed2bf680f514c517a93407e3f01eaaa"
+ ],
+ "catFotos": {
+  "casa": "https://cf.bstatic.com/xdata/images/hotel/max1280x900/582898399.jpg?k=22cfa4ec4ec431cf4bc1ef68d45427cf172136c5de59f0a856bb02adad0cb152"
+ },
+ "lat": -23.455427,
+ "lng": -45.069998,
+ "endereco": "Rua Luís Gama, 430 - Itaguá, Ubatuba - SP",
+ "whatsapp": "5511980514641",
+ "fonteFotos": "https://www.bedandbreakfast.eu/en/a/GknBbzPwZ1aF/paraiso-ubatuba-seu-oasis-de-tranquilidade"
+}

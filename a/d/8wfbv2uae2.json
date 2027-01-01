@@ -1,0 +1,26 @@
+{
+ "nome": "Apartamento Centro de Ubatuba",
+ "regiao": "centro",
+ "near": [
+  "Centro",
+  "Iperoig",
+  "Itaguá"
+ ],
+ "cor": "#a0412d",
+ "acento": "#2b7bb9",
+ "fotos": [
+  "https://cf.bstatic.com/xdata/images/hotel/max1280x900/807242761.jpg?k=6d814ef523a6618f58adcbe54803d1663ddec4696dbaa8e1a4756a71b3b22147",
+  "https://cf.bstatic.com/xdata/images/hotel/max1280x900/807243830.jpg?k=1d8133e7d932da4036f1f257066a2c66cf7d93155b9e25aa721fdab5ae6ff5b0",
+  "https://cf.bstatic.com/xdata/images/hotel/max1280x900/807243476.jpg?k=dc13b56ad6f32b8584a6f5c3c006be7486a42cf7b776288d58b9676504aec863",
+  "https://cf.bstatic.com/xdata/images/hotel/max1280x900/807243340.jpg?k=cebd0ded3f6feff76d980a8d9e74c18b4afd34af1a4466542bfd5a25db733b8a",
+  "https://cf.bstatic.com/xdata/images/hotel/max1280x900/807244245.jpg?k=96cc496e374e5061bfc16f729860a9f78f2792217c21bfa155607ddaf209703b"
+ ],
+ "catFotos": {
+  "casa": "https://cf.bstatic.com/xdata/images/hotel/max1280x900/807242761.jpg?k=6d814ef523a6618f58adcbe54803d1663ddec4696dbaa8e1a4756a71b3b22147"
+ },
+ "lat": -23.433424,
+ "lng": -45.079606,
+ "endereco": "Rua Dona Maria Alves, 1047 - ap 13 Bloco III - Centro, Ubatuba - SP",
+ "whatsapp": "5511984496005",
+ "fonteFotos": "https://www.bedandbreakfast.eu/it/a/yDj2jXtzAAQ6/apartamento-no-centro-de-ubatuba"
+}

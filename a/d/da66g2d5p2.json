@@ -1,0 +1,26 @@
+{
+ "nome": "Ap Ubatuba Perequê-Açu",
+ "regiao": "centro",
+ "near": [
+  "Perequê-Açu",
+  "Barra Seca",
+  "Iperoig"
+ ],
+ "cor": "#6b4a2e",
+ "acento": "#7b3f8c",
+ "fotos": [
+  "https://cf.bstatic.com/xdata/images/hotel/max1280x900/616074550.jpg?k=f741d5e1f75ef1e536e773355c46df133ecc10da939aed0bfa8c83c41b89b0d5",
+  "https://cf.bstatic.com/xdata/images/hotel/max1280x900/607791740.jpg?k=260145b8f99d1e7dd42b31fcadd611f92494657652344dda97851307c47ff395",
+  "https://cf.bstatic.com/xdata/images/hotel/max1280x900/607791738.jpg?k=73b99d9c66384f77f48afdf91bbba9acd1d656b1bf044e3148f51067774c4a4b",
+  "https://cf.bstatic.com/xdata/images/hotel/max1280x900/607791748.jpg?k=8b1d0fb67bb34e8867fa944696e648d793c67c405e75b20b45ba352d0cdbf89e",
+  "https://cf.bstatic.com/xdata/images/hotel/max1280x900/616059186.jpg?k=b0c1b49878bd78329c717600feb4b71d32701815ef83fc70a41c6b192e62e27d"
+ ],
+ "catFotos": {
+  "casa": "https://cf.bstatic.com/xdata/images/hotel/max1280x900/616074550.jpg?k=f741d5e1f75ef1e536e773355c46df133ecc10da939aed0bfa8c83c41b89b0d5"
+ },
+ "lat": -23.418688,
+ "lng": -45.065559,
+ "endereco": "Rua Padre Manoel da Nóbrega, 1201 5104 - Perequê-Açu, Ubatuba - SP",
+ "whatsapp": "5511958975525",
+ "fonteFotos": "https://www.bedandbreakfast.eu/it/a/rZdeB41vWCh6/ap-ubatuba"
+}

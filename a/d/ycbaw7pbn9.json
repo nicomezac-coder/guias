@@ -1,0 +1,26 @@
+{
+ "nome": "Casa Bauri Perequê-Açu",
+ "regiao": "centro",
+ "near": [
+  "Perequê-Açu",
+  "Barra Seca",
+  "Iperoig"
+ ],
+ "cor": "#d9806a",
+ "acento": "#3fb8a8",
+ "fotos": [
+  "https://cf.bstatic.com/xdata/images/hotel/max1280x900/648545300.jpg?k=4c2b4c590983e37a884ecfd071231a1de8dbf1abe679abc996e141292ff1fc82",
+  "https://cf.bstatic.com/xdata/images/hotel/max1280x900/648545269.jpg?k=44e2af06565e3295794bbe552d4253120dc359716913f0a257144496f2395dd0",
+  "https://cf.bstatic.com/xdata/images/hotel/max1280x900/648545295.jpg?k=4d11068e2719a247f41307c2498fd291f3c2735a323a7e51fc44b712cb475da8",
+  "https://cf.bstatic.com/xdata/images/hotel/max1280x900/648545276.jpg?k=b2e033b9aaf8e1f95e31b406f48ec100315d04082ee35db0c89cbcfea796df77",
+  "https://cf.bstatic.com/xdata/images/hotel/max1280x900/648545250.jpg?k=1655c91976c7fad26d1de4bf097d5e5ea88a5a4cf1b4524ad59f2fc702258b6c"
+ ],
+ "catFotos": {
+  "casa": "https://cf.bstatic.com/xdata/images/hotel/max1280x900/648545300.jpg?k=4c2b4c590983e37a884ecfd071231a1de8dbf1abe679abc996e141292ff1fc82"
+ },
+ "lat": -23.414288,
+ "lng": -45.063364,
+ "endereco": "Rua Imaculada Conceição 757 - Perequê-Açu, Ubatuba - SP",
+ "whatsapp": "5512997676020",
+ "fonteFotos": "https://www.bedandbreakfast.eu/it/a/7cTlgSV2Zl1T/casa-bauri-espacosa-com-churrasqueira-e-so-600m-da-praia-pereque-acu"
+}

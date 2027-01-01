@@ -1,0 +1,26 @@
+{
+ "nome": "Suites Prime Itamambuca",
+ "regiao": "norte",
+ "near": [
+  "Itamambuca",
+  "Félix",
+  "Vermelha do Norte"
+ ],
+ "cor": "#2f6b3a",
+ "acento": "#c8693a",
+ "fotos": [
+  "https://cf.bstatic.com/xdata/images/hotel/max1280x900/60578507.jpg?k=b834f85485b4e7690036d4ceffbaa23b9df48887d61b051ed7c608a9260ad937",
+  "https://cf.bstatic.com/xdata/images/hotel/max1280x900/362897446.jpg?k=c130c568196f42dec55d81c62eb5732e73d2268791ee7be4853b2e6a811ea9c8",
+  "https://cf.bstatic.com/xdata/images/hotel/max1280x900/362897279.jpg?k=e7cc53e856e4b75165907756ba58655bb56af74422227505f71dbdf0e665080d",
+  "https://cf.bstatic.com/xdata/images/hotel/max1280x900/362897441.jpg?k=e4b90a32def9e808578fd0f86c486b9b1242768abd33d18e3500923a85edbba4",
+  "https://cf.bstatic.com/xdata/images/hotel/max1280x900/362897259.jpg?k=98dfb666bee911af4df69bdad1ebdca2eedfead8e947d415821fa38442d0df09"
+ ],
+ "catFotos": {
+  "casa": "https://cf.bstatic.com/xdata/images/hotel/max1280x900/362897441.jpg?k=e4b90a32def9e808578fd0f86c486b9b1242768abd33d18e3500923a85edbba4"
+ },
+ "lat": -23.400727,
+ "lng": -45.009441,
+ "endereco": "Rua Quinze, 380 - Lado Praia - Itamambuca, Ubatuba - SP",
+ "whatsapp": "5512991839580",
+ "fonteFotos": "https://www.bedandbreakfast.eu/fr/a/zm6MFbQxq3LN/suites-prime-itamambuca"
+}
