@@ -1,0 +1,26 @@
+{
+ "nome": "Solamar Toninhas",
+ "regiao": "centro",
+ "near": [
+  "Toninhas",
+  "Praia Grande",
+  "Enseada"
+ ],
+ "cor": "#d9822b",
+ "acento": "#2c9ad1",
+ "fotos": [
+  "https://cf.bstatic.com/xdata/images/hotel/max1280x900/340057969.jpg?k=463447c242e96a7b232db8b80d63fd0eeb3234c10119a63089298143be68a504",
+  "https://cf.bstatic.com/xdata/images/hotel/max1280x900/320825621.jpg?k=c32fc92be2867807f1535f82a5d4b7660f6b49303ce290bf6337abd1e2c125cb",
+  "https://cf.bstatic.com/xdata/images/hotel/max1280x900/340057974.jpg?k=c7d6df54073c9b916d59af19d84ed11014abbd62eb83f8920aad518532f981a6",
+  "https://cf.bstatic.com/xdata/images/hotel/max1280x900/336533464.jpg?k=cc9a1da3bb6229107a0dbeed2ec4d1b8529fd887b606f34c3e1f7dd4ae6ed0dc",
+  "https://cf.bstatic.com/xdata/images/hotel/max1280x900/336533463.jpg?k=3a96c70b47c23ed8b06f2e1e1713c0facae3c0536f1cf0337132c26ef6778e0d"
+ ],
+ "catFotos": {
+  "casa": "https://cf.bstatic.com/xdata/images/hotel/max1280x900/340057969.jpg?k=463447c242e96a7b232db8b80d63fd0eeb3234c10119a63089298143be68a504"
+ },
+ "lat": -23.483849,
+ "lng": -45.07553,
+ "endereco": "Rua América, 71. Praia das Toninhas Apto 102, Condom;inio Morada do Sol. - Toninhas, Ubatuba - SP",
+ "whatsapp": "5512981227554",
+ "fonteFotos": "https://www.bedandbreakfast.eu/it/a/p4AKVU7RBOFd/solamar-praia-das-toninhas"
+}

@@ -1,0 +1,26 @@
+{
+ "nome": "Kendy Flats",
+ "regiao": "sul",
+ "near": [
+  "Lagoinha",
+  "Praia Dura",
+  "Maranduba"
+ ],
+ "cor": "#1f4e8c",
+ "acento": "#2bb3c0",
+ "fotos": [
+  "https://cf.bstatic.com/xdata/images/hotel/max1280x900/736535586.jpg?k=b343826f36fe25232ff85fbf59cdc9748d67b5e739b19347773d888138575fc0",
+  "https://cf.bstatic.com/xdata/images/hotel/max1280x900/736536247.jpg?k=f309c986faacc38e74debd44fad710b621d4f6a9fc2f4c6590831c345c90f3ed",
+  "https://cf.bstatic.com/xdata/images/hotel/max1280x900/736535582.jpg?k=dc94a3e405b4281907fbc610f570b8e11a660c2bc1dd52ceae73fa73f2f8d24a",
+  "https://cf.bstatic.com/xdata/images/hotel/max1280x900/736536245.jpg?k=9f7eb1b7d6573b05d45d9c4416f5541f27e2fe5670a5ebf881190a926cc517e3",
+  "https://cf.bstatic.com/xdata/images/hotel/max1280x900/736536244.jpg?k=757895421fea12e619c4d2efa43515f16f08e190062b798a043831c0c3168973"
+ ],
+ "catFotos": {
+  "casa": "https://cf.bstatic.com/xdata/images/hotel/max1280x900/736535586.jpg?k=b343826f36fe25232ff85fbf59cdc9748d67b5e739b19347773d888138575fc0"
+ },
+ "lat": -23.520491,
+ "lng": -45.206808,
+ "endereco": "R. dos Lírios, 458 REF#801-Kendy Flats-Pisc na Cobertura c/ Vista Mar - Lagoinha, Ubatuba - SP",
+ "whatsapp": "5511943500888",
+ "fonteFotos": "https://www.bedandbreakfast.eu/en/a/jJdegh92Ic0g/ref801-kendy-flats-pisc-na-cobertura-com-vista-mar"
+}

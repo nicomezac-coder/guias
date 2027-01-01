@@ -1,0 +1,26 @@
+{
+ "nome": "Villagio Porto Feliz Pé na Areia",
+ "regiao": "centro",
+ "near": [
+  "Toninhas",
+  "Praia Grande",
+  "Enseada"
+ ],
+ "cor": "#7a4a2a",
+ "acento": "#3fa36b",
+ "fotos": [
+  "https://cf.bstatic.com/xdata/images/hotel/max1280x900/866060734.jpg?k=e25a94309977f57e6ece89dd60dd11630fef02600f7ff4de979a28d7d0f40797",
+  "https://cf.bstatic.com/xdata/images/hotel/max1280x900/866060754.jpg?k=568d5442e04fa847e18bd5aae0f54b06da7b54ca52ed808d8c6775811d43a717",
+  "https://cf.bstatic.com/xdata/images/hotel/max1280x900/866060757.jpg?k=3c0bbd9301712e07b2189728cfb1848be742d160517f97e0a5cb99823c0782b4",
+  "https://cf.bstatic.com/xdata/images/hotel/max1280x900/866060744.jpg?k=a4a2d39554f773a1c236e3d5f6424942686be7ced751d1578ff3aed25dcb61e1",
+  "https://cf.bstatic.com/xdata/images/hotel/max1280x900/866060739.jpg?k=d7d39c112d93461a237bc818d0facffa9cd8ddaf5f87f53c0965f9fdde89aba7"
+ ],
+ "catFotos": {
+  "casa": "https://cf.bstatic.com/xdata/images/hotel/max1280x900/866060734.jpg?k=e25a94309977f57e6ece89dd60dd11630fef02600f7ff4de979a28d7d0f40797"
+ },
+ "lat": -23.491018,
+ "lng": -45.074571,
+ "endereco": "Rua Anizio Ortiz Monteiro, 267 Apto 24 - Toninhas, Ubatuba - SP",
+ "whatsapp": "5512974080000",
+ "fonteFotos": "https://www.bedandbreakfast.eu/en/a/YQdz8OKXusHQ/pe-na-areia-na-praia-das-toninhas-villagio-24-porto-feliz"
+}

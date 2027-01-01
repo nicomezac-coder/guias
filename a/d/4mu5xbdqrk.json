@@ -1,0 +1,26 @@
+{
+ "nome": "Amplo Apto Itaguá",
+ "regiao": "centro",
+ "near": [
+  "Itaguá",
+  "Centro",
+  "Perequê-Açu"
+ ],
+ "cor": "#2f7fb5",
+ "acento": "#4fc3d9",
+ "fotos": [
+  "https://cf.bstatic.com/xdata/images/hotel/max1280x900/944884049.jpg?k=834c9f4e94ffb04689948bc95aa7e22cd4745cb26173a4d5473f8fe05baf973a",
+  "https://cf.bstatic.com/xdata/images/hotel/max1280x900/944884032.jpg?k=71d911e6f1ba442889de5cf4cc5215190c5917bbc7c6b23c6867e9a038fdada9",
+  "https://cf.bstatic.com/xdata/images/hotel/max1280x900/232115935.jpg?k=73d88379c2187ce264c5b5704fbd31251ad0d4451c581ca03e89e7be257d43b3",
+  "https://cf.bstatic.com/xdata/images/hotel/max1280x900/944884030.jpg?k=1aee5afc733af20f61c5efeb666cca093475ebf95eeccf1dcd94262e153a1bb9",
+  "https://cf.bstatic.com/xdata/images/hotel/max1280x900/944884048.jpg?k=e5b276a6de724ac94a31f0a70b8cda7f3d2af6ca4519fdd3f805c99b43cb478f"
+ ],
+ "catFotos": {
+  "casa": "https://cf.bstatic.com/xdata/images/hotel/max1280x900/944884049.jpg?k=834c9f4e94ffb04689948bc95aa7e22cd4745cb26173a4d5473f8fe05baf973a"
+ },
+ "lat": -23.455663,
+ "lng": -45.069427,
+ "endereco": "Rua Alberto de Oliveira 243-313 Ap 105 - Itaguá, Ubatuba - SP",
+ "whatsapp": "5512991034687",
+ "fonteFotos": "https://www.bedandbreakfast.eu/es/a/O1zSiAHLGEcl/apartamento"
+}

@@ -1,0 +1,26 @@
+{
+ "nome": "Apto Praia Grande 50 m da Orla",
+ "regiao": "centro",
+ "near": [
+  "Praia Grande",
+  "Toninhas",
+  "Itaguá"
+ ],
+ "cor": "#2d7f9a",
+ "acento": "#f29f3d",
+ "fotos": [
+  "https://cf.bstatic.com/xdata/images/hotel/max1280x900/605283965.jpg?k=0ebb48fcbd823c62b94b44e987cabd97ecbdb5a1d40189295e1f78839bdcaac7",
+  "https://cf.bstatic.com/xdata/images/hotel/max1280x900/605283987.jpg?k=48ce6e0ef3ca7c8303f03f53e56ec68e1f368e0c4ac6001a45e4617d583e039d",
+  "https://cf.bstatic.com/xdata/images/hotel/max1280x900/605284003.jpg?k=41dccf42640d645fe548eee2e6431c8b45119d5eb4d54741d84abb1176b75fa9",
+  "https://cf.bstatic.com/xdata/images/hotel/max1280x900/605283992.jpg?k=0fd415b5e9be344a8f6c94f3b0e71c646ba7db2e2c38a04cd8811a0aa17a1513",
+  "https://cf.bstatic.com/xdata/images/hotel/max1280x900/605284000.jpg?k=35213ddc8b2d2799f94e569bed2804a46641bb4a0ee01df6eace8e452cc91dc4"
+ ],
+ "catFotos": {
+  "casa": "https://cf.bstatic.com/xdata/images/hotel/max1280x900/605283965.jpg?k=0ebb48fcbd823c62b94b44e987cabd97ecbdb5a1d40189295e1f78839bdcaac7"
+ },
+ "lat": -23.475855,
+ "lng": -45.070996,
+ "endereco": "294 Rua Bartirá - Praia Grande, Ubatuba - SP",
+ "whatsapp": "5535998764147",
+ "fonteFotos": "https://www.bedandbreakfast.eu/it/a/kQmtM6bwDvSR/praia-grande-ubatuba-50-metros-da-orla"
+}

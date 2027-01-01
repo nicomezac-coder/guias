@@ -1,0 +1,26 @@
+{
+ "nome": "Cantinho da Lili",
+ "regiao": "centro",
+ "near": [
+  "Lázaro",
+  "Domingas Dias",
+  "Sununga"
+ ],
+ "cor": "#3f4b5c",
+ "acento": "#e8a33d",
+ "fotos": [
+  "https://cf.bstatic.com/xdata/images/hotel/max1280x900/585772426.jpg?k=fa1d128f5444ae91c64fc13ed8c2ef5d8ae4e71f21a0ba0fc4f93e7ff1637ac7",
+  "https://cf.bstatic.com/xdata/images/hotel/max1280x900/764939070.jpg?k=04ba247002f76e46d8d65971ff495d76e2aec7659b7c81e88e785cd791bd2fda",
+  "https://cf.bstatic.com/xdata/images/hotel/max1280x900/585771215.jpg?k=5377b3b5604e7ff67498960d7470a046107f6101c2ca6f00bbb4d442cea0db60",
+  "https://cf.bstatic.com/xdata/images/hotel/max1280x900/585802180.jpg?k=0f1c8a47001081fd0a6d69337aa25d268e9c6e5ae8aa8c34463c8e1d17aa1e74",
+  "https://cf.bstatic.com/xdata/images/hotel/max1280x900/517250935.jpg?k=9b4d1e7943beecb3acd47ab9785910ee64bd079c801b8b2fe48dfa4007fdbb4e"
+ ],
+ "catFotos": {
+  "casa": "https://cf.bstatic.com/xdata/images/hotel/max1280x900/585772426.jpg?k=fa1d128f5444ae91c64fc13ed8c2ef5d8ae4e71f21a0ba0fc4f93e7ff1637ac7"
+ },
+ "lat": -23.503617,
+ "lng": -45.13001,
+ "endereco": "RUA CACAU 20 PRAIA DO LAZÁRO UBATUBA Primeiro andar - Lázaro, Ubatuba - SP",
+ "whatsapp": "5511965197966",
+ "fonteFotos": "https://www.bedandbreakfast.eu/es/a/rYruMwtWjB9W/cantinho-da-lili"
+}

@@ -1,0 +1,26 @@
+{
+ "nome": "Estrela do Mar",
+ "regiao": "centro",
+ "near": [
+  "Lázaro",
+  "Domingas Dias",
+  "Sununga"
+ ],
+ "cor": "#b8452b",
+ "acento": "#f2b134",
+ "fotos": [
+  "https://cf.bstatic.com/xdata/images/hotel/max1280x900/287101264.jpg?k=70ef04334d5cb3155cf9573cc020e4bd864e0de34a24d96b4e598952f883fd91",
+  "https://cf.bstatic.com/xdata/images/hotel/max1280x900/287101245.jpg?k=8a00d6b04da8557fc972bedfaf8f9d57030c724908d4860ab2f9b9d7a3f389dd",
+  "https://cf.bstatic.com/xdata/images/hotel/max1280x900/287101280.jpg?k=67e359b1a1b578729d00d54fd3867a4f32ccea1004f4c880029c90e9560f3cd3",
+  "https://cf.bstatic.com/xdata/images/hotel/max1280x900/287101281.jpg?k=c010e18eaac483f92ac522e236e417091bee60dd2e0451b06b47e37d47bd2416",
+  "https://cf.bstatic.com/xdata/images/hotel/max1280x900/287101248.jpg?k=b6fae2a880ae8a6ab39aedac6fcf80684e91e629cb87a6166fdedf97b0605300"
+ ],
+ "catFotos": {
+  "casa": "https://cf.bstatic.com/xdata/images/hotel/max1280x900/287101264.jpg?k=70ef04334d5cb3155cf9573cc020e4bd864e0de34a24d96b4e598952f883fd91"
+ },
+ "lat": -23.505423,
+ "lng": -45.128523,
+ "endereco": "362 Rua Tapia APTO 03 - Lázaro, Ubatuba - SP",
+ "whatsapp": "5512991447521",
+ "fonteFotos": "https://www.bedandbreakfast.eu/en/a/mTEmJuQHnhAL/apartamento-estrela-do-mar"
+}
