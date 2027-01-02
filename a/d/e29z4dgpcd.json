@@ -1,0 +1,26 @@
+{
+ "nome": "Pousada Pérola de Ubatuba",
+ "regiao": "centro",
+ "near": [
+  "Praia Grande",
+  "Toninhas",
+  "Tenório"
+ ],
+ "cor": "#4FB8AC",
+ "acento": "#1F6F6A",
+ "fotos": [
+  "https://ak-d.tripcdn.com/images/1ik3512000qgrlhpeD239_R_960_660_R5_D.jpg",
+  "https://ak-d.tripcdn.com/images/0226s12000k2r1ll94647_R_960_660_R5_D.jpg",
+  "https://ak-d.tripcdn.com/images/0223w12000tpq6uqi4D3D_R_960_660_R5_D.jpg",
+  "https://ak-d.tripcdn.com/images/0221012000ls6wvri6DD0_R_960_660_R5_D.jpg",
+  "https://ak-d.tripcdn.com/images/0585b12000kuuvpfuDB47_R_960_660_R5_D.jpg"
+ ],
+ "catFotos": {
+  "casa": "https://ak-d.tripcdn.com/images/0226s12000k2r1ll94647_R_960_660_R5_D.jpg"
+ },
+ "lat": -23.468588,
+ "lng": -45.068933,
+ "endereco": "Rua Paul P. Harris, 347, Praia Grande, Ubatuba/SP",
+ "whatsapp": "5511989318689",
+ "fonteFotos": "https://ae.trip.com/hotels/ubatuba-hotel-detail-45573723/pousada-prola-de-ubatuba"
+}

@@ -1,0 +1,26 @@
+{
+ "nome": "Hotel Nacional Inn Ubatuba - Praia das Toninhas",
+ "regiao": "centro",
+ "near": [
+  "Toninhas",
+  "Praia Grande",
+  "Enseada"
+ ],
+ "cor": "#0B3D5C",
+ "acento": "#E0A526",
+ "fotos": [
+  "https://ak-d.tripcdn.com/images/02X1x12000bb1v02z0B67_R_960_660_R5_D.jpg",
+  "https://ak-d.tripcdn.com/images/0223c120009x14jp3F4C9_R_960_660_R5_D.jpg",
+  "https://ak-d.tripcdn.com/images/0584312000usdy7ob0645_R_960_660_R5_D.jpg",
+  "https://ak-d.tripcdn.com/images/0583g12000tx60wgnB0AB_R_960_660_R5_D.jpg",
+  "https://ak-d.tripcdn.com/images/0583312000smyjcuy40B1_R_960_660_R5_D.jpg"
+ ],
+ "catFotos": {
+  "casa": "https://ak-d.tripcdn.com/images/0223c120009x14jp3F4C9_R_960_660_R5_D.jpg"
+ },
+ "lat": -23.481725,
+ "lng": -45.073737,
+ "endereco": "Av. Marginal, 151, Toninhas, Ubatuba/SP",
+ "whatsapp": "5512974013448",
+ "fonteFotos": "https://ae.trip.com/hotels/ubatuba-hotel-detail-8987023/hotel-nacional-inn-ubatuba-praia-das-toninhas"
+}

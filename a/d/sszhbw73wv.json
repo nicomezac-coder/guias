@@ -1,0 +1,26 @@
+{
+ "nome": "Apartamentos Casa da Pedra",
+ "regiao": "centro",
+ "near": [
+  "Praia Grande",
+  "Toninhas",
+  "Tenório"
+ ],
+ "cor": "#2B6F97",
+ "acento": "#C9A227",
+ "fotos": [
+  "https://ak-d.tripcdn.com/images/0586j12000thwzn2f30CA_R_960_660_R5_D.jpg",
+  "https://ak-d.tripcdn.com/images/0221612000l4pmhu56149_R_960_660_R5_D.jpg",
+  "https://ak-d.tripcdn.com/images/0226712000l4pmh971274_R_960_660_R5_D.jpg",
+  "https://ak-d.tripcdn.com/images/0222q12000l4pmhad66D6_R_960_660_R5_D.jpg",
+  "https://ak-d.tripcdn.com/images/0220712000u9koxk96502_R_960_660_R5_D.jpg"
+ ],
+ "catFotos": {
+  "casa": "https://ak-d.tripcdn.com/images/0221612000l4pmhu56149_R_960_660_R5_D.jpg"
+ },
+ "lat": -23.467531,
+ "lng": -45.069659,
+ "endereco": "Rua Paul Harris, 643, Praia Grande, Ubatuba/SP",
+ "whatsapp": "5512996319439",
+ "fonteFotos": "https://ae.trip.com/hotels/ubatuba-hotel-detail-5602235/apartamentos-casa-da-pedra"
+}

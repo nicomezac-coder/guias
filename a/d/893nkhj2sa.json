@@ -1,0 +1,26 @@
+{
+ "nome": "Pousada Nevada (Lagoinha)",
+ "regiao": "sul",
+ "near": [
+  "Lagoinha",
+  "Sapê",
+  "Maranduba"
+ ],
+ "cor": "#E9C13C",
+ "acento": "#2F8F3A",
+ "fotos": [
+  "https://ak-d.tripcdn.com/images/0222012000puzumgsBED9_R_960_660_R5_D.jpg",
+  "https://ak-d.tripcdn.com/images/0580m12000svaohnxBE0E_R_960_660_R5_D.jpg",
+  "https://ak-d.tripcdn.com/images/0220s12000puzubq7ECE6_R_960_660_R5_D.jpg",
+  "https://ak-d.tripcdn.com/images/0221i12000puzu66m38EE_R_960_660_R5_D.jpg",
+  "https://ak-d.tripcdn.com/images/0226f12000puzumgm5458_R_960_660_R5_D.jpg"
+ ],
+ "catFotos": {
+  "casa": "https://ak-d.tripcdn.com/images/0222012000puzumgsBED9_R_960_660_R5_D.jpg"
+ },
+ "lat": -23.515871,
+ "lng": -45.19576,
+ "endereco": "R. Colonial, 278, Lagoinha, Ubatuba/SP",
+ "whatsapp": "5512997491999",
+ "fonteFotos": "https://ae.trip.com/hotels/ubatuba-hotel-detail-94337178/hotel-nevada"
+}

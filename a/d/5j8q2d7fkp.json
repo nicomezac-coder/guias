@@ -1,0 +1,26 @@
+{
+ "nome": "Residencial Saint Barth",
+ "regiao": "centro",
+ "near": [
+  "Praia Grande",
+  "Toninhas",
+  "Tenório"
+ ],
+ "cor": "#1B6B7A",
+ "acento": "#E8762D",
+ "fotos": [
+  "https://ak-d.tripcdn.com/images/0580612000u3rung20467_R_960_660_R5_D.jpg",
+  "https://ak-d.tripcdn.com/images/0581h12000u3rur3fE689_R_960_660_R5_D.jpg",
+  "https://ak-d.tripcdn.com/images/0221812000u3ru74eBF02_R_960_660_R5_D.jpg",
+  "https://ak-d.tripcdn.com/images/0226p12000u3ru0971838_R_960_660_R5_D.jpg",
+  "https://ak-d.tripcdn.com/images/0224j12000u3rtxclB992_R_960_660_R5_D.jpg"
+ ],
+ "catFotos": {
+  "casa": "https://ak-d.tripcdn.com/images/0580612000u3rung20467_R_960_660_R5_D.jpg"
+ },
+ "lat": -23.466855,
+ "lng": -45.068439,
+ "endereco": "Rua Albatroz, 320, Praia Grande, Ubatuba/SP",
+ "whatsapp": "5512981791456",
+ "fonteFotos": "https://ae.trip.com/hotels/ubatuba-hotel-detail-106073009/residencial-saint-barth"
+}
