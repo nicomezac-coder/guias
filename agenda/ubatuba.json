@@ -1,5 +1,5 @@
 {
- "updated": "01/01/2027 19:50",
+ "updated": "02/01/2027 05:50",
  "items": [
   {
    "data": "2027-01-02",
@@ -142,6 +142,50 @@
    "tipo": "Ubafest / show",
    "preco": "grátis",
    "fonte": "https://www.netcampos.com/noticias/2026/12/ubafest-tem-shows-gratuitos-em-ubatuba-ate-janeiro-com-sampa-crew-e-festa-da-virada.html",
+   "status": "confirmado"
+  },
+  {
+   "data": "2027-01-09",
+   "hora": "19h",
+   "titulo": "Ubafest: Latitude 10",
+   "local": "Praça de Eventos João Terra (Av. Iperoig)",
+   "bairro": "Centro",
+   "tipo": "Ubafest / show",
+   "preco": "grátis",
+   "fonte": "https://www.netcampos.com/noticias/2026/12/ubafest-tem-shows-gratuitos-em-ubatuba-ate-janeiro-com-sampa-crew-e-festa-da-virada.html",
+   "status": "confirmado"
+  },
+  {
+   "data": "2027-01-09",
+   "hora": "20h",
+   "titulo": "Forró Vai Quem Quer & Coisa de Zé (até 2h30)",
+   "local": "Espaço Analema, antigo Casarão (Rua Félix Guisard, 596)",
+   "bairro": "Perequê-Açu",
+   "tipo": "forró",
+   "preco": "ingressos na Sympla (valores não informados)",
+   "fonte": "https://pystta.com/evento/forro-vqq-coisa-de-ze-ubatuba-tldd5w",
+   "status": "confirmado"
+  },
+  {
+   "data": "2027-01-09",
+   "hora": "21h",
+   "titulo": "Maneva",
+   "local": "Red Beach Club",
+   "bairro": "Praia Vermelha do Norte",
+   "tipo": "show / reggae",
+   "preco": "ingressos na Ticketbolt (valores não informados)",
+   "fonte": "https://pystta.com/evento/maneva-ubatuba-mqwb5v",
+   "status": "confirmado"
+  },
+  {
+   "data": "2027-01-09",
+   "hora": "22h",
+   "titulo": "Summer Vibes 180: Rodrigo do CN (até 6h)",
+   "local": "180° Ubatuba (Rua Cuaquira, 535)",
+   "bairro": "Centro",
+   "tipo": "DJ / funk",
+   "preco": "ingressos na Sympla (valores não informados)",
+   "fonte": "https://pystta.com/evento/summer-vibes-180-ubatuba-rodrigo-do-cn-ubatuba-zi8628",
    "status": "confirmado"
   }
  ]
